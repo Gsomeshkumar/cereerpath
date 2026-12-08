@@ -1,0 +1,283 @@
+{
+  "dailyMotivations": [
+    "Consistency beats intensity: 25 focused minutes daily outperforms once-a-month cramming.",
+    "Explain every tough concept in simple English or Telugu — if you can teach it simply, you own it.",
+    "Treat every wrong mock-test question as a free clue showing exactly what to revise next.",
+    "Small structured steps across core study concepts, communication, and career clarity compound into mastery.",
+    "కష్టపడే తత్వం మరియు క్రమశిక్షణతో అసాధ్యమైన లక్ష్యాలను కూడా సులభంగా సాధించవచ్చు.",
+    "Solve at least 5 conceptual problems and 1 practical lab exercise every day to retain ideas permanently.",
+    "Don't memorize formulas blindly — change inputs inside the Playground and watch how physics and maths respond.",
+    "ప్రతి రోజు నేర్చుకునే ఒక కొత్త పదం, ఒక కొత్త సూత్రం మీ భవిష్యత్తుకు బలమైన పునాది వేస్తాయి."
+  ],
+  "formulasOfTheDay": [
+    {
+      "subject": "Physics",
+      "name": "Ohm's Law & Electrical Power",
+      "formula": "V = I × R | P = V × I = I²R",
+      "note": "Current increases linearly with voltage at constant resistance and temperature."
+    },
+    {
+      "subject": "Mathematics",
+      "name": "Quadratic Discriminant",
+      "formula": "D = b² - 4ac",
+      "note": "D > 0 gives two distinct real roots; D = 0 gives equal real roots; D < 0 gives no real roots."
+    },
+    {
+      "subject": "Chemistry",
+      "name": "Nernst Equation (298 K)",
+      "formula": "E_cell = E°_cell - (0.0591 / n) log Q",
+      "note": "Relates cell potential to reaction quotient under non-standard concentration."
+    },
+    {
+      "subject": "Biology",
+      "name": "Photosynthesis Overall Equation",
+      "formula": "6CO₂ + 12H₂O —(Light, Chlorophyll)→ C₆H₁₂O₆ + 6O₂ + 6H₂O",
+      "note": "Plants convert light energy into chemical glucose energy and release oxygen gas."
+    },
+    {
+      "subject": "Economics",
+      "name": "Primary Deficit & GDP Link",
+      "formula": "Primary Deficit = Fiscal Deficit − Interest Payments",
+      "note": "Measures current-year net government borrowing excluding interest on accumulated debt."
+    },
+    {
+      "subject": "Aptitude",
+      "name": "Compound Interest Formula",
+      "formula": "A = P (1 + R / 100)ⁿ | CI = A − P",
+      "note": "Essential shortcut for SSC, Banking, ICET, and Class 8–10 comparing quantities."
+    }
+  ],
+  "physicsFormulas": [
+    {
+      "id": "pf-1",
+      "name": "Ohm's Law",
+      "expr": "V = I × R",
+      "inputs": ["Current I (A)", "Resistance R (Ω)"],
+      "unit": "Volts (V)",
+      "formulaKey": "mul"
+    },
+    {
+      "id": "pf-2",
+      "name": "Kinetic Energy",
+      "expr": "KE = 0.5 × m × v²",
+      "inputs": ["Mass m (kg)", "Velocity v (m/s)"],
+      "unit": "Joules (J)",
+      "formulaKey": "ke"
+    },
+    {
+      "id": "pf-3",
+      "name": "Pressure",
+      "expr": "P = F / A",
+      "inputs": ["Force F (N)", "Area A (m²)"],
+      "unit": "Pascals (Pa)",
+      "formulaKey": "div"
+    },
+    {
+      "id": "pf-4",
+      "name": "Simple Pendulum Period",
+      "expr": "T = 2π √(L / g)",
+      "inputs": ["Length L (m)", "Gravity g (m/s²)"],
+      "unit": "Seconds (s)",
+      "formulaKey": "pendulum"
+    },
+    {
+      "id": "pf-5",
+      "name": "Potential Energy",
+      "expr": "PE = m × g × h (g = 9.8)",
+      "inputs": ["Mass m (kg)", "Height h (m)"],
+      "unit": "Joules (J)",
+      "formulaKey": "pe"
+    },
+    {
+      "id": "pf-6",
+      "name": "Parallel Resistors (2-Branch)",
+      "expr": "R_eq = (R₁ × R₂) / (R₁ + R₂)",
+      "inputs": ["R₁ (Ω)", "R₂ (Ω)"],
+      "unit": "Ohms (Ω)",
+      "formulaKey": "parallel"
+    },
+    {
+      "id": "pf-7",
+      "name": "Average Speed",
+      "expr": "v = Distance d / Time t",
+      "inputs": ["Distance d (m)", "Time t (s)"],
+      "unit": "m/s",
+      "formulaKey": "div"
+    }
+  ],
+  "chemistryPhSamples": [
+    { "ph": 1, "name": "Gastric Acid / HCl", "type": "Strong Acid", "litmus": "Blue → Red", "color": "#EF4444" },
+    { "ph": 2, "name": "Lemon Juice (Citric Acid)", "type": "Weak Acid", "litmus": "Blue → Red", "color": "#F97316" },
+    { "ph": 4, "name": "Tomato / Vinegar (Acetic)", "type": "Mild Acid", "litmus": "Blue → Red", "color": "#F59E0B" },
+    { "ph": 7, "name": "Pure Distilled Water", "type": "Neutral", "litmus": "No Colour Change", "color": "#10B981" },
+    { "ph": 9, "name": "Baking Soda Solution (NaHCO₃)", "type": "Mild Base", "litmus": "Red → Blue", "color": "#0EA5E9" },
+    { "ph": 10, "name": "Milk of Magnesia (Antacid)", "type": "Base", "litmus": "Red → Blue", "color": "#3B82F6" },
+    { "ph": 13, "name": "Sodium Hydroxide (NaOH)", "type": "Strong Base", "litmus": "Red → Blue", "color": "#6D3DF5" }
+  ],
+  "chemistryElements": [
+    { "z": 1, "sym": "H", "name": "Hydrogen", "mass": "1.008", "group": "Non-metal (Group 1)", "use": "Water, Green Hydrogen fuel, Acids" },
+    { "z": 6, "sym": "C", "name": "Carbon", "mass": "12.011", "group": "Group 14 (Tetravalent)", "use": "Organic chemistry, Diamond, Graphite, DNA" },
+    { "z": 7, "sym": "N", "name": "Nitrogen", "mass": "14.007", "group": "Group 15", "use": "78% of air, Amino acids, Fertilizers" },
+    { "z": 8, "sym": "O", "name": "Oxygen", "mass": "15.999", "group": "Group 16", "use": "Respiration, Combustion, Ozone (O₃)" },
+    { "z": 11, "sym": "Na", "name": "Sodium", "mass": "22.990", "group": "Alkali Metal (Group 1)", "use": "Table salt (NaCl), Baking soda (NaHCO₃)" },
+    { "z": 14, "sym": "Si", "name": "Silicon", "mass": "28.085", "group": "Metalloid (Group 14)", "use": "Semiconductors, Solar cells, Chips" },
+    { "z": 17, "sym": "Cl", "name": "Chlorine", "mass": "35.45", "group": "Halogen (Group 17)", "use": "Water purification, Bleaching powder" },
+    { "z": 26, "sym": "Fe", "name": "Iron", "mass": "55.845", "group": "Transition Metal", "use": "Haemoglobin oxygen transport, Steel alloys" }
+  ],
+  "biologyParts": [
+    {
+      "id": "bio-nuc",
+      "name": "Nucleus",
+      "system": "Eukaryotic Cell",
+      "role": "Houses DNA chromosomes and coordinates transcription, growth, and division."
+    },
+    {
+      "id": "bio-mit",
+      "name": "Mitochondria",
+      "system": "Eukaryotic Cell",
+      "role": "Site of aerobic respiration & ATP synthesis; semi-autonomous with 70S ribosomes and circular DNA."
+    },
+    {
+      "id": "bio-er",
+      "name": "Endoplasmic Reticulum & Golgi",
+      "system": "Endomembrane System",
+      "role": "RER synthesises proteins; SER makes lipids; Golgi modifies and packages glycoproteins."
+    },
+    {
+      "id": "bio-chl",
+      "name": "Chloroplast (Plant Cells)",
+      "system": "Photosynthesis",
+      "role": "Contains chlorophyll in thylakoids (light reaction) and stroma enzymes (Calvin cycle)."
+    },
+    {
+      "id": "bio-hrt",
+      "name": "Four-Chambered Human Heart",
+      "system": "Double Circulation",
+      "role": "Right side pumps deoxygenated blood to lungs; Left side pumps oxygenated blood to entire body."
+    },
+    {
+      "id": "bio-nep",
+      "name": "Nephron (Kidney Unit)",
+      "system": "Excretory System",
+      "role": "Basic structural & functional filtration unit of the kidney filtering urea while reabsorbing glucose and water."
+    },
+    {
+      "id": "bio-neu",
+      "name": "Neuron (Nerve Cell)",
+      "system": "Nervous System",
+      "role": "Dendrites receive electrical impulses, axon transmits signals via myelin sheath, and synapse releases neurotransmitters."
+    }
+  ],
+  "historyTimeline": [
+    {
+      "year": "c. 2600–1900 BCE",
+      "event": "Mature Harappan Civilisation",
+      "detail": "Planned grid towns at Mohenjodaro & Harappa, Great Bath, Lothal dockyard, and steatite seals."
+    },
+    {
+      "year": "c. 268–232 BCE",
+      "event": "Emperor Ashoka & Mauryan Dhamma Edicts",
+      "detail": "Rock and pillar inscriptions spreading Dhamma across India, including Erragudi in Andhra Pradesh."
+    },
+    {
+      "year": "c. 1st–3rd Century CE",
+      "event": "Satavahana Dynasty & Amaravati Art",
+      "detail": "Flourishing Deccan maritime trade, Prakrit inscriptions, and Amaravati Stupa marble architecture."
+    },
+    {
+      "year": "1509–1529 CE",
+      "event": "Sri Krishnadevaraya (Vijayanagara Golden Era)",
+      "detail": "Patronized Ashtadiggajas and authored Amuktamalyada in Telugu; promoted irrigation & temple architecture."
+    },
+    {
+      "year": "1857 CE",
+      "event": "First War of Independence / 1857 Revolt",
+      "detail": "Started at Meerut on 10 May 1857; key leaders included Rani Lakshmibai, Nana Saheb, and Kunwar Singh."
+    },
+    {
+      "year": "1920–1922 CE",
+      "event": "Non-Cooperation Movement",
+      "detail": "Launched by Mahatma Gandhi; withdrawn in Feb 1922 after the Chauri Chaura incident."
+    },
+    {
+      "year": "1930 CE",
+      "event": "Dandi Salt March & Civil Disobedience",
+      "detail": "240-mile march from Sabarmati Ashram to coastal Dandi breaking the colonial salt monopoly."
+    },
+    {
+      "year": "1950 & 1956 CE",
+      "event": "Republic Constitution & States Reorganisation",
+      "detail": "Constitution enacted 26 Jan 1950 (Part III Art. 14–32); 1956 Act created linguistic states."
+    },
+    {
+      "year": "1991 CE",
+      "event": "LPG Economic Reforms",
+      "detail": "Liberalisation, Privatisation & Globalisation transformed India's industrial, trade & banking policies."
+    },
+    {
+      "year": "1992 CE",
+      "event": "73rd & 74th Constitutional Amendments",
+      "detail": "Granted constitutional status to Rural Panchayati Raj (11th Schedule) and Urban Municipalities (12th Schedule)."
+    }
+  ],
+  "sqlDemoTable": [
+    { "roll": 101, "name": "Aarav", "stream": "Science", "score": 92 },
+    { "roll": 102, "name": "Meera", "stream": "Commerce", "score": 88 },
+    { "roll": 103, "name": "Karthik", "stream": "Science", "score": 85 },
+    { "roll": 104, "name": "Ananya", "stream": "Humanities", "score": 94 },
+    { "roll": 105, "name": "Ravi", "stream": "Commerce", "score": 79 },
+    { "roll": 106, "name": "Divya", "stream": "Science", "score": 96 },
+    { "roll": 107, "name": "Suresh", "stream": "Humanities", "score": 83 },
+    { "roll": 108, "name": "Pooja", "stream": "Commerce", "score": 91 }
+  ],
+  "puzzles": [
+    {
+      "id": "pz-1",
+      "title": "Number Series Pattern",
+      "prompt": "Find the next term in the series: 2, 6, 12, 20, 30, ___",
+      "options": ["38", "40", "42", "44"],
+      "ans": "42",
+      "exp": "Differences increase by 2 (+4, +6, +8, +10, +12): 30 + 12 = 42 (also n(n+1) for n=6 -> 6×7 = 42)."
+    },
+    {
+      "id": "pz-2",
+      "title": "Syllogism Reasoning",
+      "prompt": "All books are papers. Some papers are journals. Conclusion I: Some books are journals. II: All journals are papers.",
+      "options": ["Only I follows", "Only II follows", "Both follow", "Neither I nor II follows"],
+      "ans": "Neither I nor II follows",
+      "exp": "No direct overlap between 'books' and 'journals' is forced, and 'Some papers are journals' does not imply 'All journals are papers'."
+    },
+    {
+      "id": "pz-3",
+      "title": "Direction Sense",
+      "prompt": "Priya walks 4 km North, turns right and walks 3 km East. What is the shortest straight distance from her start point?",
+      "options": ["7 km", "5 km", "6 km", "4 km"],
+      "ans": "5 km",
+      "exp": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(16 + 9) = sqrt(25) = 5 km."
+    },
+    {
+      "id": "pz-4",
+      "title": "Coding-Decoding Logic",
+      "prompt": "If TEACHER is coded by shifting each letter +1 forward as UFBDIHS, how is STUDY written using the same +1 shift?",
+      "options": ["TUVEZ", "TUVFZ", "RSVCX", "TUVEY"],
+      "ans": "TUVEZ",
+      "exp": "S->T, T->U, U->V, D->E, Y->Z, giving TUVEZ."
+    },
+    {
+      "id": "pz-5",
+      "title": "Clock Angle Reasoning",
+      "prompt": "At 3:00 PM sharp, what is the smaller angle between the Hour hand and the Minute hand of a clock?",
+      "options": ["60°", "90°", "120°", "180°"],
+      "ans": "90°",
+      "exp": "At 3:00, the minute hand is at 12 (0°) and the hour hand is at 3 (3 × 30° = 90°), making a 90° right angle."
+    },
+    {
+      "id": "pz-6",
+      "title": "Percentage Speed Math",
+      "prompt": "A student increases their test score from 60 to 75. What is the percentage increase?",
+      "options": ["15%", "20%", "25%", "30%"],
+      "ans": "25%",
+      "exp": "Increase = 75 − 60 = 15. Percentage increase = (15 / 60) × 100 = 25%."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "prof-ca",
+    "name": { "en": "Chartered Accountancy (CA)", "te": "చార్టర్డ్ అకౌంటెన్సీ (CA)" },
+    "body": "ICAI (Institute of Chartered Accountants of India)",
+    "entry": "CA Foundation after 10+2 OR Direct Entry to Intermediate after eligible UG/PG",
+    "duration": "Estimated 4–5 Years (including Articleship)",
+    "careers": "Statutory Auditor, Tax Advisor, CFO, Forensic Accountant",
+    "officialUrl": "https://www.icai.org"
+  },
+  {
+    "id": "prof-cma",
+    "name": { "en": "Cost & Management Accountancy (CMA)", "te": "కాస్ట్ & మేనేజ్‌మెంట్ అకౌంటెన్సీ (CMA)" },
+    "body": "ICMAI",
+    "entry": "CMA Foundation after 10+2 or Direct Intermediate after Graduation",
+    "duration": "Estimated 3–4 Years",
+    "careers": "Cost Accountant, Financial Controller, PSU Finance Officer",
+    "officialUrl": "https://icmai.in"
+  },
+  {
+    "id": "prof-cs",
+    "name": { "en": "Company Secretary (CS)", "te": "కంపెనీ సెక్రటరీ (CS)" },
+    "body": "ICSI",
+    "entry": "CSEET after 10+2 or Graduate entry (verify current ICSI exemption rules)",
+    "duration": "Estimated 3–4 Years",
+    "careers": "Company Secretary, Corporate Governance Officer, Compliance Head",
+    "officialUrl": "https://www.icsi.edu"
+  },
+  {
+    "id": "prof-cfa",
+    "name": { "en": "Chartered Financial Analyst (CFA)", "te": "CFA (ఫైనాన్షియల్ అనలిస్ట్)" },
+    "body": "CFA Institute",
+    "entry": "Final-year UG / Bachelor's degree or qualifying work experience (verify CFA Institute rules)",
+    "duration": "Estimated 2–4 Years across Levels I–III + experience",
+    "careers": "Portfolio Manager, Equity Research Analyst, Investment Banker",
+    "officialUrl": "https://www.cfainstitute.org"
+  },
+  {
+    "id": "prof-diplomas",
+    "name": { "en": "Professional Diplomas & Specialisation Certifications", "te": "వృత్తిపరమైన డిప్లొమాలు & సర్టిఫికేషన్లు" },
+    "body": "NIELIT, NSDC, Cloud/Security/Teaching Boards",
+    "entry": "10+2 / Diploma / Degree depending on level",
+    "duration": "3 Months – 1 Year",
+    "careers": "Cloud Associate, Security Analyst, CAD Specialist, Educator",
+    "officialUrl": "https://www.skillindia.gov.in"
+  }
+]

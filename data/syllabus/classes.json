@@ -1,0 +1,170 @@
+[
+  {
+    "id": "scls-1",
+    "number": 1,
+    "name": "Class 1",
+    "stage": "Preparatory / Primary",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "scls-2",
+    "number": 2,
+    "name": "Class 2",
+    "stage": "Preparatory / Primary",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "scls-3",
+    "number": 3,
+    "name": "Class 3",
+    "stage": "Preparatory / Primary",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "scls-4",
+    "number": 4,
+    "name": "Class 4",
+    "stage": "Preparatory / Primary",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "scls-5",
+    "number": 5,
+    "name": "Class 5",
+    "stage": "Preparatory / Primary",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "scls-6",
+    "number": 6,
+    "name": "Class 6",
+    "stage": "Middle Stage",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "scls-7",
+    "number": 7,
+    "name": "Class 7",
+    "stage": "Middle Stage",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "scls-8",
+    "number": 8,
+    "name": "Class 8",
+    "stage": "Middle Stage",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "scls-9",
+    "number": 9,
+    "name": "Class 9",
+    "stage": "Secondary Stage",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "scls-10",
+    "number": 10,
+    "name": "Class 10",
+    "stage": "Secondary Stage",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "scls-11",
+    "number": 11,
+    "name": "Class 11",
+    "stage": "Senior Secondary Stage",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "scls-12",
+    "number": 12,
+    "name": "Class 12",
+    "stage": "Senior Secondary Stage",
+    "boards": [
+      "brd-cbse",
+      "brd-cbse",
+      "brd-apscert",
+      "brd-tsscert",
+      "brd-icse"
+    ],
+    "verificationStatus": "verified"
+  }
+]

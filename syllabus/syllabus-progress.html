@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Syllabus Progress Dashboard</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/syllabus.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/syllabus/syllabusManager.js"></script>
+  <script defer src="../js/syllabus/courseManager.js"></script>
+  <script defer src="../js/syllabus/subjectManager.js"></script>
+  <script defer src="../js/syllabus/chapterManager.js"></script>
+  <script defer src="../js/syllabus/topicManager.js"></script>
+  <script defer src="../js/syllabus/syllabusProgress.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Syllabus Progress &amp; Revision Dashboard</h1>
+              <p class="page-subtitle">Calculated strictly from your actual LocalStorage completions, revision markers &amp; study notes.</p>
+            </div>
+            <a class="btn btn-outline" href="../pages/study-planner.html">Open Study Planner →</a>
+          </div>
+          <div id="sy-prog-root" style="display:flex;flex-direction:column;gap:16px;"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.syllabus.ready(function () {
+        var SY = CP.syllabus;
+        var an = SY.progress.getAnalytics();
+        var st = SY.progress.getState();
+
+        document.getElementById('sy-prog-root').innerHTML =
+          '<section class="nc-stat-row">' +
+          [
+            { val: an.totalSubjects, lbl: 'Configured Subjects' },
+            { val: an.totalVerifiedUnits + ' / ' + an.totalVerifiedTopics, lbl: 'Verified Units / Topics' },
+            { val: an.completedCount, lbl: 'Completed Topics (' + an.overallPct + '%)' },
+            { val: an.pendingTopicsCount, lbl: 'Pending Topics' },
+            { val: an.revisionCount, lbl: 'Marked for Revision' },
+            { val: an.lastStudied, lbl: 'Last Studied Date' }
+          ].map(function (k) {
+            return '<div class="nc-stat-card"><strong>' + SY.esc(k.val) + '</strong><span>' + SY.esc(k.lbl) + '</span></div>';
+          }).join('') +
+          '</section>' +
+          '<section class="grid-2">' +
+          '  <div class="card"><h2 class="card-title">Topics Marked for Revision</h2>' +
+          (st.revisionTopics.length
+            ? '<div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">' + st.revisionTopics.map(function (tid) {
+                var tp = SY.topics.getById(tid);
+                return '<div class="nc-topic-box"><strong>⭐ ' + SY.esc(tp ? tp.title : tid) + '</strong><br><a href="syllabus-details.html?subjectId=' + SY.esc(tp ? tp.subjectId : '') + '">Open Topic →</a></div>';
+              }).join('') + '</div>'
+            : '<p class="card-muted">No topics flagged for revision yet.</p>') +
+          '  </div>' +
+          '  <div class="card"><h2 class="card-title">Recently Viewed Syllabus</h2>' +
+          (an.recent.length
+            ? '<div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">' + an.recent.map(function (r) {
+                return '<a class="quick-link-row" href="' + SY.esc(r.href) + '"><span>🕒</span><span style="flex:1;">' + SY.esc(r.title) + '</span><span class="card-muted" style="font-size:0.76rem;">' + SY.esc(r.at) + '</span></a>';
+              }).join('') + '</div>'
+            : '<p class="card-muted">Open any syllabus details page to record recent activity.</p>') +
+          '  </div>' +
+          '</section>';
+      });
+    });
+  </script>
+</body>
+</html>

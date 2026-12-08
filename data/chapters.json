@@ -1,0 +1,2189 @@
+[
+  {
+    "id": "ch-6-sci-1",
+    "classId": "class-6",
+    "subjectId": "sub-6-sci",
+    "textbookId": "tb-6-sci",
+    "textbookTitle": {
+      "en": "Class 6 Science (Sample Edition)",
+      "te": "6వ తరగతి విజ్ఞాన శాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit (Unverified Official Print Ref)",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Components of Food & Nutrition (Sample)",
+      "te": "ఆహారంలోని అంశాలు మరియు పోషణ (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-6-sci-1-1",
+        "title": {
+          "en": "1.1 Major Nutrients in Food",
+          "te": "1.1 ఆహారంలోని ప్రధాన పోషకాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-6-sci-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Carbohydrates, proteins, fats, vitamins, minerals, dietary fibres, and water.",
+              "te": "కార్బోహైడ్రేట్లు, ప్రోటీన్లు, కొవ్వులు, విటమిన్లు, ఖనిజ లవణాలు, పీచు పదార్థాలు మరియు నీరు."
+            },
+            "sourceVerified": true
+          },
+          {
+            "id": "para-6-sci-1-1-b",
+            "label": "P1.2",
+            "summary": {
+              "en": "Balanced diet and deficiency conditions.",
+              "te": "సమతుల్య ఆహారం మరియు పోషకాహార లోప వ్యాధులు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-6-math-1",
+    "classId": "class-6",
+    "subjectId": "sub-6-math",
+    "textbookId": "tb-6-math",
+    "textbookTitle": {
+      "en": "Class 6 Mathematics (Sample Edition)",
+      "te": "6వ తరగతి గణితం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit (Pending Verification)",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Number Systems & Place Value (Sample)",
+      "te": "సంఖ్యా వ్యవస్థలు మరియు స్థాన విలువ (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-6-math-1-1",
+        "title": {
+          "en": "1.1 Comparing Numbers & Place Value",
+          "te": "1.1 సంఖ్యల పోలిక మరియు స్థాన విలువ"
+        },
+        "paragraphs": [
+          {
+            "id": "para-6-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Indian and International numeration conventions.",
+              "te": "భారతీయ మరియు అంతర్జాతీయ సంఖ్యామాన పద్ధతులు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-7-soc-1",
+    "classId": "class-7",
+    "subjectId": "sub-7-soc",
+    "textbookId": "tb-7-soc",
+    "textbookTitle": {
+      "en": "Class 7 Social Science (Sample Edition)",
+      "te": "7వ తరగతి సాంఘిక శాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Environment & Ecosystem Basics (Sample)",
+      "te": "పర్యావరణం మరియు జీవావరణ ప్రాథమికాలు (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-7-soc-1-1",
+        "title": {
+          "en": "1.1 Natural & Human Environment",
+          "te": "1.1 సహజ మరియు మానవ నిర్మిత పర్యావరణం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-7-soc-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Lithosphere, hydrosphere, atmosphere, and biosphere.",
+              "te": "శిలావరణం, జలావరణం, వాతావరణం మరియు జీవావరణం."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-8-sci-1",
+    "classId": "class-8",
+    "subjectId": "sub-8-sci",
+    "textbookId": "tb-8-sci",
+    "textbookTitle": {
+      "en": "Class 8 Science (Sample Edition)",
+      "te": "8వ తరగతి విజ్ఞాన శాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Force, Pressure & Friction (Sample)",
+      "te": "బలం, పీడనం మరియు ఘర్షణ (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-8-sci-1-1",
+        "title": {
+          "en": "1.1 Force as Push or Pull & Pressure Formula",
+          "te": "1.1 బలం మరియు పీడన సూత్రం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-8-sci-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Pressure equals force divided by area on which it acts.",
+              "te": "పీడనం = బలం / వైశాల్యం (SI ప్రమాణం: పాస్కల్)."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-9-soc-1",
+    "classId": "class-9",
+    "subjectId": "sub-9-soc",
+    "textbookId": "tb-9-soc",
+    "textbookTitle": {
+      "en": "Class 9 Social Science (Sample Edition)",
+      "te": "9వ తరగతి సాంఘిక శాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "India: Size, Location & Constitutional Design (Sample)",
+      "te": "భారతదేశం: విస్తీర్ణం, ఉనికి మరియు రాజ్యాంగ రూపకల్పన (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-9-soc-1-1",
+        "title": {
+          "en": "1.1 Latitudinal Extent & Standard Meridian",
+          "te": "1.1 అక్షాంశ విస్తరణ మరియు ప్రామాణిక రేఖాంశం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-9-soc-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "82°30'E Standard Meridian of India and Tropic of Cancer.",
+              "te": "భారత ప్రామాణిక రేఖాంశం 82°30' తూర్పు మరియు కర్కట రేఖ."
+            },
+            "sourceVerified": true
+          },
+          {
+            "id": "para-9-soc-1-1-b",
+            "label": "P1.2",
+            "summary": {
+              "en": "Constitutional values and Preamble principles (Pending full verification).",
+              "te": "రాజ్యాంగ విలువలు మరియు ప్రవేశిక సూత్రాలు (ధృవీకరణ పెండింగ్)."
+            },
+            "sourceVerified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-10-math-1",
+    "classId": "class-10",
+    "subjectId": "sub-10-math",
+    "textbookId": "tb-10-math",
+    "textbookTitle": {
+      "en": "Class 10 Mathematics (Sample Edition)",
+      "te": "10వ తరగతి గణితం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Quadratic Equations & Arithmetic Progressions (Sample)",
+      "te": "వర్గ సమీకరణాలు మరియు అంకశ్రేఢులు (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-10-math-1-1",
+        "title": {
+          "en": "1.1 Discriminant & Nature of Roots",
+          "te": "1.1 విచక్షణి మరియు మూలాల స్వభావం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-10-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Discriminant D = b^2 - 4ac determines real/equal/complex roots.",
+              "te": "విచక్షణి D = b^2 - 4ac వర్గ సమీకరణ మూలాల స్వభావాన్ని నిర్ధారిస్తుంది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-10-sci-1",
+    "classId": "class-10",
+    "subjectId": "sub-10-sci",
+    "textbookId": "tb-10-sci",
+    "textbookTitle": {
+      "en": "Class 10 Science (Sample Edition)",
+      "te": "10వ తరగతి విజ్ఞాన శాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Electricity, Ohm's Law & Acids-Bases (Sample)",
+      "te": "విద్యుత్, ఓమ్ నియమం మరియు ఆమ్లాలు-క్షారాలు (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-10-sci-1-1",
+        "title": {
+          "en": "1.1 Electric Current & Ohm's Law",
+          "te": "1.1 విద్యుత్ ప్రవాహం మరియు ఓమ్ నియమం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-10-sci-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Potential difference V = I * R at constant temperature.",
+              "te": "స్థిర ఉష్ణోగ్రత వద్ద V = I * R (ఓమ్ నియమం)."
+            },
+            "sourceVerified": true
+          },
+          {
+            "id": "para-10-sci-1-1-b",
+            "label": "P1.2",
+            "summary": {
+              "en": "pH scale and neutralization reactions.",
+              "te": "pH స్కేల్ మరియు తటస్థీకరణ చర్యలు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-11-pol-1",
+    "classId": "class-11",
+    "subjectId": "sub-11-pol",
+    "textbookId": "tb-11-pol",
+    "textbookTitle": {
+      "en": "Class 11 Political Science (Sample Edition)",
+      "te": "11వ తరగతి రాజనీతి శాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Fundamental Rights & Indian Constitution (Sample)",
+      "te": "ప్రాథమిక హక్కులు మరియు భారత రాజ్యాంగం (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-11-pol-1-1",
+        "title": {
+          "en": "1.1 Fundamental Rights (Part III)",
+          "te": "1.1 ప్రాథమిక హక్కులు (భాగం III)"
+        },
+        "paragraphs": [
+          {
+            "id": "para-11-pol-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Constitutional remedies and equality before law.",
+              "te": "సమానత్వపు హక్కు మరియు రాజ్యాంగ పరిహారపు హక్కు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-11-phy-1",
+    "classId": "class-11",
+    "subjectId": "sub-11-phy",
+    "textbookId": "tb-11-phy",
+    "textbookTitle": {
+      "en": "Class 11 Physics (Sample Edition)",
+      "te": "11వ తరగతి భౌతిక శాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit (Unverified Source)",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Laws of Motion & Kinematics (Sample)",
+      "te": "గమన నియమాలు మరియు గతిశాస్త్రం (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": false,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-11-phy-1-1",
+        "title": {
+          "en": "1.1 Newton's Second Law & Momentum",
+          "te": "1.1 న్యూటన్ రెండవ గమన నియమం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-11-phy-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Rate of change of momentum is proportional to applied net force.",
+              "te": "ద్రవ్యవేగ మార్పు రేటు ప్రయోగించిన నికర బలానికి అనులోమానుపాతంలో ఉంటుంది."
+            },
+            "sourceVerified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-12-bio-1",
+    "classId": "class-12",
+    "subjectId": "sub-12-bio",
+    "textbookId": "tb-12-bio",
+    "textbookTitle": {
+      "en": "Class 12 Biology (Sample Edition)",
+      "te": "12వ తరగతి జీవ శాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Molecular Basis of Inheritance & Genetics (Sample)",
+      "te": "అనువంశికత యొక్క అణు ఆధారం (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-12-bio-1-1",
+        "title": {
+          "en": "1.1 DNA Structure & Replication",
+          "te": "1.1 DNA నిర్మాణం మరియు ప్రతికృతి"
+        },
+        "paragraphs": [
+          {
+            "id": "para-12-bio-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Double helix base pairing: Adenine-Thymine and Guanine-Cytosine.",
+              "te": "ద్విసర్పిల క్షార జతకట్టడం: అడెనిన్-థైమిన్ మరియు గ్వానిన్-సైటోసిన్."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-12-eco-1",
+    "classId": "class-12",
+    "subjectId": "sub-12-eco",
+    "textbookId": "tb-12-eco",
+    "textbookTitle": {
+      "en": "Class 12 Economics (Sample Edition)",
+      "te": "12వ తరగతి అర్థశాస్త్రం (నమూనా)"
+    },
+    "edition": "Sample Demo Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "National Income & Monetary Policy Basics (Sample)",
+      "te": "జాతీయ ఆదాయం మరియు ద్రవ్య విధాన ప్రాథమికాలు (నమూనా)"
+    },
+    "pageRef": "Pending verified page reference",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-12-eco-1-1",
+        "title": {
+          "en": "1.1 GDP, GNP & Central Bank Instruments",
+          "te": "1.1 GDP, GNP మరియు కేంద్ర బ్యాంకు సాధనాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-12-eco-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Difference between Gross Domestic Product and Gross National Product.",
+              "te": "స్థూల దేశీయోత్పత్తి (GDP) మరియు స్థూల జాతీయోత్పత్తి (GNP) మధ్య వ్యత్యాసం."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-1-math-1",
+    "classId": "class-1",
+    "subjectId": "sub-1-math",
+    "textbookId": "tb-1-math",
+    "textbookTitle": {
+      "en": "Class 1 Numbers & Shapes (1–100)",
+      "te": "సంఖ్యలు & ఆకారాలు (1–100)"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Numbers & Shapes (1–100)",
+      "te": "సంఖ్యలు & ఆకారాలు (1–100)"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-1-math-1-1",
+        "title": {
+          "en": "1.1 Counting, Addition & Basic Shapes",
+          "te": "1.1 లెక్కింపు, కూడిక & ప్రాథమిక ఆకారాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-1-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Single-digit counting, adding small collections, and identifying circles, squares, and triangles.",
+              "te": "చిన్న సంఖ్యల లెక్కింపు, కూడిక మరియు వృత్తం, చతురస్రం, త్రిభుజం గుర్తింపు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-1-evs-1",
+    "classId": "class-1",
+    "subjectId": "sub-1-evs",
+    "textbookId": "tb-1-evs",
+    "textbookTitle": {
+      "en": "Class 1 My Body, Family & Nature",
+      "te": "మన శరీరం, కుటుంబం & ప్రకృతి"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "My Body, Family & Nature",
+      "te": "మన శరీరం, కుటుంబం & ప్రకృతి"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-1-evs-1-1",
+        "title": {
+          "en": "1.1 Five Sense Organs & Healthy Habits",
+          "te": "1.1 పంచేంద్రియాలు & ఆరోగ్యకరమైన అలవాట్లు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-1-evs-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Eyes, ears, nose, tongue, and skin help us experience the world around us.",
+              "te": "కళ్ళు, చెవులు, ముక్కు, నాలుక, చర్మం మనకు పరిసరాలను తెలుసుకోవడానికి సహాయపడతాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-1-eng-1",
+    "classId": "class-1",
+    "subjectId": "sub-1-eng",
+    "textbookId": "tb-1-eng",
+    "textbookTitle": {
+      "en": "Class 1 Alphabet, Vowels & Sight Words",
+      "te": "ఆంగ్ల అక్షరాలు & అచ్చులు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Alphabet, Vowels & Sight Words",
+      "te": "ఆంగ్ల అక్షరాలు & అచ్చులు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-1-eng-1-1",
+        "title": {
+          "en": "1.1 Vowels (A, E, I, O, U) & Opposites",
+          "te": "1.1 అచ్చులు & వ్యతిరేక పదాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-1-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "English has 26 letters: 5 vowels (A, E, I, O, U) and 21 consonants.",
+              "te": "ఆంగ్లంలో 26 అక్షరాలు: 5 అచ్చులు (A, E, I, O, U) మరియు 21 హల్లులు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-1-tel-1",
+    "classId": "class-1",
+    "subjectId": "sub-1-tel",
+    "textbookId": "tb-1-tel",
+    "textbookTitle": {
+      "en": "Class 1 తెలుగు అచ్చులు & సరళ పదాలు",
+      "te": "తెలుగు అచ్చులు & సరళ పదాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "తెలుగు అచ్చులు & సరళ పదాలు",
+      "te": "తెలుగు అచ్చులు & సరళ పదాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-1-tel-1-1",
+        "title": {
+          "en": "1.1 అచ్చులు (అ–అః) & ప్రాథమిక పదాలు",
+          "te": "1.1 అచ్చులు (అ–అః) & ప్రాథమిక పదాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-1-tel-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "తెలుగు అక్షరమాలలో అచ్చులు (అ నుండి అః వరకు) మరియు హల్లులు (క నుండి ఱ వరకు) ఉంటాయి.",
+              "te": "తెలుగు అక్షరమాలలో 16 అచ్చులు మరియు 37 హల్లులు ఉంటాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-2-math-1",
+    "classId": "class-2",
+    "subjectId": "sub-2-math",
+    "textbookId": "tb-2-math",
+    "textbookTitle": {
+      "en": "Class 2 Two-Digit Place Value & Sums",
+      "te": "రెండంకెల స్థాన విలువ & కూడికలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Two-Digit Place Value & Sums",
+      "te": "రెండంకెల స్థాన విలువ & కూడికలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-2-math-1-1",
+        "title": {
+          "en": "1.1 Tens, Ones & Two-Digit Subtraction",
+          "te": "1.1 పదులు, ఒకట్లు & తీసివేత"
+        },
+        "paragraphs": [
+          {
+            "id": "para-2-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "A two-digit number splits into Tens and Ones: e.g. 47 = 40 + 7.",
+              "te": "రెండంకెల సంఖ్యలో పదులు, ఒకట్లు ఉంటాయి: ఉదా. 47 = 40 + 7."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-2-evs-1",
+    "classId": "class-2",
+    "subjectId": "sub-2-evs",
+    "textbookId": "tb-2-evs",
+    "textbookTitle": {
+      "en": "Class 2 Plants, Animals & Neighbourhood",
+      "te": "మొక్కలు, జంతువులు & పరిసరాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Plants, Animals & Neighbourhood",
+      "te": "మొక్కలు, జంతువులు & పరిసరాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-2-evs-1-1",
+        "title": {
+          "en": "1.1 Parts of a Plant & Animal Habitats",
+          "te": "1.1 మొక్క భాగాలు & జంతువుల నివాసాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-2-evs-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Roots absorb water, stems support leaves, and flowers produce seeds.",
+              "te": "వేర్లు నీటిని పీల్చుకుంటాయి, కాండం ఆకులను పట్టి ఉంచుతుంది, పూలు విత్తనాలను ఇస్తాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-2-eng-1",
+    "classId": "class-2",
+    "subjectId": "sub-2-eng",
+    "textbookId": "tb-2-eng",
+    "textbookTitle": {
+      "en": "Class 2 Naming Words & Plurals",
+      "te": "నామవాచకాలు & బహువచనాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Naming Words & Plurals",
+      "te": "నామవాచకాలు & బహువచనాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-2-eng-1-1",
+        "title": {
+          "en": "1.1 Nouns, Singular & Plural Words",
+          "te": "1.1 నామవాచకాలు, ఏకవచనం & బహువచనం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-2-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Nouns name a person, place, animal, or thing. Most nouns add -s or -es for plural.",
+              "te": "వ్యక్తి, స్థలం, జంతువు లేదా వస్తువు పేరును నామవాచకం (Noun) అంటారు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-2-tel-1",
+    "classId": "class-2",
+    "subjectId": "sub-2-tel",
+    "textbookId": "tb-2-tel",
+    "textbookTitle": {
+      "en": "Class 2 గుణింతాలు & పొట్టి పదాలు",
+      "te": "గుణింతాలు & పొట్టి పదాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "గుణింతాలు & పొట్టి పదాలు",
+      "te": "గుణింతాలు & పొట్టి పదాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-2-tel-1-1",
+        "title": {
+          "en": "1.1 గుణింత గుర్తులు (తలకట్టు నుండి విసర్గ)",
+          "te": "1.1 గుణింత గుర్తులు & సరళ వాక్యాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-2-tel-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "హల్లులకు అచ్చుల గుర్తులు (తలకట్టు, దీర్ఘం, గుడి, కొమ్ము మొదలైనవి) చేరితే గుణింతాలు ఏర్పడతాయి.",
+              "te": "క, ఖ, గ వంటి హల్లులకు తలకట్టు, దీర్ఘం, గుడి చేరి గుణింతాలు అవుతాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-3-math-1",
+    "classId": "class-3",
+    "subjectId": "sub-3-math",
+    "textbookId": "tb-3-math",
+    "textbookTitle": {
+      "en": "Class 3 Multiplication, Division & Time",
+      "te": "గుణకారం, భాగహారం & సమయం"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Multiplication, Division & Time",
+      "te": "గుణకారం, భాగహారం & సమయం"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-3-math-1-1",
+        "title": {
+          "en": "1.1 Tables, Equal Sharing & Clock Reading",
+          "te": "1.1 ఎక్కాలు, భాగహారం & గడియారం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-3-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Multiplication is repeated addition; a clock shows hours and minutes.",
+              "te": "గుణకారం అనేది పునరావృత కూడిక; గడియారంలో నిమిషాలు, గంటలు చూస్తాము."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-3-evs-1",
+    "classId": "class-3",
+    "subjectId": "sub-3-evs",
+    "textbookId": "tb-3-evs",
+    "textbookTitle": {
+      "en": "Class 3 Water Cycle, Birds & Community",
+      "te": "నీరు, పక్షులు & సమాజం"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Water Cycle, Birds & Community",
+      "te": "నీరు, పక్షులు & సమాజం"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-3-evs-1-1",
+        "title": {
+          "en": "1.1 Sources of Water & Saving Water",
+          "te": "1.1 నీటి వనరులు & నీటి పొదుపు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-3-evs-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Rain is the primary freshwater source feeding rivers, lakes, and groundwater.",
+              "te": "వర్షం నదులు, చెరువులు మరియు భూగర్భ జలాలకు ప్రధాన స్వచ్ఛమైన నీటి వనరు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-3-eng-1",
+    "classId": "class-3",
+    "subjectId": "sub-3-eng",
+    "textbookId": "tb-3-eng",
+    "textbookTitle": {
+      "en": "Class 3 Pronouns, Verbs & Tenses",
+      "te": "సర్వనామాలు, క్రియలు & కాలాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Pronouns, Verbs & Tenses",
+      "te": "సర్వనామాలు, క్రియలు & కాలాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-3-eng-1-1",
+        "title": {
+          "en": "1.1 He/She/They & Simple Action Verbs",
+          "te": "1.1 సర్వనామాలు & క్రియా పదాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-3-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Pronouns replace nouns (he, she, it, they); verbs show action or state.",
+              "te": "నామవాచకానికి బదులుగా వాడే పదాలను సర్వనామాలు (Pronouns) అంటారు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-3-tel-1",
+    "classId": "class-3",
+    "subjectId": "sub-3-tel",
+    "textbookId": "tb-3-tel",
+    "textbookTitle": {
+      "en": "Class 3 తెలుగు ఒత్తులు & ద్విత్వాక్షరాలు",
+      "te": "తెలుగు ఒత్తులు & ద్విత్వాక్షరాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "తెలుగు ఒత్తులు & ద్విత్వాక్షరాలు",
+      "te": "తెలుగు ఒత్తులు & ద్విత్వాక్షరాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-3-tel-1-1",
+        "title": {
+          "en": "1.1 ద్విత్వాక్షరాలు & సంయుక్తాక్షరాలు",
+          "te": "1.1 ద్విత్వాక్షరాలు & సంయుక్తాక్షరాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-3-tel-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "ఒకే హల్లుకు అదే హల్లు ఒత్తు చేరితే ద్విత్వాక్షరం (ఉదా: అమ్మ, అక్క); వేరే హల్లు ఒత్తు చేరితే సంయుక్తాక్షరం.",
+              "te": "ఒకే హల్లుకు దాని ఒత్తు చేరితే ద్విత్వాక్షరం అవుతుంది (అమ్మ, నక్క)."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-4-math-1",
+    "classId": "class-4",
+    "subjectId": "sub-4-math",
+    "textbookId": "tb-4-math",
+    "textbookTitle": {
+      "en": "Class 4 Fractions, Perimeter & Time",
+      "te": "భిన్నాలు, చుట్టుకొలత & సమయం"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Fractions, Perimeter & Time",
+      "te": "భిన్నాలు, చుట్టుకొలత & సమయం"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-4-math-1-1",
+        "title": {
+          "en": "1.1 Half, Quarter Fractions & Square Perimeter",
+          "te": "1.1 అర, పావు భిన్నాలు & చుట్టుకొలత"
+        },
+        "paragraphs": [
+          {
+            "id": "para-4-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "A fraction represents equal parts of a whole; perimeter is the total boundary length.",
+              "te": "భిన్నం అనేది సమాన భాగాలలో ఒక భాగాన్ని చూపుతుంది; చుట్టుకొలత అంటే సరిహద్దు మొత్తం పొడవు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-4-evs-1",
+    "classId": "class-4",
+    "subjectId": "sub-4-evs",
+    "textbookId": "tb-4-evs",
+    "textbookTitle": {
+      "en": "Class 4 Food, Digestive Basics & Wildlife",
+      "te": "ఆహారం, జీర్ణక్రియ & వన్యప్రాణులు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Food, Digestive Basics & Wildlife",
+      "te": "ఆహారం, జీర్ణక్రియ & వన్యప్రాణులు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-4-evs-1-1",
+        "title": {
+          "en": "1.1 From Field to Plate & Animal Ears",
+          "te": "1.1 పంట నుండి పళ్ళెం వరకు & జంతువుల విశేషాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-4-evs-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Farmers grow crops, grains are cleaned and transported, and honeybees collect nectar from flowers.",
+              "te": "రైతులు పంటలు పండిస్తారు; తేనెటీగలు పూల నుండి మకరందాన్ని సేకరిస్తాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-4-eng-1",
+    "classId": "class-4",
+    "subjectId": "sub-4-eng",
+    "textbookId": "tb-4-eng",
+    "textbookTitle": {
+      "en": "Class 4 Describing Words & Articles",
+      "te": "విశేషణాలు & ఆర్టికల్స్ (A, An, The)"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Describing Words & Articles",
+      "te": "విశేషణాలు & ఆర్టికల్స్ (A, An, The)"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-4-eng-1-1",
+        "title": {
+          "en": "1.1 Adjectives & Correct Use of 'A / An / The'",
+          "te": "1.1 విశేషణాలు & A, An, The ఉపయోగాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-4-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Use 'an' before vowel sounds (an apple, an hour) and adjectives to describe nouns.",
+              "te": "అచ్చు శబ్దం ముందు 'an' ఉపయోగించాలి; విశేషణం నామవాచక గుణాన్ని వివరిస్తుంది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-4-tel-1",
+    "classId": "class-4",
+    "subjectId": "sub-4-tel",
+    "textbookId": "tb-4-tel",
+    "textbookTitle": {
+      "en": "Class 4 తెలుగు వచనాలు & పర్యాయపదాలు",
+      "te": "తెలుగు వచనాలు & పర్యాయపదాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "తెలుగు వచనాలు & పర్యాయపదాలు",
+      "te": "తెలుగు వచనాలు & పర్యాయపదాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-4-tel-1-1",
+        "title": {
+          "en": "1.1 ఏకవచనం – బహువచనం & వ్యతిరేక పదాలు",
+          "te": "1.1 వచనాలు & పర్యాయపదాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-4-tel-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "ఒక వస్తువును తెలిపేది ఏకవచనం (పుస్తకం); ఒకటి కంటే ఎక్కువ తెలిపేది బహువచనం (పుస్తకాలు).",
+              "te": "తెలుగులో 'లు' చేర్చడం ద్వారా సాధారణంగా బహువచనాలు ఏర్పడతాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-5-math-1",
+    "classId": "class-5",
+    "subjectId": "sub-5-math",
+    "textbookId": "tb-5-math",
+    "textbookTitle": {
+      "en": "Class 5 Decimals, Angles & Factors",
+      "te": "దశాంశాలు, కోణాలు & కారణాంకాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Decimals, Angles & Factors",
+      "te": "దశాంశాలు, కోణాలు & కారణాంకాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-5-math-1-1",
+        "title": {
+          "en": "1.1 Types of Angles & Decimal Addition",
+          "te": "1.1 కోణాల రకాలు & దశాంశ కూడిక"
+        },
+        "paragraphs": [
+          {
+            "id": "para-5-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Acute (<90°), Right (=90°), Obtuse (>90° and <180°), and Straight (=180°) angles.",
+              "te": "లఘు (<90°), లంబ (=90°), గురు (>90°), సరళ (=180°) కోణాలు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-5-evs-1",
+    "classId": "class-5",
+    "subjectId": "sub-5-evs",
+    "textbookId": "tb-5-evs",
+    "textbookTitle": {
+      "en": "Class 5 Human Body, Space & Conservation",
+      "te": "మానవ శరీరం, అంతరిక్షం & సంరక్షణ"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Human Body, Space & Conservation",
+      "te": "మానవ శరీరం, అంతరిక్షం & సంరక్షణ"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-5-evs-1-1",
+        "title": {
+          "en": "1.1 Breathing, Photosynthesis & Solar System",
+          "te": "1.1 శ్వాసక్రియ, కిరణజన్య సంయోగక్రియ & సౌర కుటుంబం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-5-evs-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Green plants use sunlight, water, and CO₂ to make food and release oxygen.",
+              "te": "ఆకుపచ్చ మొక్కలు సూర్యరశ్మి సహాయంతో ఆహారం తయారుచేసి ఆక్సిజన్‌ను విడుదల చేస్తాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-5-eng-1",
+    "classId": "class-5",
+    "subjectId": "sub-5-eng",
+    "textbookId": "tb-5-eng",
+    "textbookTitle": {
+      "en": "Class 5 Tenses, Prepositions & Conjunctions",
+      "te": "కాలాలు & సంధానాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Tenses, Prepositions & Conjunctions",
+      "te": "కాలాలు & సంధానాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-5-eng-1-1",
+        "title": {
+          "en": "1.1 Past/Future Tense & Prepositions (in, on, at)",
+          "te": "1.1 భూత/భవిష్యత్ కాలాలు & ప్రిపోజిషన్లు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-5-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Prepositions show time/place relationships; tense aligns verb form with time.",
+              "te": "ప్రిపోజిషన్లు స్థలం/సమయం మధ్య సంబంధాన్ని చూపుతాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-5-tel-1",
+    "classId": "class-5",
+    "subjectId": "sub-5-tel",
+    "textbookId": "tb-5-tel",
+    "textbookTitle": {
+      "en": "Class 5 తెలుగు భాషాభాగాలు & సామెతలు",
+      "te": "తెలుగు భాషాభాగాలు & సామెతలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "తెలుగు భాషాభాగాలు & సామెతలు",
+      "te": "తెలుగు భాషాభాగాలు & సామెతలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-5-tel-1-1",
+        "title": {
+          "en": "1.1 నామవాచకం, సర్వనామం, విశేషణం, క్రియ, అవ్యయం",
+          "te": "1.1 భాషాభాగాలు & సామెతల భావం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-5-tel-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "తెలుగు వ్యాకరణంలో భాషాభాగాలు ఐదు: నామవాచకం, సర్వనామం, విశేషణం, క్రియ, అవ్యయం.",
+              "te": "తెలుగు భాషలో భాషాభాగాలు 5 రకాలు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-6-soc-1",
+    "classId": "class-6",
+    "subjectId": "sub-6-soc",
+    "textbookId": "tb-6-soc",
+    "textbookTitle": {
+      "en": "Class 6 Globe: Latitudes & Ancient India",
+      "te": "గ్లోబు: అక్షాంశాలు & ప్రాచీన భారతం"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Globe: Latitudes & Ancient India",
+      "te": "గ్లోబు: అక్షాంశాలు & ప్రాచీన భారతం"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-6-soc-1-1",
+        "title": {
+          "en": "1.1 Equator, Poles & Early Cities",
+          "te": "1.1 భూమధ్యరేఖ & హరప్పా నగరాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-6-soc-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "The Equator (0° latitude) divides Earth into Northern and Southern Hemispheres.",
+              "te": "భూమధ్యరేఖ (0°) భూమిని ఉత్తర మరియు దక్షిణ అర్ధగోళాలుగా విభజిస్తుంది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-6-eng-1",
+    "classId": "class-6",
+    "subjectId": "sub-6-eng",
+    "textbookId": "tb-6-eng",
+    "textbookTitle": {
+      "en": "Class 6 Sentence Structure & Synonyms",
+      "te": "వాక్య నిర్మాణం & పర్యాయపదాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Sentence Structure & Synonyms",
+      "te": "వాక్య నిర్మాణం & పర్యాయపదాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-6-eng-1-1",
+        "title": {
+          "en": "1.1 Subject-Predicate & Antonyms",
+          "te": "1.1 కర్త-విదేయం & వ్యతిరేక పదాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-6-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Every complete sentence has a Subject (who/what) and a Predicate (what is said about it).",
+              "te": "ప్రతి వాక్యానికి కర్త (Subject) మరియు విదేయం (Predicate) ఉంటాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-6-tel-1",
+    "classId": "class-6",
+    "subjectId": "sub-6-tel",
+    "textbookId": "tb-6-tel",
+    "textbookTitle": {
+      "en": "Class 6 తెలుగు వర్ణమాల & సంధులు",
+      "te": "తెలుగు వర్ణమాల & సంధులు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "తెలుగు వర్ణమాల & సంధులు",
+      "te": "తెలుగు వర్ణమాల & సంధులు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-6-tel-1-1",
+        "title": {
+          "en": "1.1 తెలుగు సంధులు & ప్రకృతి–వికృతులు",
+          "te": "1.1 తెలుగు సంధులు & ప్రకృతి–వికృతులు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-6-tel-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "ప్రాథమిక సంధులు (సవర్ణదీర్ఘ, అత్వ, ఇత్వ) మరియు ప్రకృతి-వికృతి పదాలు.",
+              "te": "తెలుగు సంస్కృత పదాల కలయిక సంధి; సంస్కృత సమమైనది ప్రకృతి, మారినది వికృతి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-7-math-1",
+    "classId": "class-7",
+    "subjectId": "sub-7-math",
+    "textbookId": "tb-7-math",
+    "textbookTitle": {
+      "en": "Class 7 Integers, Lines & Angles",
+      "te": "పూర్ణ సంఖ్యలు, రేఖలు & కోణాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Integers, Lines & Angles",
+      "te": "పూర్ణ సంఖ్యలు, రేఖలు & కోణాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-7-math-1-1",
+        "title": {
+          "en": "1.1 Integer Multiplication & Supplementary Angles",
+          "te": "1.1 పూర్ణ సంఖ్యల గుణకారం & సంపూరక కోణాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-7-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Product of two negative integers is positive; supplementary angles sum to 180°.",
+              "te": "రెండు రుణ సంఖ్యల గుణకారం ధన సంఖ్య; సంపూరక కోణాల మొత్తం 180°."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-7-sci-1",
+    "classId": "class-7",
+    "subjectId": "sub-7-sci",
+    "textbookId": "tb-7-sci",
+    "textbookTitle": {
+      "en": "Class 7 Heat, Acids & Plant Nutrition",
+      "te": "ఉష్ణం, ఆమ్లాలు & మొక్కల పోషణ"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Heat, Acids & Plant Nutrition",
+      "te": "ఉష్ణం, ఆమ్లాలు & మొక్కల పోషణ"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-7-sci-1-1",
+        "title": {
+          "en": "1.1 Heat Transfer & Natural Indicators",
+          "te": "1.1 ఉష్ణ ప్రసరణ & సహజ సూచికలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-7-sci-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Heat transfers via conduction (solids), convection (fluids), and radiation (vacuum).",
+              "te": "ఘన పదార్థాల్లో వహనం, ద్రవ-వాయువుల్లో సంవహనం, శూన్యంలో వికిరణం ద్వారా ఉష్ణం ప్రసరిస్తుంది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-7-eng-1",
+    "classId": "class-7",
+    "subjectId": "sub-7-eng",
+    "textbookId": "tb-7-eng",
+    "textbookTitle": {
+      "en": "Class 7 Active/Passive Voice & Idioms",
+      "te": "వాచ్యం & జాతీయాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Active/Passive Voice & Idioms",
+      "te": "వాచ్యం & జాతీయాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-7-eng-1-1",
+        "title": {
+          "en": "1.1 Active Voice, Passive Voice & Prepositions",
+          "te": "1.1 కర్తరి-కర్మణి వాక్యాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-7-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "In passive voice, the object becomes the subject receiving the action.",
+              "te": "కర్మణి వాక్యంలో కర్మ ప్రధానంగా మారుతుంది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-8-math-1",
+    "classId": "class-8",
+    "subjectId": "sub-8-math",
+    "textbookId": "tb-8-math",
+    "textbookTitle": {
+      "en": "Class 8 Exponents, Cubes & Linear Equations",
+      "te": "ఘాతాలు, ఘనాలు & రేఖీయ సమీకరణాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Exponents, Cubes & Linear Equations",
+      "te": "ఘాతాలు, ఘనాలు & రేఖీయ సమీకరణాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-8-math-1-1",
+        "title": {
+          "en": "1.1 Laws of Exponents & Compound Interest",
+          "te": "1.1 ఘాతాంక నియమాలు & చక్రవడ్డీ"
+        },
+        "paragraphs": [
+          {
+            "id": "para-8-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "xᵃ × xᵇ = xᵃ⁺ᵇ and any non-zero number to the power 0 equals 1.",
+              "te": "xᵃ × xᵇ = xᵃ⁺ᵇ మరియు శూన్యేతర సంఖ్య ఘాతం 0 అయితే విలువ 1."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-8-soc-1",
+    "classId": "class-8",
+    "subjectId": "sub-8-soc",
+    "textbookId": "tb-8-soc",
+    "textbookTitle": {
+      "en": "Class 8 1857 Revolt, Resources & Parliament",
+      "te": "1857 తిరుగుబాటు, వనరులు & పార్లమెంట్"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "1857 Revolt, Resources & Parliament",
+      "te": "1857 తిరుగుబాటు, వనరులు & పార్లమెంట్"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-8-soc-1-1",
+        "title": {
+          "en": "1.1 Indian Constitution Key Features & Revolt of 1857",
+          "te": "1.1 భారత రాజ్యాంగ లక్షణాలు & 1857 తిరుగుబాటు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-8-soc-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "India follows Parliamentary democracy with Separation of Powers and Fundamental Rights.",
+              "te": "భారతదేశం పార్లమెంటరీ ప్రజాస్వామ్యం, అధికారాల విభజనను అనుసరిస్తుంది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-8-eng-1",
+    "classId": "class-8",
+    "subjectId": "sub-8-eng",
+    "textbookId": "tb-8-eng",
+    "textbookTitle": {
+      "en": "Class 8 Clauses, Conjunctions & Modals",
+      "te": "వాక్య ఖండాలు & మోడల్స్"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Clauses, Conjunctions & Modals",
+      "te": "వాక్య ఖండాలు & మోడల్స్"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-8-eng-1-1",
+        "title": {
+          "en": "1.1 Modal Auxiliaries & Reported Speech",
+          "te": "1.1 మోడల్ క్రియలు & పరోక్ష కథనం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-8-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Modals like can, could, may, must express ability, permission, or necessity.",
+              "te": "Can, must, should వంటి మోడల్ క్రియలు సామర్థ్యం లేదా ఆవశ్యకతను సూచిస్తాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-9-math-1",
+    "classId": "class-9",
+    "subjectId": "sub-9-math",
+    "textbookId": "tb-9-math",
+    "textbookTitle": {
+      "en": "Class 9 Polynomials, Euclid Geometry & Triangles",
+      "te": "బహుపదులు & త్రిభుజాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Polynomials, Euclid Geometry & Triangles",
+      "te": "బహుపదులు & త్రిభుజాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-9-math-1-1",
+        "title": {
+          "en": "1.1 Polynomial Degree & Pythagoras / Congruence",
+          "te": "1.1 బహుపది పరిమాణం & త్రిభుజాల సర్వసమానత్వం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-9-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "The highest power of the variable in a polynomial is its degree; triangle angles sum to 180°.",
+              "te": "బహుపదిలో చరరాశి యొక్క గరిష్ట ఘాతాన్ని పరిమాణం అంటారు; త్రిభుజ కోణాల మొత్తం 180°."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-9-sci-1",
+    "classId": "class-9",
+    "subjectId": "sub-9-sci",
+    "textbookId": "tb-9-sci",
+    "textbookTitle": {
+      "en": "Class 9 Atoms, Cell Biology & Gravitation",
+      "te": "పరమాణువులు, కణ జీవశాస్త్రం & గురుత్వాకర్షణ"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Atoms, Cell Biology & Gravitation",
+      "te": "పరమాణువులు, కణ జీవశాస్త్రం & గురుత్వాకర్షణ"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-9-sci-1-1",
+        "title": {
+          "en": "1.1 Cell Organelles & Newton's Gravitation",
+          "te": "1.1 కణాంగాలు & గురుత్వాకర్షణ"
+        },
+        "paragraphs": [
+          {
+            "id": "para-9-sci-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Mitochondria produce ATP energy; mass stays constant while weight depends on g.",
+              "te": "మైటోకాండ్రియా కణానికి ATP శక్తిని ఉత్పత్తి చేస్తుంది; ద్రవ్యరాశి ఎక్కడా మారదు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-9-eng-1",
+    "classId": "class-9",
+    "subjectId": "sub-9-eng",
+    "textbookId": "tb-9-eng",
+    "textbookTitle": {
+      "en": "Class 9 Reported Speech & Determiners",
+      "te": "పరోక్ష కథనం & నిర్ధారకాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Reported Speech & Determiners",
+      "te": "పరోక్ష కథనం & నిర్ధారకాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-9-eng-1-1",
+        "title": {
+          "en": "1.1 Direct-Indirect Speech & Sentence Transformation",
+          "te": "1.1 ప్రత్యక్ష-పరోక్ష కథనాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-9-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "When reporting past statements, present tense shifts to past tense ('am' -> 'was').",
+              "te": "పరోక్ష కథనంలో వర్తమాన క్రియ భూతకాలంలోకి మారుతుంది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-10-soc-1",
+    "classId": "class-10",
+    "subjectId": "sub-10-soc",
+    "textbookId": "tb-10-soc",
+    "textbookTitle": {
+      "en": "Class 10 Nationalism & Development Sectors",
+      "te": "జాతీయవాదం & అభివృద్ధి రంగాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Nationalism & Development Sectors",
+      "te": "జాతీయవాదం & అభివృద్ధి రంగాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-10-soc-1-1",
+        "title": {
+          "en": "1.1 Freedom Movements & GDP Three Sectors",
+          "te": "1.1 స్వాతంత్ర్య ఉద్యమం & ఆర్థిక వ్యవస్థ రంగాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-10-soc-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Economic activities divide into Primary (agriculture), Secondary (manufacturing), and Tertiary (services).",
+              "te": "ఆర్థిక రంగాలు ప్రాథమిక (వ్యవసాయం), ద్వితీయ (పరిశ్రమలు), తృతీయ (సేవలు) అనే 3 భాగాలు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-10-eng-1",
+    "classId": "class-10",
+    "subjectId": "sub-10-eng",
+    "textbookId": "tb-10-eng",
+    "textbookTitle": {
+      "en": "Class 10 Relative Clauses & Question Tags",
+      "te": "రిలేటివ్ క్లాజులు & క్వశ్చన్ ట్యాగ్స్"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Relative Clauses & Question Tags",
+      "te": "రిలేటివ్ క్లాజులు & క్వశ్చన్ ట్యాగ్స్"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-10-eng-1-1",
+        "title": {
+          "en": "1.1 Question Tags & Figures of Speech",
+          "te": "1.1 క్వశ్చన్ ట్యాగ్స్ & అలంకారాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-10-eng-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Positive sentences take negative question tags and vice versa; similes use 'like' or 'as'.",
+              "te": "ధనాత్మక వాక్యాలకు రుణాత్మక క్వశ్చన్ ట్యాగ్ ఉంటుంది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-11-chem-1",
+    "classId": "class-11",
+    "subjectId": "sub-11-chem",
+    "textbookId": "tb-11-chem",
+    "textbookTitle": {
+      "en": "Class 11 Atomic Structure & Quantum Numbers",
+      "te": "పరమాణు నిర్మాణం & క్వాంటం సంఖ్యలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Atomic Structure & Quantum Numbers",
+      "te": "పరమాణు నిర్మాణం & క్వాంటం సంఖ్యలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-11-chem-1-1",
+        "title": {
+          "en": "1.1 Orbitals, Electron Capacity & Bond Order",
+          "te": "1.1 ఆర్బిటాళ్ళు & రసాయన బంధం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-11-chem-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Pauli exclusion and 2n² shell capacity govern electron distribution across s, p, d, f orbitals.",
+              "te": "కక్ష్యలో గరిష్ట ఎలక్ట్రాన్లు 2n²; s, p, d, f ఉపకక్ష్యలలో ఎలక్ట్రాన్ విన్యాసం."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-11-bio-1",
+    "classId": "class-11",
+    "subjectId": "sub-11-bio",
+    "textbookId": "tb-11-bio",
+    "textbookTitle": {
+      "en": "Class 11 Biological Classification & Plant Kingdom",
+      "te": "జీవుల వర్గీకరణ & వృక్ష రాజ్యం"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Biological Classification & Plant Kingdom",
+      "te": "జీవుల వర్గీకరణ & వృక్ష రాజ్యం"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-11-bio-1-1",
+        "title": {
+          "en": "1.1 Five-Kingdom Classification & Vascular Tissues",
+          "te": "1.1 ఐదు రాజ్యాల వర్గీకరణ & ప్రసరణ కణజాలం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-11-bio-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Whittaker's 5 kingdoms; Xylem conducts water/minerals while Phloem transports food.",
+              "te": "విట్టేకర్ 5 రాజ్యాల వర్గీకరణ; దారువు నీటిని, పోషక కణజాలం ఆహారాన్ని రవాణా చేస్తాయి."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-11-math-1",
+    "classId": "class-11",
+    "subjectId": "sub-11-math",
+    "textbookId": "tb-11-math",
+    "textbookTitle": {
+      "en": "Class 11 Sets, Permutations & Sequences",
+      "te": "సమితులు, ప్రస్తారాలు & శ్రేఢులు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Sets, Permutations & Sequences",
+      "te": "సమితులు, ప్రస్తారాలు & శ్రేఢులు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-11-math-1-1",
+        "title": {
+          "en": "1.1 Subset Count & Combinatorics nCr",
+          "te": "1.1 ఉపసమితుల సంఖ్య & సంచయాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-11-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "A finite set with n elements has 2ⁿ total subsets; combinations nCr = n! / (r!(n-r)!).",
+              "te": "n మూలకాలు గల సమితికి 2ⁿ ఉపసమితులు ఉంటాయి; సంచయ సూత్రం nCr = n!/(r!(n-r)!)."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-11-geo-1",
+    "classId": "class-11",
+    "subjectId": "sub-11-geo",
+    "textbookId": "tb-11-geo",
+    "textbookTitle": {
+      "en": "Class 11 Geomorphology & Indian Monsoon",
+      "te": "భూస్వరూప శాస్త్రం & భారత రుతుపవనాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Geomorphology & Indian Monsoon",
+      "te": "భూస్వరూప శాస్త్రం & భారత రుతుపవనాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-11-geo-1-1",
+        "title": {
+          "en": "1.1 Continental Drift, ITCZ & Black Soil",
+          "te": "1.1 ఖండచలన సిద్ధాంతం & నల్లరేగడి నేలలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-11-geo-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Regur (Black soil) formed from Deccan lava traps is ideal for cotton; ITCZ shift drives monsoons.",
+              "te": "దక్కన్ లావా వల్ల ఏర్పడిన నల్లరేగడి నేల పత్తి సాగుకు అత్యంత అనుకూలం."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-11-eco-1",
+    "classId": "class-11",
+    "subjectId": "sub-11-eco",
+    "textbookId": "tb-11-eco",
+    "textbookTitle": {
+      "en": "Class 11 Economic Statistics & 1991 Reforms",
+      "te": "ఆర్థిక గణాంకాలు & 1991 సంస్కరణలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Economic Statistics & 1991 Reforms",
+      "te": "ఆర్థిక గణాంకాలు & 1991 సంస్కరణలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-11-eco-1-1",
+        "title": {
+          "en": "1.1 Mean, Median & LPG Reforms (1991)",
+          "te": "1.1 సగటు, మధ్యగతం & 1991 ఆర్థిక సంస్కరణలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-11-eco-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "1991 LPG reforms opened India's economy via Liberalisation, Privatisation, and Globalisation.",
+              "te": "1991 లో భారతదేశం సరళీకరణ, ప్రైవేటీకరణ, ప్రపంచీకరణ (LPG) సంస్కరణలు చేపట్టింది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-12-phy-1",
+    "classId": "class-12",
+    "subjectId": "sub-12-phy",
+    "textbookId": "tb-12-phy",
+    "textbookTitle": {
+      "en": "Class 12 Optics, Electrostatics & Semiconductors",
+      "te": "దృశాశాస్త్రం, స్థిరవిద్యుత్ & అర్ధవాహకాలు"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Optics, Electrostatics & Semiconductors",
+      "te": "దృశాశాస్త్రం, స్థిరవిద్యుత్ & అర్ధవాహకాలు"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-12-phy-1-1",
+        "title": {
+          "en": "1.1 Snell's Law, Capacitance & P-N Junction",
+          "te": "1.1 స్నెల్ నియమం & అర్ధవాహకాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-12-phy-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Total Internal Reflection enables optical fibres; p-n diodes allow unidirectional current.",
+              "te": "సంపూర్ణాంతర పరావర్తనం ఆప్టికల్ ఫైబర్లకు, p-n డయోడ్ ఏకదిశా ప్రవాహానికి ఆధారం."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-12-chem-1",
+    "classId": "class-12",
+    "subjectId": "sub-12-chem",
+    "textbookId": "tb-12-chem",
+    "textbookTitle": {
+      "en": "Class 12 Electrochemistry, Kinetics & Solutions",
+      "te": "విద్యుత్ రసాయన శాస్త్రం & గతికశాస్త్రం"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Electrochemistry, Kinetics & Solutions",
+      "te": "విద్యుత్ రసాయన శాస్త్రం & గతికశాస్త్రం"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-12-chem-1-1",
+        "title": {
+          "en": "1.1 Raoult's Law, Rate Constant & Half-Life",
+          "te": "1.1 రౌల్ట్ నియమం & అర్ధాయువు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-12-chem-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "For a first-order reaction, half-life t₁/₂ = 0.693 / k is independent of initial concentration.",
+              "te": "మొదటి క్రమ చర్య అర్ధాయువు t₁/₂ = 0.693 / k ప్రారంభ గాఢతపై ఆధారపడదు."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-12-math-1",
+    "classId": "class-12",
+    "subjectId": "sub-12-math",
+    "textbookId": "tb-12-math",
+    "textbookTitle": {
+      "en": "Class 12 Matrices, Determinants & Integrals",
+      "te": "మాత్రికలు, నిర్ధారకాలు & సమాకలనం"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Matrices, Determinants & Integrals",
+      "te": "మాత్రికలు, నిర్ధారకాలు & సమాకలనం"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-12-math-1-1",
+        "title": {
+          "en": "1.1 Determinant Singular Matrix & Definite Integrals",
+          "te": "1.1 మాత్రిక నిర్ధారకం & సమాకలనాలు"
+        },
+        "paragraphs": [
+          {
+            "id": "para-12-math-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "A square matrix has no inverse if its determinant equals zero (singular matrix); ∫cos x dx = sin x + C.",
+              "te": "నిర్ధారకం సున్నా అయితే ఆ మాత్రికకు విలోమం ఉండదు; ∫cos x dx = sin x + C."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch-12-his-1",
+    "classId": "class-12",
+    "subjectId": "sub-12-his",
+    "textbookId": "tb-12-his",
+    "textbookTitle": {
+      "en": "Class 12 Medieval Bhakti & Modern Indian Freedom",
+      "te": "భక్తి ఉద్యమం & భారత స్వాతంత్ర్య పోరాటం"
+    },
+    "edition": "Curriculum Aligned Practice Unit",
+    "chapterNumber": 1,
+    "title": {
+      "en": "Medieval Bhakti & Modern Indian Freedom",
+      "te": "భక్తి ఉద్యమం & భారత స్వాతంత్ర్య పోరాటం"
+    },
+    "pageRef": "Curriculum Unit 1",
+    "sourceVerified": true,
+    "published": true,
+    "isDemoSample": true,
+    "sections": [
+      {
+        "id": "sec-12-his-1-1",
+        "title": {
+          "en": "1.1 Gandhian Movements & Vijayanagara Empire",
+          "te": "1.1 గాంధేయ ఉద్యమాలు & విజయనగర సామ్రాజ్యం"
+        },
+        "paragraphs": [
+          {
+            "id": "para-12-his-1-1-a",
+            "label": "P1.1",
+            "summary": {
+              "en": "Sri Krishnadevaraya of Tuluva dynasty wrote Amuktamalyada; 1930 Dandi March launched Civil Disobedience.",
+              "te": "శ్రీకృష్ణదేవరాయలు ఆముక్తమాల్యద రచించారు; 1930 దండి యాత్ర శాసనోల్లంఘన ఉద్యమాన్ని ప్రారంభించింది."
+            },
+            "sourceVerified": true
+          }
+        ]
+      }
+    ]
+  }
+]

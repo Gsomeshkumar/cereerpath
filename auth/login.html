@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerPath | Login — Build Your Dream Career</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/validation.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+</head>
+<body>
+  <div class="auth-shell--bright">
+    <!-- Flowing Cobalt & Violet Curved Wave Backdrop -->
+    <svg class="login-v3-bg-svg" viewBox="0 0 1440 820" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="cpBlueWave" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#2563EB"/>
+          <stop offset="55%" stop-color="#1D4ED8"/>
+          <stop offset="100%" stop-color="#4338CA"/>
+        </linearGradient>
+        <linearGradient id="cpVioletAccent" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.92"/>
+          <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.88"/>
+        </linearGradient>
+      </defs>
+      <!-- Right sweeping cobalt wave behind card -->
+      <path d="M980,0 L1440,0 L1440,820 L0,820 L0,760 C260,805 640,745 785,620 C935,490 885,200 980,0 Z" fill="url(#cpBlueWave)"/>
+      <!-- Soft inner violet wave curve -->
+      <path d="M1120,0 L1440,0 L1440,820 L740,820 C960,720 1120,420 1120,0 Z" fill="url(#cpVioletAccent)"/>
+      <!-- Subtle soft lavender cloud circles -->
+      <circle cx="140" cy="180" r="220" fill="#E0E7FF" fill-opacity="0.45"/>
+      <circle cx="520" cy="480" r="240" fill="#DDD6FE" fill-opacity="0.32"/>
+    </svg>
+
+    <!-- Top Navigation Header -->
+    <header class="login-v3-topbar">
+      <a class="login-v3-brand" href="login.html">
+        <svg width="42" height="36" viewBox="0 0 42 36" fill="none" aria-hidden="true">
+          <path d="M21 3L3 11.5L21 20L39 11.5L21 3Z" fill="url(#cpBlueWave)"/>
+          <path d="M10 15.5V23.5C10 26.8 14.9 29.5 21 29.5C27.1 29.5 32 26.8 32 23.5V15.5L21 21L10 15.5Z" fill="#4338CA"/>
+          <path d="M36 13.5V25" stroke="#6D28D9" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="36" cy="26.5" r="2" fill="#F59E0B"/>
+        </svg>
+        <span>
+          <span class="login-v3-brand-name">CareerPath</span>
+          <span class="login-v3-brand-sub">Build Your Dream Career.</span>
+        </span>
+      </a>
+
+      <nav class="login-v3-nav" aria-label="Quick Links">
+        <a href="../index.html">Home</a>
+        <a href="../pages/books-library.html">Books Library</a>
+        <a href="../syllabus/index.html">All India Syllabus</a>
+        <a href="../pages/resource-library.html">Resources ▾</a>
+        <a href="../pages/mock-test.html">Mock Tests</a>
+      </nav>
+
+      <div class="login-v3-top-actions">
+        <div class="login-v3-lang-pill" role="group" aria-label="Language">
+          <button type="button" class="auth-lang-btn" data-lang="en">EN</button>
+          <button type="button" class="auth-lang-btn" data-lang="te">తెలుగు</button>
+        </div>
+        <a class="login-v3-top-cta" href="register.html">Create Account &rarr;</a>
+      </div>
+    </header>
+
+    <!-- Main Split Content -->
+    <main class="login-v3-main">
+      <!-- Left Welcome + Student Illustration + Trust Stats -->
+      <section class="login-v3-hero-left">
+        <div class="login-v3-badge">
+          <span aria-hidden="true">✨</span>
+          <span>Your Career Companion</span>
+        </div>
+
+        <div class="login-v3-hero-body">
+          <div>
+            <h1 class="login-v3-headline">
+              Welcome
+              <span class="login-v3-back-word">
+                Back!
+                <svg class="login-v3-brush" viewBox="0 0 180 14" fill="none" aria-hidden="true">
+                  <path d="M4 10 C50 3 125 3 176 8" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+            <p class="login-v3-subhead">Your Next Career Move<br>Starts Here.</p>
+            <p class="login-v3-desc">
+              Log in to continue your personalized career guidance, skill assessments, and explore new opportunities.
+            </p>
+
+            <div class="login-v3-features">
+              <div class="login-v3-feat-item">
+                <span class="login-v3-feat-icon" aria-hidden="true">🧭</span>
+                <span>Discover Career Paths</span>
+              </div>
+              <div class="login-v3-feat-item">
+                <span class="login-v3-feat-icon" aria-hidden="true">📈</span>
+                <span>Build In-Demand Skills</span>
+              </div>
+              <div class="login-v3-feat-item">
+                <span class="login-v3-feat-icon" aria-hidden="true">🎯</span>
+                <span>Get Expert Guidance</span>
+              </div>
+              <div class="login-v3-feat-item">
+                <span class="login-v3-feat-icon" aria-hidden="true">🏆</span>
+                <span>Achieve Your Goals</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="login-v3-illus-box">
+            <img src="../assets/images/login-bright-student.svg" alt="Student sitting with laptop, backpack, stacked books, graduation cap, and glowing lightbulb" width="345" height="280">
+          </div>
+        </div>
+
+        <div class="login-v3-stats-bar" aria-label="Platform Highlights">
+          <div class="login-v3-stat">
+            <span style="font-size:1.45rem;" aria-hidden="true">👥</span>
+            <div>
+              <span class="login-v3-stat-val">1M+</span>
+              <span class="login-v3-stat-lbl">Students Trust Us</span>
+            </div>
+          </div>
+          <div class="login-v3-stat">
+            <span style="font-size:1.45rem;color:#F59E0B;" aria-hidden="true">★</span>
+            <div>
+              <span class="login-v3-stat-val">4.8/5</span>
+              <span class="login-v3-stat-lbl">User Rating</span>
+            </div>
+          </div>
+          <div class="login-v3-stat">
+            <span style="font-size:1.45rem;" aria-hidden="true">🚀</span>
+            <div>
+              <span class="login-v3-stat-val">95%</span>
+              <span class="login-v3-stat-lbl">Career Success Rate</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Pure-White Login Card -->
+      <section class="auth-card-wrap">
+        <div class="login-v3-card">
+          <div class="login-v3-tabs" role="tablist" aria-label="Authentication Mode">
+            <a class="login-v3-tab active" href="login.html" role="tab" aria-selected="true">
+              <span aria-hidden="true">🔒</span>
+              <span>Login</span>
+            </a>
+            <a class="login-v3-tab" href="register.html" role="tab" aria-selected="false">
+              <span aria-hidden="true">👤+</span>
+              <span>Create Account</span>
+            </a>
+          </div>
+
+          <div class="login-v3-card-head">
+            <h2>Login to Your Account</h2>
+            <p>Enter your email and password to continue</p>
+          </div>
+
+          <div id="lg-alert" class="auth-alert" role="alert"></div>
+
+          <form id="login-form" class="auth-form-grid" novalidate>
+            <div class="auth-field full">
+              <label class="login-v3-label" for="lg-email">
+                <span style="color:#4F46E5;" aria-hidden="true">✉️</span> Email Address *
+              </label>
+              <div class="auth-input-wrap">
+                <span class="login-v2-input-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="M22 7l-10 6L2 7"/>
+                  </svg>
+                </span>
+                <input id="lg-email" name="email" type="email" class="auth-input login-v3-input" autocomplete="email" required placeholder="you@example.com">
+              </div>
+              <span class="auth-field-err" id="err-lg-email"></span>
+            </div>
+
+            <div class="auth-field full">
+              <label class="login-v3-label" for="lg-password">
+                <span style="color:#4F46E5;" aria-hidden="true">🔒</span> Password *
+              </label>
+              <div class="auth-input-wrap">
+                <span class="login-v2-input-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2"/>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                  </svg>
+                </span>
+                <input id="lg-password" name="password" type="password" class="auth-input login-v3-input has-toggle" autocomplete="current-password" required placeholder="Enter your password">
+                <button type="button" class="login-v2-eye-btn" id="lg-pw-toggle" aria-label="Show password" title="Show / Hide Password">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </button>
+              </div>
+              <span class="auth-field-err" id="err-lg-password"></span>
+            </div>
+
+            <div class="auth-field full auth-options-row">
+              <label class="auth-check-label" for="lg-remember">
+                <input id="lg-remember" type="checkbox" checked>
+                <span>Remember Me</span>
+              </label>
+              <a class="auth-text-link" href="forgot-password.html">Forgot Password?</a>
+            </div>
+
+            <div class="auth-field full">
+              <button type="submit" class="login-v3-submit">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+                  <polyline points="10 17 15 12 10 7"/>
+                  <line x1="15" y1="12" x2="3" y2="12"/>
+                </svg>
+                <span>Login</span>
+              </button>
+            </div>
+          </form>
+
+          <div class="auth-divider">or continue with</div>
+
+          <div class="login-v2-social-grid">
+            <button type="button" id="lg-google-btn" class="login-v2-social-btn" title="Sign in with Demo Google Profile">
+              <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.09.73-2.48 1.16-4.22 1.16-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.03 21.14 7.19 24 12 24z"/>
+                <path fill="#FBBC05" d="M5.03 14.02A7.19 7.19 0 0 1 4.65 12c0-.7.13-1.38.38-2.02V6.84H1.02A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.02 5.16l4.01-3.14z"/>
+                <path fill="#EA4335" d="M12 4.75c1.8 0 3.41.62 4.68 1.84l3.51-3.51C18.07 1.19 15.3 0 12 0 7.19 0 3.03 2.86 1.02 6.84l4.01 3.14C6.01 6.94 8.76 4.75 12 4.75z"/>
+              </svg>
+              <span>Continue with Google</span>
+            </button>
+
+            <button type="button" id="lg-microsoft-btn" class="login-v2-social-btn" title="Sign in with Demo Microsoft Profile">
+              <svg width="16" height="16" viewBox="0 0 21 21" aria-hidden="true">
+                <rect x="1" y="1" width="9" height="9" fill="#F25022"/>
+                <rect x="11" y="1" width="9" height="9" fill="#7FBA00"/>
+                <rect x="1" y="11" width="9" height="9" fill="#00A4EF"/>
+                <rect x="11" y="11" width="9" height="9" fill="#FFB900"/>
+              </svg>
+              <span>Continue with Microsoft</span>
+            </button>
+          </div>
+
+          <div class="login-v3-privacy">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+            <div>
+              <strong>Your data is safe and secure with us.</strong>
+              <button type="button" id="lg-privacy-info" class="login-v2-privacy-link" style="color:#475569;font-weight:500;">We never share your information.</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      var emailInp = document.getElementById('lg-email');
+      var pwInp = document.getElementById('lg-password');
+      var rememberChk = document.getElementById('lg-remember');
+      var toggleBtn = document.getElementById('lg-pw-toggle');
+      var alertEl = document.getElementById('lg-alert');
+
+      function syncLangButtons() {
+        var cur = CP.lang ? CP.lang.getLanguage() : 'en';
+        document.querySelectorAll('.auth-lang-btn').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-lang') === cur);
+        });
+      }
+      document.querySelectorAll('.auth-lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (CP.lang) CP.lang.setLanguage(btn.getAttribute('data-lang'));
+          syncLangButtons();
+        });
+      });
+      syncLangButtons();
+
+      function showAlert(msg, kind) {
+        alertEl.textContent = msg;
+        alertEl.className = 'auth-alert show ' + (kind || 'error');
+      }
+
+      function setFieldError(id, msg) {
+        var inp = document.getElementById('lg-' + id);
+        var err = document.getElementById('err-lg-' + id);
+        if (err) err.textContent = msg || '';
+        if (inp) inp.classList.toggle('is-invalid', Boolean(msg));
+      }
+
+      toggleBtn.addEventListener('click', function () {
+        var hidden = pwInp.type === 'password';
+        pwInp.type = hidden ? 'text' : 'password';
+        toggleBtn.setAttribute('aria-label', hidden ? 'Hide password' : 'Show password');
+      });
+
+      var regFlag = CP.router.getParam('registered', '');
+      var regEmail = CP.router.getParam('email', '');
+      var loggedOut = CP.router.getParam('loggedOut', '');
+      if (regEmail) emailInp.value = regEmail;
+      if (regFlag === '1') {
+        showAlert('Account created successfully! Please log in with your email and password.', 'success');
+      } else if (loggedOut === '1') {
+        showAlert('You have logged out safely. Sign in anytime to resume learning.', 'info');
+      }
+
+      document.getElementById('login-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        setFieldError('email', '');
+        setFieldError('password', '');
+        alertEl.className = 'auth-alert';
+
+        var check = CP.validation.validateLogin({
+          email: emailInp.value,
+          password: pwInp.value
+        });
+        if (!check.ok) {
+          if (check.errors.email) setFieldError('email', check.errors.email);
+          if (check.errors.password) setFieldError('password', check.errors.password);
+          showAlert('Please correct the highlighted fields below.', 'error');
+          return;
+        }
+
+        var res = CP.auth.loginDemoUser(emailInp.value, pwInp.value, rememberChk.checked);
+        if (!res.ok) {
+          showAlert(res.error, 'error');
+          return;
+        }
+
+        showAlert('Login successful! Welcome back, ' + res.user.fullName + '. Redirecting to CareerPath...', 'success');
+        setTimeout(function () {
+          CP.router.navigate('index.html');
+        }, 450);
+      });
+
+      function signInWithDemoProvider(provider) {
+        var demoUser = CP.auth.createQuickDemoStudent();
+        showAlert('Frontend Demo: Signed in via ' + provider + ' as ' + demoUser.fullName + '. Redirecting...', 'success');
+        setTimeout(function () {
+          CP.router.navigate('index.html');
+        }, 400);
+      }
+
+      document.getElementById('lg-google-btn').addEventListener('click', function () {
+        signInWithDemoProvider('Google Demo');
+      });
+
+      document.getElementById('lg-microsoft-btn').addEventListener('click', function () {
+        signInWithDemoProvider('Microsoft Demo');
+      });
+
+      document.getElementById('lg-privacy-info').addEventListener('click', function () {
+        showAlert('Frontend Demo Notice: Session state is saved locally in your browser (LocalStorage / SessionStorage). Plain-text passwords are never stored; use demo credentials only.', 'info');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+/* Communication & Personality Development Academy - Core Dashboard & Shared UI */
+.cm-subnav {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 10px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  box-shadow: var(--cp-shadow-xs);
+}
+
+.cm-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: var(--cp-radius-full);
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  color: var(--cp-text-700);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all var(--cp-transition);
+}
+
+.cm-pill:hover {
+  border-color: var(--cp-purple-600);
+  color: var(--cp-purple-600);
+  background: var(--cp-purple-50);
+}
+
+.cm-pill.active {
+  background: var(--cp-purple-600);
+  border-color: var(--cp-purple-600);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(109, 61, 245, 0.25);
+}
+
+.cm-hero {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-top: 4px solid var(--cp-purple-600);
+  border-radius: var(--cp-radius-xl);
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  box-shadow: var(--cp-shadow-md);
+}
+
+.cm-hero-tagline {
+  color: var(--cp-purple-600);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.cm-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 14px;
+}
+
+.cm-kpi-card {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 16px;
+  box-shadow: var(--cp-shadow-xs);
+}
+
+.cm-kpi-card strong {
+  display: block;
+  font-family: var(--cp-font-display);
+  font-size: 1.5rem;
+  color: var(--cp-purple-600);
+  line-height: 1.15;
+}
+
+.cm-kpi-card span {
+  font-size: 0.8rem;
+  color: var(--cp-text-500);
+}
+
+.cm-bilingual-box {
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  border-left: 4px solid #3B82F6;
+  border-radius: var(--cp-radius-sm);
+  padding: 12px 14px;
+}
+
+.cm-badge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+}
+
+.cm-badge-card {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cm-badge-card.earned {
+  border-color: var(--cp-gold-500);
+  box-shadow: 0 6px 18px rgba(214, 173, 85, 0.16);
+}
+
+.cm-cert-card {
+  background: var(--cp-white);
+  border: 3px double var(--cp-gold-500);
+  border-radius: var(--cp-radius-xl);
+  padding: 28px;
+  text-align: center;
+  box-shadow: var(--cp-shadow-md);
+}

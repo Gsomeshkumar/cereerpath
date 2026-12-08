@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Build Your Dream Career</title>
+  <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/variables.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/what-next/what-next.css">
+  <link rel="stylesheet" href="../../css/what-next/career-comparison.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+  <script defer src="../../js/storage.js"></script>
+  <script defer src="../../js/language.js"></script>
+  <script defer src="../../js/router.js"></script>
+  <script defer src="../../js/app-data.js"></script>
+  <script defer src="../../js/content-manager.js"></script>
+  <script defer src="../../js/auth.js"></script>
+  <script defer src="../../js/session.js"></script>
+  <script defer src="../../js/app.js"></script>
+  <script defer src="../../js/what-next/storage.js"></script>
+  <script defer src="../../js/what-next/education-data.js"></script>
+  <script defer src="../../js/what-next/career-comparison.js"></script>
+  <script defer src="../../js/what-next/what-next-engine.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <nav id="wn-subnav" aria-label="What Next Navigation"></nav>
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Career &amp; Education Path Comparison</h1>
+              <p class="page-subtitle">Compare up to 4 pathways side-by-side across eligibility, duration, estimated cost, skills, exams, flexibility, and trade-offs.</p>
+            </div>
+          </div>
+          <div id="wn-compare-root" style="display:flex;flex-direction:column;gap:16px;"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.whatNext.ready(function () {
+        CP.wnCompare.initPage();
+      });
+    });
+  </script>
+</body>
+</html>

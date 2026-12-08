@@ -1,0 +1,149 @@
+{
+  "studyTopics": [
+    {
+      "keywords": ["ohm", "resistance", "current", "voltage", "circuit", "electricity"],
+      "title": { "en": "Ohm's Law, Resistance & Electric Circuits", "te": "ఓమ్ నియమం, నిరోధం మరియు విద్యుత్ వలయాలు" },
+      "simpleEn": "Ohm's Law says electric current (I) through a conductor is directly proportional to voltage (V) at constant temperature: V = I * R. Series connections add resistances together (R_total = R1 + R2), while parallel paths split current and lower total resistance (1/R_total = 1/R1 + 1/R2).",
+      "simpleTe": "స్థిర ఉష్ణోగ్రత వద్ద వాహకం గుండా ప్రవహించే విద్యుత్ ప్రవాహం (I), వోల్టేజ్ (V) కు అనులోమానుపాతంలో ఉంటుంది (V = IR). శ్రేణిలో నిరోధాలు కూడబడతాయి; సమాంతరంలో మొత్తం నిరోధం తగ్గుతుంది.",
+      "points": [
+        "Formula: V = I × R (SI units: Volt V, Ampere A, Ohm Ω).",
+        "Series circuits share identical current; parallel branches share identical voltage.",
+        "Joule's heating law: H = I²Rt and electrical power P = VI = I²R = V²/R."
+      ],
+      "example": "Example: A 12V battery connected across a 4Ω resistor draws I = V / R = 12 / 4 = 3 Amperes.",
+      "practiceQ": "Two 6Ω resistors connected in parallel have equivalent resistance equal to: A) 12Ω  B) 6Ω  C) 3Ω  D) 1.5Ω (Answer: C — 3Ω)",
+      "followUps": ["Explain series vs parallel numerical example", "Give 3 Electricity MCQs", "Summarize Joule's Law"]
+    },
+    {
+      "keywords": ["quadratic", "discriminant", "roots", "algebra", "equation", "polynomial"],
+      "title": { "en": "Quadratic Equations & Discriminant Nature", "te": "వర్గ సమీకరణాలు మరియు విచక్షిణి" },
+      "simpleEn": "A quadratic equation ax² + bx + c = 0 (a != 0) forms a parabola. Its discriminant D = b² - 4ac tells us what kind of roots exist before solving: D > 0 means two distinct real roots, D = 0 means two equal real roots, and D < 0 means no real roots.",
+      "simpleTe": "వర్గ సమీకరణం ax² + bx + c = 0 లో D = b² - 4ac విలువ మూలాల స్వభావాన్ని తెలుపుతుంది. D > 0 అయితే రెండు విభిన్న వాస్తవ మూలాలు, D = 0 అయితే సమాన మూలాలు ఉంటాయి.",
+      "points": [
+        "Quadratic formula: x = (-b ± √(b² - 4ac)) / (2a).",
+        "Sum of roots (α + β) = -b/a; Product of roots (αβ) = c/a.",
+        "Graphical meaning: Real roots equal x-axis intercepts of y = ax² + bx + c."
+      ],
+      "example": "Example: For x² - 5x + 6 = 0, D = (-5)² - 4(1)(6) = 25 - 24 = 1 > 0 -> Distinct roots x = 2 and x = 3.",
+      "practiceQ": "For what value of k does x² + kx + 9 = 0 have equal roots? (Answer: k = ±6 because k² - 36 = 0)",
+      "followUps": ["Solve a word problem using quadratics", "Explain α + β formulas", "Quiz me on Maths MCQs"]
+    },
+    {
+      "keywords": ["article 32", "fundamental rights", "constitution", "polity", "writs", "ambedkar"],
+      "title": { "en": "Indian Constitution — Fundamental Rights & Article 32", "te": "భారత రాజ్యాంగం — ప్రాథమిక హక్కులు & ఆర్టికల్ 32" },
+      "simpleEn": "Part III (Articles 12–35) of the Indian Constitution guarantees Fundamental Rights. Article 32 enables citizens to move the Supreme Court directly via writs (Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto) whenever Fundamental Rights are violated.",
+      "simpleTe": "భారత రాజ్యాంగంలోని 3వ భాగంలో ఆర్టికల్ 12–35 ప్రాథమిక హక్కులను కలిగి ఉంటాయి. హక్కుల ఉల్లంఘన జరిగితే ఆర్టికల్ 32 ద్వారా సుప్రీంకోర్టును ఆశ్రయించవచ్చు.",
+      "points": [
+        "6 Fundamental Rights after the 44th Amendment (Right to Property became legal right Art. 300A).",
+        "Supreme Court issues writs under Art. 32; High Courts also issue writs under Art. 226.",
+        "Dr. B.R. Ambedkar called Article 32 the 'heart and soul of the Constitution'."
+      ],
+      "example": "Example: Habeas Corpus literally means 'to have the body of', protecting individuals from unlawful detention.",
+      "practiceQ": "Which writ commands a public official to perform a mandatory public duty? (Answer: Mandamus)",
+      "followUps": ["Explain Art 32 vs Art 226", "Summarize Fundamental Duties", "Ask me 2 Polity PYQ-style questions"]
+    },
+    {
+      "keywords": ["dna", "genetics", "biology", "replication", "transcription", "cell", "photosynthesis"],
+      "title": { "en": "Molecular Biology — DNA, Replication & Gene Expression", "te": "జీవశాస్త్రం — DNA & జన్యు వ్యక్తీకరణ" },
+      "simpleEn": "DNA stores genetic instructions in a double helix of complementary base pairs (Adenine pairs with Thymine via 2 H-bonds; Guanine pairs with Cytosine via 3 H-bonds). Before cell division, DNA replicates semi-conservatively so each daughter helix preserves one original strand.",
+      "simpleTe": "DNA అనేది డబుల్ హెలిక్స్ నిర్మాణం, ఇందులో A=T మరియు G≡C జతలుగా ఉంటాయి. కణ విభజనకు ముందు సెమీ-కన్జర్వేటివ్ పద్ధతిలో ప్రతికృతి చెందుతుంది.",
+      "points": [
+        "Central Dogma: DNA -> (Transcription) -> mRNA -> (Translation) -> Protein.",
+        "DNA polymerase synthesizes DNA strictly in the 5' -> 3' direction.",
+        "Photosynthesis (chloroplast): Light reaction makes ATP + NADPH; Calvin cycle fixes CO2."
+      ],
+      "example": "Example: By Chargaff's rule, if a dsDNA sample contains 22% Adenine, Thymine = 22%, and Guanine = Cytosine = 28%.",
+      "practiceQ": "Which enzyme unwinds the DNA double helix during replication? (Answer: DNA Helicase)",
+      "followUps": ["Explain Transcription vs Translation", "Explain Chargaff numerical", "Photosynthesis steps"]
+    },
+    {
+      "keywords": ["sql", "dbms", "database", "algorithm", "python", "coding", "normalization", "data structure"],
+      "title": { "en": "Computer Science — SQL, DBMS Normalization & Algorithms", "te": "కంప్యూటర్ సైన్స్ — SQL, DBMS & అల్గారిథమ్స్" },
+      "simpleEn": "Relational databases reduce duplicate anomalies via Normalization (1NF atomic values, 2NF full key dependency, 3NF no transitive dependency). Algorithms measure scaling efficiency using Big-O notation: O(log N) Binary Search stays fast even across millions of sorted records.",
+      "simpleTe": "డేటాబేస్ నార్మలైజేషన్ (1NF–3NF) డేటా పునరావృతాన్ని తగ్గిస్తుంది. అల్గారిథమ్ వేగాన్ని Big-O ద్వారా కొలుస్తారు.",
+      "points": [
+        "SQL WHERE filters rows before GROUP BY; HAVING filters grouped aggregates after GROUP BY.",
+        "ACID properties: Atomicity, Consistency, Isolation, Durability.",
+        "Common structures: HashMap O(1) avg lookup, Binary Search Tree O(log N) balanced search."
+      ],
+      "example": "Example: SELECT dept, COUNT(*) FROM employees GROUP BY dept HAVING COUNT(*) > 5;",
+      "practiceQ": "Which normal form eliminates partial dependencies on a composite primary key? (Answer: Second Normal Form / 2NF)",
+      "followUps": ["Explain INNER JOIN vs LEFT JOIN", "Give Big-O cheat sheet", "Ask 3 Python/SQL interview questions"]
+    },
+    {
+      "keywords": ["grammar", "tense", "english", "vocabulary", "communication", "writing", "speaking", "interview"],
+      "title": { "en": "English Communication, Grammar & STAR Interview Method", "te": "ఆంగ్ల వ్యాకరణం, కమ్యూనికేషన్ & ఇంటర్వ్యూ నైపుణ్యాలు" },
+      "simpleEn": "Clear English relies on matching verb tense to timeline (Simple vs Continuous vs Perfect) and keeping sentences active and concise. In interviews, structure experience using STAR: Situation, Task, Action, and measurable Result.",
+      "simpleTe": "స్పష్టమైన ఇంగ్లీష్ కోసం కాలాలు (Tenses) సరిగ్గా వాడాలి. ఇంటర్వ్యూలలో STAR పద్ధతిలో సమాధానాలు చెప్పాలి.",
+      "points": [
+        "Present Perfect Continuous ('has been studying since morning') shows ongoing action started in the past.",
+        "Use specific email subjects, polite greetings, and one clear ask per paragraph.",
+        "For Telugu-to-English speakers: avoid literal translations; check Subject + Verb + Object order."
+      ],
+      "example": "Correction: 'Did he went yesterday?' -> 'Did he go yesterday?' (After 'did', always use base verb V1).",
+      "practiceQ": "Identify the error: 'She do not have enough time.' (Answer: Should be 'She does not have enough time.')",
+      "followUps": ["Translate Telugu sentence to natural English", "Give 5 interview STAR tips", "Grammar quiz question"]
+    }
+  ],
+  "careerAdvisorMatrix": {
+    "SSC / Class 10": {
+      "summary": "After SSC / 10th, choose between broader academic flexibility (Intermediate 10+2) or hands-on technical entry (Diploma / ITI).",
+      "pathways": [
+        { "goal": "Engineering / Tech", "route": "Intermediate MPC (10+2) -> B.Tech / B.E / BCA (or Polytechnic Diploma -> ECET B.Tech)", "exams": "Polytechnic CET, JEE Main, State EAPCET", "skills": ["Algebra & Trigonometry", "Physics Fundamentals", "Basic Coding (Python/HTML)"] },
+        { "goal": "Medicine / Healthcare", "route": "Intermediate BiPC -> MBBS / BDS / B.Pharm / B.Sc Nursing", "exams": "NEET UG, State Paramedical Entrance", "skills": ["Biology Diagrams", "Organic & Physical Chemistry", "Scientific Observation"] },
+        { "goal": "Civil Services / Law / Commerce", "route": "Intermediate MEC / CEC / HEC -> B.Com / BA / LLB -> UPSC / APPSC / CA", "exams": "CLAT, CUET UG, CA Foundation", "skills": ["Reading Speed", "Civic & Economic Literacy", "Clear Writing"] }
+      ]
+    },
+    "Intermediate (10+2)": {
+      "summary": "Intermediate unlocks undergraduate professional degrees, central universities, defence officer entries, and foundation commerce charters.",
+      "pathways": [
+        { "goal": "Engineering / Tech", "route": "B.Tech / B.E / Integrated M.Tech / BCA -> Software / Data / Core Engineer", "exams": "JEE Main/Adv, EAPCET, BITSAT, CUET", "skills": ["DSA & Programming", "Discrete Maths", "Problem Solving"] },
+        { "goal": "Government & Defence", "route": "NDA / CDS Officer Path or Any UG Degree -> UPSC / SSC CGL / Banking", "exams": "UPSC NDA, SSC CHSL, CUET UG", "skills": ["Current Affairs", "Quantitative Aptitude", "English Comprehension"] },
+        { "goal": "Commerce & Management", "route": "B.Com / BBA / CA / CMA / CS -> Financial Analyst / Auditor / MBA", "exams": "IPMAT, CUET, CA Foundation", "skills": ["Accounting", "Excel / Analytics", "Business Communication"] }
+      ]
+    },
+    "Diploma / ITI": {
+      "summary": "Diploma and ITI learners can either step into skilled technical employment/apprenticeships or upgrade via Lateral Entry B.Tech.",
+      "pathways": [
+        { "goal": "Engineering Upgrade", "route": "3-Yr Diploma -> ECET Lateral Entry (Direct 2nd Yr B.Tech)", "exams": "AP/TS ECET, SSC JE, RRB Technician/ALP", "skills": ["CAD / Core Lab Skills", "Engineering Maths", "Circuit/Mechanical Troubleshooting"] }
+      ]
+    },
+    "Degree (UG)": {
+      "summary": "Graduates have three primary tracks: Competitive Govt Examinations, Industry Tech/Analytics/Finance Careers, or Postgraduate Specialisation.",
+      "pathways": [
+        { "goal": "Civil Services & State Govt", "route": "Full-Time GS + Optional Strategy -> UPSC CSE, APPSC Group 1/2, TSPSC, SSC CGL, IBPS PO", "exams": "UPSC CSE, State PSC, SSC CGL, IBPS PO", "skills": ["Polity & Economy", "Answer Writing", "Reasoning & Quant Speed"] },
+        { "goal": "Industry & Tech", "route": "Portfolio Projects + Mock Interviews -> Software Developer / Data Analyst / Consultant", "exams": "GATE (for PSUs/M.Tech), CAT (MBA)", "skills": ["SQL & Python/JS", "Git & APIs", "STAR Behavioral Communication"] }
+      ]
+    },
+    "Postgraduate / PhD": {
+      "summary": "PG and PhD scholars unlock university teaching, CSIR/UGC research fellowships, principal investigator roles, and deep-tech industry R&D.",
+      "pathways": [
+        { "goal": "Teaching & Research", "route": "Masters + NET/GATE -> PhD -> Postdoctoral Fellow / Assistant Professor / Scientist", "exams": "UGC-NET, CSIR-NET, GATE, University PhD Interviews", "skills": ["Literature Synthesis", "Research Ethics (RPE)", "Grant Writing"] }
+      ]
+    }
+  },
+  "extraInterviewCategories": [
+    {
+      "id": "college-admission",
+      "name": { "en": "College Admission Interview", "te": "కళాశాల ప్రవేశ ఇంటర్వ్యూ" },
+      "questions": [
+        {
+          "q": "Why do you want to join this specific degree programme and what academic problem excites you most?",
+          "sample": "Connect your favorite subject from previous study with the department's curriculum and explain one career goal you hope to work toward.",
+          "tips": ["Cite a genuine project, lab, or subject topic.", "Show curiosity rather than generic praise."]
+        },
+        {
+          "q": "How will you manage coursework alongside co-curricular skills or research projects?",
+          "sample": "Explain your weekly planning routine (fixed study blocks, revision buffer, and active peer discussions).",
+          "tips": ["Give a realistic schedule example."]
+        }
+      ]
+    }
+  ],
+  "resumeSummaryTemplates": {
+    "School / Intermediate": "Dedicated {qual} student focusing on {skills}, seeking foundational learning opportunities and academic excellence in {goal}.",
+    "Degree / Fresher": "Motivated {qual} graduate/student skilled in {skills}, eager to contribute analytical rigor and project execution toward {goal}.",
+    "Postgraduate / Research": "Detail-oriented {qual} scholar specializing in {skills}, focused on research methodology, problem-solving, and advancing {goal}.",
+    "Competitive Aspirant": "Disciplined {qual} candidate building deep expertise in {skills} with strong analytical writing and structured preparation toward {goal}."
+  }
+}

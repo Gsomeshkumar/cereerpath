@@ -1,0 +1,111 @@
+/* CareerPath AI - Responsive Breakpoints */
+
+@media (max-width: 1260px) {
+  .home-top-grid,
+  .home-mid-grid,
+  .home-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+  .quick-strip-6 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .main-with-right {
+    grid-template-columns: 1fr;
+  }
+  .app-right-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 992px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "topbar"
+      "main"
+      "footer";
+  }
+  .topbar-menu-btn {
+    display: inline-flex;
+  }
+  .app-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    z-index: var(--cp-z-drawer);
+    transform: translateX(-100%);
+    transition: transform var(--cp-transition);
+    box-shadow: var(--cp-shadow-lg);
+  }
+  .app-sidebar.open {
+    transform: translateX(0);
+  }
+  .hero-banner {
+    grid-template-columns: 1fr;
+  }
+  .test-shell {
+    grid-template-columns: 1fr;
+  }
+  .palette-card {
+    position: static;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-4,
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .app-main {
+    padding: 14px 14px 28px;
+  }
+  .app-topbar {
+    padding: 10px 14px;
+  }
+  .topbar-search-form {
+    max-width: none;
+  }
+  .kbd-chip {
+    display: none;
+  }
+  .quick-strip-6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-banner {
+    padding: 20px 16px;
+  }
+  .hero-search-wrap {
+    border-radius: 14px;
+    padding: 8px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .form-grid,
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .bar-row {
+    grid-template-columns: 110px 1fr 48px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .quick-strip-6 {
+    grid-template-columns: 1fr;
+  }
+  .btn, .option-btn, .tab-btn {
+    min-height: 44px;
+  }
+  .question-card {
+    padding: 16px;
+  }
+}

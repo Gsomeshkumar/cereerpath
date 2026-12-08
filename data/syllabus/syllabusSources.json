@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ss-cbse",
+    "authority": "CBSE Academic",
+    "title": "CBSE Secondary & Senior Secondary Curriculum",
+    "url": "https://cbseacademic.nic.in/curriculum_2025.html",
+    "year": "2024-25",
+    "status": "verified"
+  },
+  {
+    "id": "ss-apscert",
+    "authority": "AP SCERT",
+    "title": "Andhra Pradesh State Council of Educational Research & Training",
+    "url": "https://scert.ap.gov.in/",
+    "year": "2024-25",
+    "status": "verified"
+  },
+  {
+    "id": "ss-tsscert",
+    "authority": "TS SCERT",
+    "title": "Telangana State Council of Educational Research & Training",
+    "url": "https://scert.telangana.gov.in/",
+    "year": "2024-25",
+    "status": "verified"
+  },
+  {
+    "id": "ss-upsc",
+    "authority": "UPSC",
+    "title": "Union Public Service Commission Official Examination Syllabi",
+    "url": "https://upsc.gov.in/examinations",
+    "year": "Official Reference",
+    "status": "verified"
+  },
+  {
+    "id": "ss-nta",
+    "authority": "NTA",
+    "title": "National Testing Agency (NEET UG, JEE Main, CUET, UGC NET)",
+    "url": "https://nta.ac.in/",
+    "year": "Official Reference",
+    "status": "verified"
+  },
+  {
+    "id": "ss-ssc",
+    "authority": "SSC",
+    "title": "Staff Selection Commission Official Syllabus & Schemes",
+    "url": "https://ssc.gov.in/",
+    "year": "Official Reference",
+    "status": "verified"
+  },
+  {
+    "id": "ss-ugc",
+    "authority": "UGC / AICTE / NMC",
+    "title": "Model University CBCS / OBE / NMC Competency Syllabi",
+    "url": "https://www.ugc.gov.in/",
+    "year": "2024-25",
+    "status": "verified"
+  },
+  {
+    "id": "ss-tsbie",
+    "authority": "TGBIE Telangana",
+    "title": "Telangana Intermediate First & Second Year Curriculum",
+    "url": "https://tsbie.cgg.gov.in/",
+    "year": "2025-26",
+    "status": "verified"
+  },
+  {
+    "id": "ss-aicte",
+    "authority": "AICTE India",
+    "title": "Model Curriculum for Engineering & Technical Diplomas",
+    "url": "https://www.aicte-india.org/education/model-syllabus",
+    "year": "2025-26",
+    "status": "verified"
+  },
+  {
+    "id": "ss-nmc",
+    "authority": "NMC / PCI",
+    "title": "Competency-Based Medical & Pharmacy Syllabus",
+    "url": "https://www.nmc.org.in/",
+    "year": "2025-26",
+    "status": "verified"
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "iq-intro",
+    "category": "Self-introduction Practice",
+    "qEn": "Introduce yourself in 60 seconds for a fresher role.",
+    "qTe": "ఫ్రెషర్ ఉద్యోగం కోసం 60 సెకన్లలో మీ పరిచయం చెప్పండి.",
+    "sample": "Present (degree/college) → Past (key skills & 1 project) → Future (why this role excites you).",
+    "tip": "Smile, maintain steady pace, and end with enthusiasm."
+  },
+  {
+    "id": "iq-hr",
+    "category": "HR Interview Questions",
+    "qEn": "What are your strengths and one area you are actively improving?",
+    "qTe": "మీ బలాలు మరియు మీరు మెరుగుపరుచుకుంటున్న ఒక అంశం ఏమిటి?",
+    "sample": "Strength: Consistent self-learner with proof. Improvement: Earlier I spoke too fast in presentations, now I use pauses and practice timers.",
+    "tip": "Always pair improvement areas with concrete steps you are taking."
+  },
+  {
+    "id": "iq-tech",
+    "category": "Technical Interview Communication",
+    "qEn": "How do you explain a technical project to a non-technical interviewer?",
+    "qTe": "టెక్నికల్ ప్రాజెక్ట్‌ను సాధారణ శ్రోతలకు సులభంగా ఎలా వివరిస్తారు?",
+    "sample": "Start with the user problem, state your solution in plain language, share the impact, and then offer deeper architecture details if asked.",
+    "tip": "Avoid burying the core idea under acronyms in sentence one."
+  },
+  {
+    "id": "iq-fresh",
+    "category": "Fresher Interview Preparation",
+    "qEn": "You have no full-time experience—why should we select you?",
+    "qTe": "పూర్తి-సమయ అనుభవం లేని మిమ్మల్ని మేము ఎందుకు ఎంచుకోవాలి?",
+    "sample": "Highlight rapid learning ability, academic projects, internships/certifications, and genuine eagerness to contribute from day one.",
+    "tip": "Focus on trainability, reliability, and practical proof."
+  },
+  {
+    "id": "iq-campus",
+    "category": "Campus Placement Preparation",
+    "qEn": "Why do you want to join our company right out of campus?",
+    "qTe": "కళాశాల తర్వాత వెంటనే మా సంస్థలో ఎందుకు చేరాలనుకుంటున్నారు?",
+    "sample": "Mention 1–2 genuine products/values of the company you researched and how they match your skills.",
+    "tip": "Research the company mission before entering the room."
+  },
+  {
+    "id": "iq-govt",
+    "category": "Government Job Interview Communication",
+    "qEn": "How would you handle public grievances calmly in an administrative role?",
+    "qTe": "ప్రభుత్వ పరిపాలనలో ప్రజల ఫిర్యాదులను ప్రశాంతంగా ఎలా పరిష్కరిస్తారు?",
+    "sample": "Listen patiently, verify facts against rules transparently, communicate realistic timelines politely, and follow up.",
+    "tip": "Show constitutional empathy, neutrality, and rule-based firmness."
+  },
+  {
+    "id": "iq-beh",
+    "category": "Behavioral Questions",
+    "qEn": "Tell me about a time you missed a deadline or made a mistake and fixed it.",
+    "qTe": "మీరు చేసిన పొరపాటును లేదా ఆలస్యాన్ని ఎలా సరిదిద్దుకున్నారో చెప్పండి.",
+    "sample": "Use STAR: Own responsibility honestly without blaming others, show your quick corrective action, and explain the prevention habit built.",
+    "tip": "Honesty + growth mindset wins HR trust."
+  },
+  {
+    "id": "iq-sit",
+    "category": "Situational Questions",
+    "qEn": "Two urgent tasks arrive simultaneously before 5 PM. What do you do?",
+    "qTe": "సాయంత్రం 5 లోపు రెండు ముఖ్యమైన పనులు ఒకేసారి వస్తే ఏం చేస్తారు?",
+    "sample": "Assess impact & dependencies, confirm priorities politely with the manager, tackle highest impact first, and keep stakeholders updated.",
+    "tip": "Demonstrate calm prioritization and proactive communication."
+  },
+  {
+    "id": "iq-sal",
+    "category": "Salary Discussion Practice",
+    "qEn": "What are your salary expectations for this role?",
+    "qTe": "ఈ ఉద్యోగానికి మీ జీతం అంచనాలు ఏమిటి?",
+    "sample": "As a fresher, my primary focus is learning and adding measurable value; I am comfortable with your standard company structure for this role.",
+    "tip": "Stay polite, informed about market norms, and open to total growth."
+  },
+  {
+    "id": "iq-etq",
+    "category": "Professional Etiquette",
+    "qEn": "What polite closing question should you ask the interviewer at the end?",
+    "qTe": "ఇంటర్వ్యూ చివరలో మీరు అడగవలసిన మర్యాదపూర్వక ప్రశ్న ఏది?",
+    "sample": "What does success look like in the first 90 days for someone joining your team?",
+    "tip": "Never say 'No questions'—show genuine curiosity about the role."
+  },
+  {
+    "id": "iq-lead",
+    "category": "Behavioral Questions",
+    "qEn": "Describe a situation where you stepped up to lead a team or solve an unowned problem.",
+    "qTe": "మీరు స్వచ్ఛందంగా నాయకత్వం వహించి జట్టు సమస్యను పరిష్కరించిన సందర్భాన్ని చెప్పండి.",
+    "sample": "Explain the blocker nobody owned, how you organized tasks politely across peers, coordinated reviews, and delivered on time.",
+    "tip": "Leadership in freshers shows initiative, delegation, and calm coordination."
+  },
+  {
+    "id": "iq-weak",
+    "category": "HR Interview Questions",
+    "qEn": "How do you manage stress and multiple deadlines during exams or project submissions?",
+    "qTe": "పరీక్షలు లేదా ప్రాజెక్టుల సమయంలో ఒత్తిడిని మరియు అనేక గడువులను ఎలా నిర్వహిస్తారు?",
+    "sample": "Break big goals into daily priority blocks, focus on controllable milestones first, verify quality early, and take short reset breaks.",
+    "tip": "Highlight structured planning over last-minute panic."
+  },
+  {
+    "id": "iq-api",
+    "category": "Technical Interview Communication",
+    "qEn": "Explain how a REST API works using a real-world analogy and HTTP status codes.",
+    "qTe": "నిజజీవిత ఉదాహరణ మరియు HTTP స్టేటస్ కోడ్‌లతో REST API ఎలా పనిచేస్తుందో వివరించండి.",
+    "sample": "An API acts like a restaurant waiter carrying client requests to the kitchen (server) and returning structured JSON responses (200 OK, 201 Created, 404 Not Found).",
+    "tip": "Combine a clear analogy with crisp HTTP verb + status accuracy."
+  },
+  {
+    "id": "iq-debug",
+    "category": "Technical Interview Communication",
+    "qEn": "Walk through your exact steps when debugging an issue you have never seen before.",
+    "qTe": "మీరు ఎప్పుడూ చూడని టెక్నికల్ లోపాన్ని (bug) పరిష్కరించేటప్పుడు ఏ దశలు పాటిస్తారు?",
+    "sample": "Reproduce reliably, isolate the failing input/layer, check console/server logs, form and test one hypothesis at a time, and write a regression check.",
+    "tip": "Interviewers look for systematic hypothesis-testing rather than random guessing."
+  },
+  {
+    "id": "iq-reloc",
+    "category": "HR Interview Questions",
+    "qEn": "Are you open to relocating or working across different teams and technologies?",
+    "qTe": "ప్రాజెక్టు అవసరాల కోసం వేరే నగరానికి మారడానికి లేదా కొత్త విభాగాలలో పనిచేయడానికి మీరు సిద్ధంగా ఉన్నారా?",
+    "sample": "Yes, I welcome opportunities that accelerate learning and broaden collaboration; I adapt quickly to new cities and workflows.",
+    "tip": "Answer directly and positively with brief proof of adaptability."
+  },
+  {
+    "id": "iq-fail",
+    "category": "Behavioral Questions",
+    "qEn": "Tell me about a time a project or exam attempt did not go as planned. What changed afterward?",
+    "qTe": "మీరు ఆశించిన ఫలితం రాని సందర్భాన్ని మరియు దాని నుండి నేర్చుకున్న మార్పును చెప్పండి.",
+    "sample": "Share the gap honestly, analyze root causes objectively, adjust study/engineering strategy, and demonstrate improved outcomes afterward.",
+    "tip": "Show resilience and concrete habit improvement rather than excuses."
+  },
+  {
+    "id": "iq-appsc",
+    "category": "Government Job Interview Communication",
+    "qEn": "As a district-level officer, how do you verify welfare scheme eligibility transparently without excluding genuine beneficiaries?",
+    "qTe": "జిల్లా అధికారిగా అర్హులైన లబ్ధిదారులకు నష్టం కలగకుండా సంక్షేమ పథకాల తనిఖీని పారదర్శకంగా ఎలా నిర్వహిస్తారు?",
+    "sample": "Cross-check official records, run field verification sensitively, offer local helpdesks for documentation corrections, and publish clear grievance redressal timelines.",
+    "tip": "Balance strict verification against fraud with empathy for underserved citizens."
+  },
+  {
+    "id": "iq-bank-kyc",
+    "category": "Government Job Interview Communication",
+    "qEn": "A rural customer struggles with a failed digital transaction at your branch counter. How do you assist them?",
+    "qTe": "గ్రామీణ ఖాతాదారునికి డిజిటల్ లావాదేవీ విఫలమైనప్పుడు బ్యాంకు కౌంటర్లో మీరు ఎలా సహాయపడతారు?",
+    "sample": "Reassure them politely, inspect transaction reference status, log a formal dispute ticket if auto-reversal hasn't triggered, explain the RBI turnaround window, and demonstrate safe PIN habits.",
+    "tip": "Combine customer patience, regulatory awareness, and clear local-language guidance."
+  },
+  {
+    "id": "iq-team-disagree",
+    "category": "Situational Questions",
+    "qEn": "What would you do if a senior teammate proposes an approach you notice has a serious flaw?",
+    "qTe": "సీనియర్ సహోద్యోగి సూచించిన విధానంలో మీరు ఒక ముఖ్యమైన లోపాన్ని గమనిస్తే ఏం చేస్తారు?",
+    "sample": "Ask clarifying questions privately first to verify assumptions, present concrete edge-case evidence respectfully, and focus on protecting project quality together.",
+    "tip": "Be respectful, factual, and collaborative rather than confrontational."
+  },
+  {
+    "id": "iq-skill-upd",
+    "category": "Fresher Interview Preparation",
+    "qEn": "How do you stay updated with industry trends, syllabus updates, or new technologies?",
+    "qTe": "కొత్త టెక్నాలజీలు మరియు రంగంలోని మార్పుల గురించి మీరు ఎప్పటికప్పుడు ఎలా తెలుసుకుంటారు?",
+    "sample": "I follow official documentation, practice weekly small challenges, analyze curated technical blogs/editorials, and apply concepts directly in mini-projects.",
+    "tip": "Mention hands-on practice rather than passive video watching."
+  },
+  {
+    "id": "iq-why-role",
+    "category": "Campus Placement Preparation",
+    "qEn": "What excites you specifically about this role compared to other campus job profiles?",
+    "qTe": "ఇతర క్యాంపస్ ఉద్యోగాలతో పోలిస్తే ఈ ప్రత్యేక పాత్రపై మీకు ఎందుకు ఆసక్తి ఉంది?",
+    "sample": "Connect specific daily responsibilities (e.g. full-stack building, analytics, or client communication) directly to projects and skills you genuinely enjoyed.",
+    "tip": "Tailor your reason to actual responsibilities listed in the job description."
+  },
+  {
+    "id": "iq-gd-prep",
+    "category": "Professional Etiquette",
+    "qEn": "How do you participate effectively in a Group Discussion when several speakers talk at once?",
+    "qTe": "గ్రూప్ డిస్కషన్‌లో అనేక మంది ఒకేసారి మాట్లాడుతున్నప్పుడు మీరు ప్రభావవంతంగా ఎలా పాల్గొంటారు?",
+    "sample": "Maintain calm eye contact, wait for a brief pause, acknowledge a prior speaker's valid point briefly, and contribute one crisp data-backed point in under 45 seconds.",
+    "tip": "Coherent synthesis beats shouting—invite quieter peers to speak too."
+  }
+]

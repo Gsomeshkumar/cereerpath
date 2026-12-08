@@ -1,0 +1,206 @@
+[
+  {
+    "id": "class-1",
+    "number": 1,
+    "name": {
+      "en": "Class 1",
+      "te": "1వ తరగతి"
+    },
+    "stage": {
+      "en": "Preparatory Stage (Grade 1)",
+      "te": "ప్రాథమిక దశ (1వ తరగతి)"
+    },
+    "description": {
+      "en": "Foundational literacy, numbers 1-100, nature around us, and simple Telugu & English words.",
+      "te": "1-100 సంఖ్యలు, మన చుట్టూ ఉన్న ప్రపంచం, ప్రాథమిక ఆంగ్లం మరియు తెలుగు అక్షరమాల."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-2",
+    "number": 2,
+    "name": {
+      "en": "Class 2",
+      "te": "2వ తరగతి"
+    },
+    "stage": {
+      "en": "Preparatory Stage (Grade 2)",
+      "te": "ప్రాథమిక దశ (2వ తరగతి)"
+    },
+    "description": {
+      "en": "Two-digit addition/subtraction, plants & animals, sentence reading, and Telugu guninthalu.",
+      "te": "రెండంకెల కూడిక-తీసివేత, మొక్కలు-జంతువులు, వాక్య పఠనం మరియు తెలుగు గుణింతాలు."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-3",
+    "number": 3,
+    "name": {
+      "en": "Class 3",
+      "te": "3వ తరగతి"
+    },
+    "stage": {
+      "en": "Preparatory Stage (Grade 3)",
+      "te": "ప్రాథమిక దశ (3వ తరగతి)"
+    },
+    "description": {
+      "en": "Multiplication & division, water & shelter EVS, grammar basics, and Telugu vathulu.",
+      "te": "గుణకారం-భాగహారం, నీరు-నివాసం EVS, వ్యాకరణ ప్రాథమికాలు మరియు తెలుగు ఒత్తులు."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-4",
+    "number": 4,
+    "name": {
+      "en": "Class 4",
+      "te": "4వ తరగతి"
+    },
+    "stage": {
+      "en": "Preparatory Stage (Grade 4)",
+      "te": "ప్రాథమిక దశ (4వ తరగతి)"
+    },
+    "description": {
+      "en": "Fractions & time, food & ecosystems, parts of speech, and Telugu comprehension.",
+      "te": "భిన్నాలు-సమయం, ఆహారం-పర్యావరణం, భాషాభాగాలు మరియు తెలుగు పఠన అవగాహన."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-5",
+    "number": 5,
+    "name": {
+      "en": "Class 5",
+      "te": "5వ తరగతి"
+    },
+    "stage": {
+      "en": "Upper Primary Bridge (Grade 5)",
+      "te": "ప్రాథమికోన్నత వంతెన (5వ తరగతి)"
+    },
+    "description": {
+      "en": "Decimals, angles, human body systems, active grammar, and Telugu proverbs & stories.",
+      "te": "దశాంశాలు, కోణాలు, మానవ శరీర వ్యవస్థలు మరియు తెలుగు సామెతలు-కథలు."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-6",
+    "number": 6,
+    "name": {
+      "en": "Class 6",
+      "te": "6వ తరగతి"
+    },
+    "stage": {
+      "en": "Middle Stage (Foundation)",
+      "te": "మధ్యస్థ దశ (పునాది)"
+    },
+    "description": {
+      "en": "Foundational core study concepts in Mathematics, Science, Social Science, and Languages.",
+      "te": "గణితం, విజ్ఞాన శాస్త్రం, సాంఘిక శాస్త్రం మరియు భాషలలో ప్రాథమిక Syllabus భావనలు."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-7",
+    "number": 7,
+    "name": {
+      "en": "Class 7",
+      "te": "7వ తరగతి"
+    },
+    "stage": {
+      "en": "Middle Stage",
+      "te": "మధ్యస్థ దశ"
+    },
+    "description": {
+      "en": "Core analytical concepts across Science, Mathematics, History, Geography, and Civics.",
+      "te": "విజ్ఞానం, గణితం, చరిత్ర, భూగోళశాస్త్రం మరియు పౌరశాస్త్రంలో ముఖ్య భావనలు."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-8",
+    "number": 8,
+    "name": {
+      "en": "Class 8",
+      "te": "8వ తరగతి"
+    },
+    "stage": {
+      "en": "Middle Stage (Pre-Secondary)",
+      "te": "మధ్యస్థ దశ (ప్రీ-సెకండరీ)"
+    },
+    "description": {
+      "en": "Bridge to secondary concepts in Algebra, Force & Pressure, Modern History, and Constitution.",
+      "te": "బీజగణితం, బలం-పీడనం, ఆధునిక చరిత్ర మరియు రాజ్యాంగ భావనలు."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-9",
+    "number": 9,
+    "name": {
+      "en": "Class 9",
+      "te": "9వ తరగతి"
+    },
+    "stage": {
+      "en": "Secondary Stage",
+      "te": "సెకండరీ దశ"
+    },
+    "description": {
+      "en": "Essential Syllabus base for Boards, NTSE, SSC, UPSC, and JEE/NEET foundations.",
+      "te": "బోర్డు పరీక్షలు మరియు UPSC, SSC, JEE/NEET పునాదులకు కీలకమైన Syllabus దశ."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-10",
+    "number": 10,
+    "name": {
+      "en": "Class 10",
+      "te": "10వ తరగతి"
+    },
+    "stage": {
+      "en": "Secondary Board Stage",
+      "te": "సెకండరీ బోర్డు దశ"
+    },
+    "description": {
+      "en": "High-weightage syllabus units for SSC, RRB, UPSC Prelims, APPSC/TSPSC, and Board Exams.",
+      "te": "SSC, RRB, UPSC ప్రిలిమ్స్, APPSC/TSPSC మరియు బోర్డు పరీక్షలకు అత్యంత కీలకమైన అధ్యాయాలు."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-11",
+    "number": 11,
+    "name": {
+      "en": "Class 11",
+      "te": "11వ తరగతి"
+    },
+    "stage": {
+      "en": "Senior Secondary (Part I)",
+      "te": "సీనియర్ సెకండరీ (భాగం I)"
+    },
+    "description": {
+      "en": "Specialized Syllabus subjects: Physics, Chemistry, Biology, Maths, History, Geography, Polity, Economics.",
+      "te": "భౌతిక, రసాయన, జీవశాస్త్రం, గణితం, చరిత్ర, భూగోళశాస్త్రం, రాజనీతి, అర్థశాస్త్రం."
+    },
+    "isDemoSample": true
+  },
+  {
+    "id": "class-12",
+    "number": 12,
+    "name": {
+      "en": "Class 12",
+      "te": "12వ తరగతి"
+    },
+    "stage": {
+      "en": "Senior Secondary (Part II)",
+      "te": "సీనియర్ సెకండరీ (భాగం II)"
+    },
+    "description": {
+      "en": "Advanced Syllabus syllabus supporting NEET, JEE, CUET, UPSC, and State PSC preparation.",
+      "te": "NEET, JEE, CUET, UPSC మరియు రాష్ట్ర PSC పరీక్షలకు సహాయపడే ఉన్నత Syllabus పాఠ్యప్రణాళిక."
+    },
+    "isDemoSample": true
+  }
+]

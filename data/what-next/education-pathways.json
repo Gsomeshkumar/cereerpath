@@ -1,0 +1,170 @@
+{
+  "qualificationGroups": [
+    {
+      "id": "school",
+      "title": { "en": "School Education", "te": "పాఠశాల విద్య" },
+      "items": [
+        { "id": "primary", "label": { "en": "Primary School (Classes 1–5)", "te": "ప్రాథమిక పాఠశాల (1–5)" }, "nextPage": "after-ssc.html" },
+        { "id": "upper-primary", "label": { "en": "Upper Primary (Classes 6–8)", "te": "ప్రాథమికోన్నత (6–8)" }, "nextPage": "after-ssc.html" },
+        { "id": "classes-6-10", "label": { "en": "Classes 6–10 School Foundation", "te": "6–10 తరగతుల పాఠశాల పునాది" }, "nextPage": "after-ssc.html" },
+        { "id": "secondary", "label": { "en": "Secondary School (Classes 9–10)", "te": "సెకండరీ పాఠశాల (9–10)" }, "nextPage": "after-ssc.html" },
+        { "id": "ssc", "label": { "en": "SSC / 10th Standard", "te": "SSC / 10వ తరగతి" }, "nextPage": "after-ssc.html" }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": { "en": "Intermediate (10+2)", "te": "ఇంటర్మీడియట్ (10+2)" },
+      "items": [
+        { "id": "mpc", "label": { "en": "MPC (Maths, Physics, Chemistry)", "te": "MPC (గణితం, భౌతిక, రసాయన శాస్త్రం)" }, "nextPage": "after-intermediate.html" },
+        { "id": "bipc", "label": { "en": "BiPC (Biology, Physics, Chemistry)", "te": "BiPC (జీవ, భౌతిక, రసాయన శాస్త్రం)" }, "nextPage": "after-intermediate.html" },
+        { "id": "mec", "label": { "en": "MEC (Maths, Economics, Commerce)", "te": "MEC (గణితం, అర్థశాస్త్రం, వాణిజ్యం)" }, "nextPage": "after-intermediate.html" },
+        { "id": "cec", "label": { "en": "CEC (Civics, Economics, Commerce)", "te": "CEC (పౌరశాస్త్రం, అర్థశాస్త్రం, వాణిజ్యం)" }, "nextPage": "after-intermediate.html" },
+        { "id": "hec", "label": { "en": "HEC (History, Economics, Civics)", "te": "HEC (చరిత్ర, అర్థశాస్త్రం, పౌరశాస్త్రం)" }, "nextPage": "after-intermediate.html" }
+      ]
+    },
+    {
+      "id": "diploma-iti",
+      "title": { "en": "Diploma and ITI", "te": "డిప్లొమా మరియు ITI" },
+      "items": [
+        { "id": "polytechnic", "label": { "en": "Polytechnic Diploma", "te": "పాలిటెక్నిక్ డిప్లొమా" }, "nextPage": "after-diploma.html" },
+        { "id": "eng-diploma", "label": { "en": "Engineering Diploma", "te": "ఇంజనీరింగ్ డిప్లొమా" }, "nextPage": "after-diploma.html" },
+        { "id": "tech-diploma", "label": { "en": "Technical Diploma", "te": "టెక్నికల్ డిప్లొమా" }, "nextPage": "after-diploma.html" },
+        { "id": "iti", "label": { "en": "ITI Trades", "te": "ITI ట్రేడ్స్" }, "nextPage": "after-diploma.html" },
+        { "id": "vocational", "label": { "en": "Vocational Education", "te": "వృత్తి విద్యా కోర్సులు" }, "nextPage": "after-diploma.html" },
+        { "id": "skill-courses", "label": { "en": "Skill-Based Courses", "te": "నైపుణ్య ఆధారిత కోర్సులు" }, "nextPage": "after-skills.html" }
+      ]
+    },
+    {
+      "id": "ug",
+      "title": { "en": "Undergraduate / Degree", "te": "అండర్ గ్రాడ్యుయేట్ / డిగ్రీ" },
+      "items": [
+        { "id": "ba", "label": { "en": "BA", "te": "BA (ఆర్ట్స్)" }, "nextPage": "after-degree.html" },
+        { "id": "bsc", "label": { "en": "BSc", "te": "BSc (సైన్స్)" }, "nextPage": "after-degree.html" },
+        { "id": "bcom", "label": { "en": "BCom", "te": "BCom (కామర్స్)" }, "nextPage": "after-degree.html" },
+        { "id": "bba", "label": { "en": "BBA", "te": "BBA (బిజినెస్ అడ్మినిస్ట్రేషన్)" }, "nextPage": "after-degree.html" },
+        { "id": "bca", "label": { "en": "BCA", "te": "BCA (కంప్యూటర్ అప్లికేషన్స్)" }, "nextPage": "after-degree.html" },
+        { "id": "btech", "label": { "en": "BTech / BE", "te": "BTech / BE (ఇంజనీరింగ్)" }, "nextPage": "after-degree.html" },
+        { "id": "mbbs", "label": { "en": "MBBS", "te": "MBBS (వైద్యం)" }, "nextPage": "after-degree.html" },
+        { "id": "bds", "label": { "en": "BDS", "te": "BDS (దంత వైద్యం)" }, "nextPage": "after-degree.html" },
+        { "id": "bpharm", "label": { "en": "BPharm", "te": "BPharm (ఫార్మసీ)" }, "nextPage": "after-degree.html" },
+        { "id": "nursing", "label": { "en": "BSc Nursing", "te": "BSc నర్సింగ్" }, "nextPage": "after-degree.html" },
+        { "id": "agriculture", "label": { "en": "BSc Agriculture", "te": "BSc వ్యవసాయ శాస్త్రం" }, "nextPage": "after-degree.html" },
+        { "id": "architecture", "label": { "en": "BArch (Architecture)", "te": "BArch (ఆర్కిటెక్చర్)" }, "nextPage": "after-degree.html" },
+        { "id": "law", "label": { "en": "LLB / Integrated Law", "te": "LLB / ఇంటిగ్రేటెడ్ లా" }, "nextPage": "after-degree.html" },
+        { "id": "other-ug", "label": { "en": "Other UG Programmes", "te": "ఇతర UG కోర్సులు" }, "nextPage": "after-degree.html" }
+      ]
+    },
+    {
+      "id": "pg",
+      "title": { "en": "Postgraduate", "te": "పోస్ట్ గ్రాడ్యుయేట్ (PG)" },
+      "items": [
+        { "id": "ma", "label": { "en": "MA", "te": "MA" }, "nextPage": "after-pg.html" },
+        { "id": "msc", "label": { "en": "MSc", "te": "MSc" }, "nextPage": "after-pg.html" },
+        { "id": "mcom", "label": { "en": "MCom", "te": "MCom" }, "nextPage": "after-pg.html" },
+        { "id": "mba", "label": { "en": "MBA", "te": "MBA" }, "nextPage": "after-pg.html" },
+        { "id": "mca", "label": { "en": "MCA", "te": "MCA" }, "nextPage": "after-pg.html" },
+        { "id": "mtech", "label": { "en": "MTech / ME", "te": "MTech / ME" }, "nextPage": "after-pg.html" },
+        { "id": "mpharm", "label": { "en": "MPharm", "te": "MPharm" }, "nextPage": "after-pg.html" },
+        { "id": "md-ms", "label": { "en": "MD / MS", "te": "MD / MS" }, "nextPage": "after-pg.html" },
+        { "id": "llm", "label": { "en": "LLM", "te": "LLM" }, "nextPage": "after-pg.html" },
+        { "id": "med", "label": { "en": "MEd", "te": "MEd" }, "nextPage": "after-pg.html" },
+        { "id": "mph", "label": { "en": "MPH (Public Health)", "te": "MPH (పబ్లిక్ హెల్త్)" }, "nextPage": "after-pg.html" },
+        { "id": "other-pg", "label": { "en": "Other PG Programmes", "te": "ఇతర PG కోర్సులు" }, "nextPage": "after-pg.html" }
+      ]
+    },
+    {
+      "id": "doctoral",
+      "title": { "en": "Doctoral Education", "te": "డాక్టోరల్ విద్య (PhD)" },
+      "items": [
+        { "id": "phd", "label": { "en": "PhD", "te": "PhD" }, "nextPage": "after-phd.html" },
+        { "id": "subject-research", "label": { "en": "Subject-Based Research", "te": "సబ్జెక్ట్ ఆధారిత పరిశోధన" }, "nextPage": "after-phd.html" },
+        { "id": "interdisciplinary", "label": { "en": "Interdisciplinary Research", "te": "బహుళ-విభాగ పరిశోధన" }, "nextPage": "after-phd.html" },
+        { "id": "integrated-research", "label": { "en": "Integrated Research (Int. PhD)", "te": "ఇంటిగ్రేటెడ్ PhD" }, "nextPage": "after-phd.html" },
+        { "id": "prof-doctorate", "label": { "en": "Eligible Professional Doctorates", "te": "వృత్తిపరమైన డాక్టరేట్లు" }, "nextPage": "after-phd.html" }
+      ]
+    },
+    {
+      "id": "postdoctoral",
+      "title": { "en": "Postdoctoral Education", "te": "పోస్ట్ డాక్టోరల్ పరిశోధన" },
+      "items": [
+        { "id": "postdoc-fellow", "label": { "en": "Postdoctoral Fellowship", "te": "పోస్ట్ డాక్టోరల్ ఫెలోషిప్" }, "nextPage": "postdoctoral.html" },
+        { "id": "research-assoc", "label": { "en": "Research Associate", "te": "రీసెర్చ్ అసోసియేట్" }, "nextPage": "postdoctoral.html" },
+        { "id": "research-scientist", "label": { "en": "Research Scientist", "te": "రీసెర్చ్ సైంటిస్ట్" }, "nextPage": "postdoctoral.html" },
+        { "id": "adv-research", "label": { "en": "Advanced / Independent / Industry R&D", "te": "అధునాతన / ఇండస్ట్రీ R&D" }, "nextPage": "postdoctoral.html" }
+      ]
+    },
+    {
+      "id": "professional",
+      "title": { "en": "Professional Qualifications", "te": "వృత్తిపరమైన అర్హతలు" },
+      "items": [
+        { "id": "ca", "label": { "en": "Chartered Accountancy (CA)", "te": "చార్టర్డ్ అకౌంటెన్సీ (CA)" }, "nextPage": "after-course.html" },
+        { "id": "cma", "label": { "en": "Cost & Management Accountancy (CMA)", "te": "CMA" }, "nextPage": "after-course.html" },
+        { "id": "cs", "label": { "en": "Company Secretary (CS)", "te": "కంపెనీ సెక్రటరీ (CS)" }, "nextPage": "after-course.html" },
+        { "id": "cfa", "label": { "en": "CFA Program", "te": "CFA ప్రోగ్రామ్" }, "nextPage": "after-course.html" },
+        { "id": "prof-diploma", "label": { "en": "Professional Diplomas & Certifications", "te": "వృత్తిపరమైన డిప్లొమాలు & సర్టిఫికెట్లు" }, "nextPage": "after-course.html" }
+      ]
+    }
+  ],
+  "stagePathways": {
+    "after-ssc": [
+      { "id": "ssc-mpc", "title": { "en": "Intermediate MPC", "te": "ఇంటర్మీడియట్ MPC" }, "subjects": "Mathematics, Physics, Chemistry", "eligibility": "SSC / 10th Pass (verify board marks rules)", "duration": "2 Years", "futureStudy": "BTech, BE, BSc, BArch, NDA, Integrated MSc", "careers": "Engineering, IT, Defence Officer, Data Science, Teaching", "category": "intermediate" },
+      { "id": "ssc-bipc", "title": { "en": "Intermediate BiPC", "te": "ఇంటర్మీడియట్ BiPC" }, "subjects": "Biology (Botany & Zoology), Physics, Chemistry", "eligibility": "SSC / 10th Pass", "duration": "2 Years", "futureStudy": "MBBS, BDS, BPharm, BSc Nursing, BSc Agriculture, Biotechnology", "careers": "Doctor, Pharmacist, Biotech Researcher, Healthcare, Teaching", "category": "intermediate" },
+      { "id": "ssc-mec", "title": { "en": "Intermediate MEC", "te": "ఇంటర్మీడియట్ MEC" }, "subjects": "Mathematics, Economics, Commerce", "eligibility": "SSC / 10th Pass", "duration": "2 Years", "futureStudy": "BCom, BBA, BA Economics, CA, CMA, CS, Actuarial/Finance", "careers": "Chartered Accountant, Financial Analyst, Economist, Banking", "category": "intermediate" },
+      { "id": "ssc-cec", "title": { "en": "Intermediate CEC", "te": "ఇంటర్మీడియట్ CEC" }, "subjects": "Civics, Economics, Commerce", "eligibility": "SSC / 10th Pass", "duration": "2 Years", "futureStudy": "BCom, BBA, BA, Integrated Law (CLAT), CA/CS/CMA", "careers": "Accountant, Business Executive, Lawyer, Civil Services", "category": "intermediate" },
+      { "id": "ssc-hec", "title": { "en": "Intermediate HEC", "te": "ఇంటర్మీడియట్ HEC" }, "subjects": "History, Economics, Civics", "eligibility": "SSC / 10th Pass", "duration": "2 Years", "futureStudy": "BA, Integrated Law, Journalism, Social Work, Education", "careers": "UPSC/State Civil Services, Law, Teaching, Public Policy", "category": "intermediate" },
+      { "id": "ssc-poly", "title": { "en": "Polytechnic / Engineering Diploma", "te": "పాలిటెక్నిక్ డిప్లొమా" }, "subjects": "CSE, ECE, EEE, Mechanical, Civil, AI/ML Diploma", "eligibility": "10th Pass + State Polytechnic Entrance (verify state rules)", "duration": "3 Years", "futureStudy": "BTech/BE via Lateral Entry (ECET/State route), AMIE", "careers": "Junior Engineer, Technician, Govt PSU/SSC JE, Private Industry", "category": "diploma" },
+      { "id": "ssc-iti", "title": { "en": "ITI Trades (Electrician, Fitter, COPA, Mechanic)", "te": "ITI ట్రేడ్స్" }, "subjects": "Hands-on Trade Theory + Workshop Practical", "eligibility": "8th / 10th Pass depending on NCVT/SCVT trade", "duration": "1–2 Years", "futureStudy": "Apprenticeship (NAPS), Polytechnic Lateral Entry, CITS", "careers": "Railways Technician, PSU Trade Roles, Self-Employment", "category": "iti" },
+      { "id": "ssc-voc", "title": { "en": "Vocational & Skill Development Courses", "te": "వృత్తి విద్యా & నైపుణ్య కోర్సులు" }, "subjects": "Healthcare, IT/ITeS, Electronics, Agriculture, Retail", "eligibility": "10th Pass / Age rules per Skill India / Board", "duration": "6 Months – 2 Years", "futureStudy": "Bridge Courses to Degree / Diploma", "careers": "Entry-level Technician, Freelancing, Local Entrepreneurship", "category": "skill" },
+      { "id": "ssc-emp", "title": { "en": "Eligible Entry-Level Employment Pathways", "te": "అర్హత గల ప్రాథమిక ఉద్యోగ మార్గాలు" }, "subjects": "10th-level General Studies, Arithmetic, Reasoning", "eligibility": "Verify minimum age & official recruitment rules (SSC MTS/GD, Agniveer, State trades)", "duration": "Exam / Training Dependent", "futureStudy": "Distance/Open Degree alongside service where permitted", "careers": "MTS, Railway Level-1 (subject to rules), Armed Forces Trades", "category": "govt" }
+    ],
+    "after-intermediate": [
+      { "id": "int-eng", "title": { "en": "Engineering (BTech / BE)", "te": "ఇంజనీరింగ్ (BTech / BE)" }, "subjects": "CSE, AI & Data, ECE, EEE, Mechanical, Civil", "eligibility": "10+2 MPC + JEE Main / JEE Advanced / State EAPCET (verify rules)", "duration": "4 Years", "futureStudy": "MTech, MBA, MS, PhD", "careers": "Software Engineer, Systems Architect, PSU Engineer", "category": "engineering" },
+      { "id": "int-med", "title": { "en": "Medical & Dental (MBBS / BDS / AYUSH)", "te": "వైద్య & దంత విద్య (MBBS / BDS)" }, "subjects": "Anatomy, Physiology, Biochemistry, Clinical Sciences", "eligibility": "10+2 BiPC + NEET UG qualification (verify NMC/DCI rules)", "duration": "5.5 Years (MBBS) / 5 Years (BDS)", "futureStudy": "MD, MS, MDS, MPH", "careers": "Medical Officer, Surgeon, Dentist, Public Health", "category": "medical" },
+      { "id": "int-pharma", "title": { "en": "Pharmacy, Nursing & Allied Health", "te": "ఫార్మసీ & నర్సింగ్" }, "subjects": "Pharmacology, Clinical Nursing, Diagnostics", "eligibility": "10+2 BiPC/MPC + State Entrance / NEET (varies by state)", "duration": "4 Years", "futureStudy": "MPharm, MSc Nursing, PharmD", "careers": "Pharmacist, Hospital Nurse, Clinical Research Associate", "category": "medical" },
+      { "id": "int-agri", "title": { "en": "BSc Agriculture & Allied Sciences", "te": "BSc వ్యవసాయ శాస్త్రం" }, "subjects": "Agronomy, Soil Science, Genetics, Horticulture", "eligibility": "10+2 BiPC / Agriculture + ICAR CUET / State Entrance", "duration": "4 Years", "futureStudy": "MSc Agriculture, ABM, NABARD/State Agri Officer", "careers": "Agricultural Officer, Agritech Specialist, Researcher", "category": "agriculture" },
+      { "id": "int-sci-com-art", "title": { "en": "General Degrees (BSc / BCom / BA / BBA / BCA)", "te": "డిగ్రీ కోర్సులు (BSc / BCom / BA / BBA / BCA)" }, "subjects": "Pure Sciences, Commerce, Humanities, Management, Computing", "eligibility": "10+2 Any/Relevant Stream + CUET UG / University Merit", "duration": "3–4 Years (NEP Honours)", "futureStudy": "MSc, MCom, MA, MBA, MCA, LLB", "careers": "Analyst, IT Developer, Educator, UPSC/SSC/Banking Aspirant", "category": "degree" },
+      { "id": "int-law-arch", "title": { "en": "Integrated Law (5-Yr) & Architecture (BArch)", "te": "ఇంటిగ్రేటెడ్ లా & ఆర్కిటెక్చర్" }, "subjects": "Constitutional Law / Architectural Design & Maths", "eligibility": "CLAT / AILET (Law); NATA / JEE Paper 2 with MPC (BArch)", "duration": "5 Years", "futureStudy": "LLM, MArch, Urban Planning", "careers": "Advocate, Corporate Counsel, Architect, Judicial Services", "category": "law" },
+      { "id": "int-prof", "title": { "en": "Professional Courses (CA / CMA / CS)", "te": "వృత్తిపరమైన కోర్సులు (CA / CMA / CS)" }, "subjects": "Accounting, Taxation, Corporate Law, Auditing", "eligibility": "10+2 Pass + ICAI/ICMAI/ICSI Foundation registration", "duration": "3–5 Years", "futureStudy": "CFA, MBA, Insolvency / Valuation", "careers": "Chartered Accountant, Cost Accountant, Company Secretary", "category": "professional" },
+      { "id": "int-exams", "title": { "en": "10+2 Competitive Exams & Employment", "te": "10+2 పోటీ పరీక్షలు & ఉద్యోగాలు" }, "subjects": "Maths, General Ability, English, Reasoning", "eligibility": "NDA/NA (UPSC), SSC CHSL, State Constable, Agniveer (verify official eligibility)", "duration": "Exam Dependent", "futureStudy": "In-service graduation / Training academies", "careers": "Defence Cadet, Clerical/Secretariat Staff", "category": "govt" }
+    ],
+    "after-diploma": [
+      { "id": "dip-btech", "title": { "en": "BTech / BE via Lateral Entry (2nd Year)", "te": "BTech / BE లేటరల్ ఎంట్రీ" }, "subjects": "Same/Allied Engineering Branch (CSE, ECE, EEE, Mech, Civil)", "eligibility": "3-Year Diploma + State ECET / Lateral Entry Test (verify state rules)", "duration": "3 Years", "futureStudy": "MTech, MBA, MS", "careers": "Graduate Engineer, Software/Core Industry Engineer", "category": "engineering" },
+      { "id": "dip-higher", "title": { "en": "Higher Diploma Specialisation & Certifications", "te": "హయ్యర్ డిప్లొమా & సర్టిఫికేషన్లు" }, "subjects": "PLC/SCADA, CNC, CAD/CAM, Cloud, Web Dev, EV Tech", "eligibility": "Diploma / ITI Trade Pass", "duration": "3–12 Months", "futureStudy": "Degree / AMIE", "careers": "Automation Technician, CAD Designer, Junior Developer", "category": "skill" },
+      { "id": "dip-govt", "title": { "en": "Government & PSU Technical Employment", "te": "ప్రభుత్వ & PSU సాంకేతిక ఉద్యోగాలు" }, "subjects": "Core Engineering / Trade Theory + General Awareness", "eligibility": "SSC JE, RRB JE/ALP/Technician, State Sub-Engineer (verify official notices)", "duration": "Exam Dependent", "futureStudy": "Part-time BTech where allowed", "careers": "Junior Engineer, Railway Technician, PSU Operator", "category": "govt" },
+      { "id": "dip-apprentice", "title": { "en": "Apprenticeships, Private Jobs & Freelancing", "te": "అప్రెంటిస్‌షిప్‌లు, ప్రైవేట్ ఉద్యోగాలు & ఫ్రీలాన్సింగ్" }, "subjects": "Industrial Training (NAPS/NATS) + Practical Portfolio", "eligibility": "ITI / Diploma Pass", "duration": "1 Year Apprenticeship / Ongoing", "futureStudy": "Advanced Trade / Lateral Degree", "careers": "Plant Technician, Service Engineer, Independent Contractor", "category": "private" }
+    ],
+    "after-degree": [
+      { "id": "deg-higher", "title": { "en": "Higher Education (MA / MSc / MCom / MBA / MCA / MTech / LLM)", "te": "ఉన్నత విద్య (PG కోర్సులు)" }, "subjects": "Domain Specialisation, Research Methods, Management", "eligibility": "Relevant UG Degree + GATE / CAT / CUET PG / CLAT PG / State PGECET", "duration": "2 Years (3-Yr LLB for non-law grads)", "futureStudy": "PhD, Research Fellowships", "careers": "Specialist, Manager, Tech Architect, Lecturer", "category": "pg" },
+      { "id": "deg-govt", "title": { "en": "Government Careers (UPSC / APPSC / TSPSC / SSC / Banking / Railways / Defence / Teaching)", "te": "ప్రభుత్వ ఉద్యోగ పరీక్షలు" }, "subjects": "General Studies, Quantitative Aptitude, Reasoning, English, Optional/Pedagogy", "eligibility": "Any/Relevant Bachelor's Degree (verify age & official notices)", "duration": "Exam Cycle Dependent", "futureStudy": "In-service executive programmes", "careers": "Civil Servant, Group 1/2 Officer, SSC CGL Officer, Bank PO, CDS Officer, Teacher (with BEd/TET)", "category": "govt" },
+      { "id": "deg-private", "title": { "en": "Private Industry Roles (Software, Full Stack, Data, Finance, HR, Marketing)", "te": "ప్రైవేట్ రంగ ఉద్యోగాలు" }, "subjects": "Coding, SQL, Excel/BI, Accounting, Communication, Domain Projects", "eligibility": "UG Degree + Portfolio / Skill Assessment", "duration": "Immediate / 3–6 Months Upskilling", "futureStudy": "Executive MBA, Certifications", "careers": "Software/Web/Full Stack Developer, Data Analyst, Accountant, HR/Marketing/Business Analyst", "category": "private" },
+      { "id": "deg-extra", "title": { "en": "Professional Courses, Internships, Freelancing & Entrepreneurship", "te": "వృత్తిపరమైన కోర్సులు, ఇంటర్న్‌షిప్ & స్టార్టప్" }, "subjects": "CA/CMA/CS/CFA, Product Building, Client Delivery", "eligibility": "UG Degree", "duration": "Flexible", "futureStudy": "Specialised Diplomas / Incubation", "careers": "Freelance Consultant, Startup Founder, Research Assistant", "category": "entrepreneurship" }
+    ],
+    "after-pg": [
+      { "id": "pg-phd", "title": { "en": "PhD & Research Programmes / Fellowships", "te": "PhD & పరిశోధన ఫెలోషిప్‌లు" }, "subjects": "Literature Review, Research Methodology, Thesis Work", "eligibility": "Master's Degree + UGC-NET / CSIR-NET / GATE / University Entrance", "duration": "3–6 Years", "futureStudy": "Postdoctoral Fellowship", "careers": "University Professor, R&D Scientist, Policy Researcher", "category": "research" },
+      { "id": "pg-teach", "title": { "en": "Teaching & Academic Careers", "te": "బోధన & అకడమిక్ కెరీర్" }, "subjects": "Subject Mastery + Pedagogy", "eligibility": "PG + UGC-NET (Assistant Professor) or BEd/TET (School PGT/TGT)", "duration": "Exam / Qualification Dependent", "futureStudy": "PhD / MEd", "careers": "Assistant Professor, Junior Lecturer, PGT Teacher", "category": "teaching" },
+      { "id": "pg-industry", "title": { "en": "Specialist Industry, Govt & International Higher Education", "te": "స్పెషలిస్ట్ ఉద్యోగాలు & అంతర్జాతీయ విద్య" }, "subjects": "Advanced Domain Analytics, Management, Tech Leadership", "eligibility": "PG Degree + GRE/IELTS/TOEFL (if abroad) or Specialist Govt Exams", "duration": "Immediate / Varies", "futureStudy": "Executive Education / International PhD", "careers": "Senior Analyst, Product/Finance Manager, R&D Engineer", "category": "private" }
+    ],
+    "after-phd": [
+      { "id": "phd-postdoc", "title": { "en": "Postdoctoral Fellowship & Research Associate", "te": "పోస్ట్ డాక్టోరల్ ఫెలోషిప్" }, "subjects": "Independent Grant Writing, High-Impact Publications", "eligibility": "PhD Awarded / Thesis Submitted (verify fellowship rules)", "duration": "1–3 Years", "futureStudy": "Senior Faculty / Principal Investigator", "careers": "Postdoctoral Fellow, Research Associate", "category": "research" },
+      { "id": "phd-faculty", "title": { "en": "University Faculty & Academic Careers", "te": "విశ్వవిద్యాలయ అధ్యాపక వృత్తి" }, "subjects": "Teaching, Research Supervision, Curriculum Design", "eligibility": "PhD + University / UGC / AICTE recruitment norms", "duration": "Permanent / Tenure Track", "futureStudy": "Academic Leadership (Dean / Chair)", "careers": "Assistant/Associate Professor, Academic Researcher", "category": "teaching" },
+      { "id": "phd-rd", "title": { "en": "Industry R&D, Scientific Consulting & Entrepreneurship", "te": "ఇండస్ట్రీ R&D, కన్సల్టింగ్ & స్టార్టప్" }, "subjects": "Applied R&D, Patents, Tech Transfer, Deep-Tech Startups", "eligibility": "PhD in STEM / Social Sciences / Management", "duration": "Ongoing", "futureStudy": "Executive Leadership", "careers": "Research Scientist, R&D Lead, Scientific Consultant, Deep-Tech Founder", "category": "research" }
+    ],
+    "after-postdoc": [
+      { "id": "pdoc-pi", "title": { "en": "Principal Investigator & Senior Research Scientist", "te": "ప్రిన్సిపల్ ఇన్వెస్టిగేటర్ & సీనియర్ సైంటిస్ట్" }, "subjects": "Lab Leadership, Multi-Year Research Grants, Patent Strategy", "eligibility": "Postdoctoral Track Record + Institutional Selection", "duration": "Long-Term", "futureStudy": "Research Director / Fellow", "careers": "Principal Investigator, Senior Scientist at CSIR/ISRO/DRDO/Universities", "category": "research" },
+      { "id": "pdoc-prof", "title": { "en": "Professor & Academic Leadership", "te": "ప్రొఫెసర్ & అకడమిక్ నాయకత్వం" }, "subjects": "Departmental Governance, Doctoral Mentorship, Global Collaborations", "eligibility": "PhD + Postdoc + Teaching/Publication Criteria", "duration": "Long-Term", "futureStudy": "Dean / Vice-Chancellor / Research Director", "careers": "Professor, Research Institution Chair, Industry R&D VP", "category": "research" }
+    ],
+    "after-exams": [
+      { "id": "ex-continue", "title": { "en": "Continue Preparation with Weak-Subject Remediation", "te": "బలహీన అంశాలను మెరుగుపరుస్తూ కొనసాగడం" }, "subjects": "Mock Error Analysis, Syllabus Gap Repair, Time Management", "eligibility": "Verify official exam eligibility & age criteria before reapplying", "duration": "6–12 Months Cycle", "futureStudy": "Parallel Skill / PG Backup", "careers": "Target Govt Service", "category": "govt" },
+      { "id": "ex-parallel", "title": { "en": "Explore Alternative Eligible Government Exams", "te": "ప్రత్యామ్నాయ ప్రభుత్వ పరీక్షలు" }, "subjects": "Transferable GS, Aptitude, Reasoning, English", "eligibility": "Overlap across SSC, Banking, Railways, State PSCs (verify each official notice)", "duration": "Exam Dependent", "futureStudy": "Domain Certifications", "careers": "Public Sector / Banking / State Govt Roles", "category": "govt" },
+      { "id": "ex-pivot", "title": { "en": "Pivot to Higher Education, Skills, Internships or Private Sector", "te": "ఉన్నత విద్య, నైపుణ్యాలు లేదా ప్రైవేట్ రంగం" }, "subjects": "Python/SQL/Data Analytics, Communication, MBA/MSc/LLB", "eligibility": "Existing Qualification", "duration": "3–24 Months", "futureStudy": "PG / Professional Certifications", "careers": "Data Analyst, Developer, Corporate Executive, Entrepreneur", "category": "private" }
+    ],
+    "after-course": [
+      { "id": "crs-adv", "title": { "en": "Advanced Specialisation & Related Certifications", "te": "అధునాతన స్పెషలైజేషన్ & సర్టిఫికేషన్లు" }, "subjects": "Deep Domain Modules, Cloud/Security/Finance/Teaching", "eligibility": "Base Course Completion", "duration": "2–6 Months", "futureStudy": "Next Academic Degree", "careers": "Specialist Role", "category": "skill" },
+      { "id": "crs-proj", "title": { "en": "Practical Projects, Internships & Job / Freelance Launch", "te": "ప్రాజెక్టులు, ఇంటర్న్‌షిప్ & ఉద్యోగ ప్రారంభం" }, "subjects": "Capstone Portfolio, Resume, Mock Interviews", "eligibility": "Demonstrated Project Work", "duration": "1–6 Months", "futureStudy": "Higher Education while working", "careers": "Intern, Full-Time Employee, Freelancer, Founder", "category": "private" }
+    ],
+    "after-job": [
+      { "id": "job-upskill", "title": { "en": "Advanced Professional Skills, Specialisation & Promotions", "te": "వృత్తిపరమైన అధునాతన నైపుణ్యాలు & పదోన్నతి" }, "subjects": "System Design, Leadership, Domain Architecture, Stakeholder Mgmt", "eligibility": "Work / Internship Experience", "duration": "Ongoing", "futureStudy": "Executive MBA / MTech / Certifications", "careers": "Senior Specialist, Team Lead, Manager", "category": "private" },
+      { "id": "job-switch", "title": { "en": "Job Switching, Entrepreneurship or Research Innovation", "te": "ఉద్యోగ మార్పు, ఎంటర్‌ప్రెన్యూర్‌షిప్ లేదా పరిశోధన" }, "subjects": "Interview Prep, Portfolio Upgrades, Product Strategy", "eligibility": "Verified Experience & Projects", "duration": "Flexible", "futureStudy": "PhD / Incubation / Consulting", "careers": "Higher-Tier Role, Startup Founder, Independent Consultant", "category": "entrepreneurship" }
+    ]
+  }
+}

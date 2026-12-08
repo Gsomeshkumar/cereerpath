@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Listening Comprehension Practice</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/communication/communication.css">
+  <link rel="stylesheet" href="../css/communication/speaking.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/communication/storage.js"></script>
+  <script defer src="../js/communication/communication.js"></script>
+  <script defer src="../js/communication/speech-tools.js"></script>
+  <script defer src="../js/communication/listening.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div id="cm-bc" class="breadcrumbs"></div>
+          <nav id="cm-subnav"></nav>
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Listening Skills &amp; Audio Comprehension</h1>
+              <p class="page-subtitle">Listen to conversation demonstrations at adjustable speed, check comprehension answers, and review transcripts.</p>
+            </div>
+          </div>
+          <div id="cm-listen-root" style="display:flex;flex-direction:column;gap:16px;"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.commAcademy.ready(function () {
+        CP.commAcademy.renderSubnav('cm-subnav');
+        CP.router.renderBreadcrumbs('cm-bc', [
+          { label: 'Home', href: CP.router.url('index.html') },
+          { label: 'Communication Academy', href: 'communication-home.html' },
+          { label: 'Listening Practice' }
+        ]);
+        CP.commAcademy.initListeningPage();
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,332 @@
+[
+  {
+    "id": "cv-daily",
+    "title": {
+      "en": "Daily Conversation Practice",
+      "te": "రోజువారీ సంభాషణ"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Good morning! How are you today?",
+        "te": "శుభోదయం! ఈరోజు మీరు ఎలా ఉన్నారు?"
+      },
+      {
+        "speaker": "B",
+        "en": "I am doing great, thank you. Did you revise today's English vocabulary?",
+        "te": "నేను చాలా బాగున్నాను, ధన్యవాదాలు. మీరు ఈరోజు పదాలు పునశ్చరణ చేశారా?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, I reviewed ten words and wrote three example sentences.",
+        "te": "అవును, 10 పదాలు చదివి మూడు వాక్యాలు రాశాను."
+      }
+    ],
+    "pronunciationTip": "Keep 'Good morning' warm and stress key nouns/verbs cleanly.",
+    "listeningQuiz": {
+      "question": "How many words did Speaker A review?",
+      "options": [
+        "Five",
+        "Ten",
+        "Twenty"
+      ],
+      "correctAnswer": "Ten"
+    }
+  },
+  {
+    "id": "cv-intro",
+    "title": {
+      "en": "Self-Introduction",
+      "te": "స్వీయ పరిచయం"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hello everyone, my name is Karthik and I am pursuing my Bachelor's in Computer Science.",
+        "te": "అందరికీ నమస్కారం, నా పేరు కార్తీక్. నేను కంప్యూటర్ సైన్స్ డిగ్రీ చదువుతున్నాను."
+      },
+      {
+        "speaker": "B",
+        "en": "Nice to meet you, Karthik! What are your main career interests?",
+        "te": "మిమ్మల్ని కలవడం సంతోషం! మీ కెరీర్ ఆసక్తులు ఏమిటి?"
+      },
+      {
+        "speaker": "A",
+        "en": "I enjoy web development and building clear educational tools.",
+        "te": "వెబ్ డెవలప్‌మెంట్ మరియు విద్యా సాధనాలు రూపొందించడం నాకు ఇష్టం."
+      }
+    ],
+    "pronunciationTip": "Speak your name clearly, pause briefly after greeting, and end on your goal.",
+    "listeningQuiz": {
+      "question": "What field is Karthik pursuing?",
+      "options": [
+        "Commerce",
+        "Computer Science",
+        "Fine Arts"
+      ],
+      "correctAnswer": "Computer Science"
+    }
+  },
+  {
+    "id": "cv-family",
+    "title": {
+      "en": "Family Conversations",
+      "te": "కుటుంబ సంభాషణలు"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Mom, I scored 85% in my syllabus mock test today!",
+        "te": "అమ్మా, ఈరోజు Syllabus మాక్ టెస్ట్‌లో నాకు 85% మార్కులు వచ్చాయి!"
+      },
+      {
+        "speaker": "B",
+        "en": "Wonderful news! Which topic took the most effort this week?",
+        "te": "చాలా సంతోషం! ఈ వారం ఏ అంశం ఎక్కువ శ్రమ తీసుకుంది?"
+      },
+      {
+        "speaker": "A",
+        "en": "Electricity numericals, but practising formulas solved it.",
+        "te": "విద్యుత్ గణిత సమస్యలు, కానీ సూత్రాలు సాధన చేయడం వల్ల సులభమైంది."
+      }
+    ],
+    "pronunciationTip": "Use encouraging tone transitions and natural contractions like 'that's'.",
+    "listeningQuiz": {
+      "question": "How did Speaker A improve in Electricity numericals?",
+      "options": [
+        "By skipping them",
+        "By practising formulas",
+        "By guessing"
+      ],
+      "correctAnswer": "By practising formulas"
+    }
+  },
+  {
+    "id": "cv-college",
+    "title": {
+      "en": "College Conversations",
+      "te": "కళాశాల సంభాషణలు"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, could you share your notes from yesterday's Economics lecture?",
+        "te": "క్షమించండి, నిన్నటి అర్థశాస్త్రం క్లాస్ నోట్స్ పంచుకోగలరా?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure! Let's review the GDP multiplier examples together at the library.",
+        "te": "తప్పకుండా! లైబ్రరీలో కలిసి చూద్దాం."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you — I really appreciate your help.",
+        "te": "ధన్యవాదాలు — మీ సహాయానికి కృతజ్ఞతలు."
+      }
+    ],
+    "pronunciationTip": "Use 'Excuse me' and 'Could you' for polite peer requests.",
+    "listeningQuiz": {
+      "question": "Where do the students decide to review notes?",
+      "options": [
+        "Playground",
+        "Library",
+        "Canteen"
+      ],
+      "correctAnswer": "Library"
+    }
+  },
+  {
+    "id": "cv-class",
+    "title": {
+      "en": "Classroom Communication",
+      "te": "తరగతి గది సంభాషణ"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Ma'am, may I ask a doubt about Newton's Third Law?",
+        "te": "మేడమ్, న్యూటన్ మూడవ నియమంపై ఒక సందేహం అడగవచ్చా?"
+      },
+      {
+        "speaker": "B",
+        "en": "Certainly, go ahead and share what seems unclear.",
+        "te": "తప్పకుండా అడగండి."
+      },
+      {
+        "speaker": "A",
+        "en": "Why don't action and reaction forces cancel each other out?",
+        "te": "చర్య మరియు ప్రతిచర్య బలాలు ఎందుకు ఒకదానినొకటి రద్దు చేయవు?"
+      }
+    ],
+    "pronunciationTip": "Raise your pitch gently at the end of Yes/No questions like 'May I...?'",
+    "listeningQuiz": {
+      "question": "Which physics law does the student ask about?",
+      "options": [
+        "Ohm's Law",
+        "Newton's Third Law",
+        "Pascal's Law"
+      ],
+      "correctAnswer": "Newton's Third Law"
+    }
+  },
+  {
+    "id": "cv-work",
+    "title": {
+      "en": "Workplace Conversations",
+      "te": "కార్యాలయ సంభాషణలు"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi Priya, could you share a quick update on the quarterly report?",
+        "te": "హాయ్ ప్రియా, త్రైమాసిక నివేదికపై సంక్షిప్త సమాచారం ఇవ్వగలరా?"
+      },
+      {
+        "speaker": "B",
+        "en": "Certainly. All verified charts are ready, and I will send the final summary by 3 PM.",
+        "te": "తప్పకుండా. 3 గంటలకు తుది సారాంశం పంపుతాను."
+      },
+      {
+        "speaker": "A",
+        "en": "Great, let me know if you need feedback on formatting.",
+        "te": "సరే, ఏదైనా సహాయం కావాలంటే చెప్పండి."
+      }
+    ],
+    "pronunciationTip": "Mention specific deadlines (e.g., 'by 3 PM') rather than vague promises.",
+    "listeningQuiz": {
+      "question": "When will Priya send the final summary?",
+      "options": [
+        "Next week",
+        "By 3 PM",
+        "Tomorrow morning"
+      ],
+      "correctAnswer": "By 3 PM"
+    }
+  },
+  {
+    "id": "cv-phone",
+    "title": {
+      "en": "Telephone Conversations",
+      "te": "ఫోన్ సంభాషణలు"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Good afternoon, CareerPath AI Support desk. Speaking with Ananya.",
+        "te": "శుభ మధ్యాహ్నం, నేను అనన్య మాట్లాడుతున్నాను."
+      },
+      {
+        "speaker": "B",
+        "en": "Hello Ananya, I am calling regarding tomorrow's interview schedule.",
+        "te": "హలో అనన్య, రేపటి ఇంటర్వ్యూ సమయం గురించి కాల్ చేస్తున్నాను."
+      },
+      {
+        "speaker": "A",
+        "en": "Could you confirm your full name and reference number, please?",
+        "te": "దయచేసి మీ పూర్తి పేరు మరియు రిఫరెన్స్ నంబర్ చెప్పగలరా?"
+      }
+    ],
+    "pronunciationTip": "Enunciate consonants and numbers extra clearly over phone calls.",
+    "listeningQuiz": {
+      "question": "Why is Speaker B calling?",
+      "options": [
+        "Library card",
+        "Interview schedule",
+        "Fee receipt"
+      ],
+      "correctAnswer": "Interview schedule"
+    }
+  },
+  {
+    "id": "cv-interview",
+    "title": {
+      "en": "Interview Conversations",
+      "te": "ఇంటర్వ్యూ సంభాషణలు"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "What do you consider your biggest strength as a fresher?",
+        "te": "ఫ్రెషర్‌గా మీ అతిపెద్ద బలం ఏమిటి?"
+      },
+      {
+        "speaker": "B",
+        "en": "Structured self-learning. For example, I taught myself JavaScript and built a quiz tracker.",
+        "te": "క్రమబద్ధమైన స్వీయ అభ్యాసం. నేను జావాస్క్రిప్ట్ నేర్చుకుని క్విజ్ ట్రాకర్ నిర్మించాను."
+      },
+      {
+        "speaker": "A",
+        "en": "That's a strong practical example.",
+        "te": "చాలా మంచి ఆచరణాత్మక ఉదాహరణ."
+      }
+    ],
+    "pronunciationTip": "Always pair every claimed strength with one short real example.",
+    "listeningQuiz": {
+      "question": "How did Speaker B prove their strength?",
+      "options": [
+        "With a slogan",
+        "By naming a built JavaScript project",
+        "By giving no example"
+      ],
+      "correctAnswer": "By naming a built JavaScript project"
+    }
+  },
+  {
+    "id": "cv-gd",
+    "title": {
+      "en": "Group Discussions",
+      "te": "గ్రూప్ డిస్కషన్ సంభాషణ"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "I appreciate Ravi's point on automation, and I'd like to add an angle on upskilling.",
+        "te": "రవి గారి అభిప్రాయాన్ని గౌరవిస్తూ, స్కిల్ డెవలప్‌మెంట్ కోణాన్ని జోడించాలనుకుంటున్నాను."
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, continuous training helps workers transition into higher-value roles.",
+        "te": "అవును, నిరంతర శిక్షణ మెరుగైన ఉద్యోగాలకు సహాయపడుతుంది."
+      }
+    ],
+    "pronunciationTip": "Use bridge phrases: 'Building on...', 'I appreciate your view, however...'.",
+    "listeningQuiz": {
+      "question": "How does Speaker A enter the GD?",
+      "options": [
+        "Interrupting loudly",
+        "Acknowledging Ravi's point and adding an upskilling angle",
+        "Changing subject"
+      ],
+      "correctAnswer": "Acknowledging Ravi's point and adding an upskilling angle"
+    }
+  },
+  {
+    "id": "cv-pub",
+    "title": {
+      "en": "Public Speaking Opening",
+      "te": "బహిరంగ ప్రసంగ ప్రారంభం"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Imagine walking into a room where every person understands your vision in 60 seconds.",
+        "te": "కేవలం 60 సెకన్లలో మీ ఆలోచనను అందరూ స్పష్టంగా అర్థం చేసుకునే సన్నివేశాన్ని ఊహించండి."
+      },
+      {
+        "speaker": "A",
+        "en": "Good morning! Today I want to share three simple habits behind confident communication.",
+        "te": "శుభోదయం! ఈరోజు ఆత్మవిశ్వాస కమ్యూనికేషన్ వెనుక ఉన్న మూడు అలవాట్లను పంచుకుంటున్నాను."
+      }
+    ],
+    "pronunciationTip": "Pause 2 seconds after your opening hook before stating your thesis.",
+    "listeningQuiz": {
+      "question": "How many habits does the speaker introduce?",
+      "options": [
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "correctAnswer": "Three"
+    }
+  }
+]

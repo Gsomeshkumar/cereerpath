@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" fill="none">
+  <defs>
+    <linearGradient id="bgBlob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="hoodieGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="laptopGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="cardPurple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="potGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#090D24" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Soft backdrop halo -->
+  <ellipse cx="195" cy="175" rx="135" ry="92" fill="url(#bgBlob)"/>
+  <ellipse cx="188" cy="264" rx="140" ry="14" fill="#090D24" fill-opacity="0.35"/>
+
+  <!-- Potted Plant (Left) -->
+  <g transform="translate(26, 152)">
+    <path d="M28 70 C14 54 10 34 22 22 C30 34 33 52 34 70Z" fill="#22C55E"/>
+    <path d="M35 70 C35 48 44 26 60 20 C62 36 52 56 42 70Z" fill="#16A34A"/>
+    <path d="M32 70 C24 44 28 18 39 10 C45 24 42 48 37 70Z" fill="#4ADE80"/>
+    <path d="M16 68 L54 68 L48 106 C47 110 43 112 39 112 L31 112 C27 112 23 110 22 106 Z" fill="url(#potGrad)" filter="url(#softShadow)"/>
+    <ellipse cx="35" cy="68" rx="19" ry="4" fill="#64748B"/>
+  </g>
+
+  <!-- Floating Left Briefcase Badge -->
+  <g transform="translate(88, 78) rotate(-8)" filter="url(#softShadow)">
+    <rect width="58" height="58" rx="16" fill="url(#cardPurple)" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+    <rect x="16" y="21" width="26" height="19" rx="4" fill="#93C5FD"/>
+    <path d="M23 21 V17 C23 15.5 24.5 14.5 26 14.5 H32 C33.5 14.5 35 15.5 35 17 V21" stroke="#E0F2FE" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="16" y="27" width="26" height="3" fill="#3B82F6"/>
+  </g>
+
+  <!-- Floating Speech Bubble with Graduation Cap (Top Right) -->
+  <g transform="translate(216, 46)" filter="url(#softShadow)">
+    <path d="M16 0 H74 C82.8 0 90 7.2 90 16 V52 C90 60.8 82.8 68 74 68 H34 L14 82 L18 68 H16 C7.2 68 0 60.8 0 52 V16 C0 7.2 7.2 0 16 0Z" fill="#FFFFFF"/>
+    <!-- Mortarboard cap -->
+    <polygon points="45,16 74,28 45,40 16,28" fill="#6D28D9"/>
+    <path d="M27 33 V46 C27 50 63 50 63 46 V33" fill="#4C1D95"/>
+    <line x1="68" y1="30" x2="68" y2="46" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="68" cy="48" r="3" fill="#FBBF24"/>
+  </g>
+
+  <!-- Floating Chart Growth Card (Right) -->
+  <g transform="translate(274, 138) rotate(8)" filter="url(#softShadow)">
+    <rect width="66" height="62" rx="16" fill="url(#cardPurple)" stroke="rgba(255,255,255,0.26)" stroke-width="1.5"/>
+    <rect x="14" y="34" width="8" height="14" rx="3" fill="#C4B5FD"/>
+    <rect x="28" y="26" width="8" height="22" rx="3" fill="#DDD6FE"/>
+    <rect x="42" y="18" width="8" height="30" rx="3" fill="#FFFFFF"/>
+    <path d="M14 24 L28 18 L46 11" stroke="#FDE047" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="48,9 42,10 46,15" fill="#FDE047"/>
+  </g>
+
+  <!-- Student Character Sitting Cross-Legged -->
+  <g transform="translate(96, 86)">
+    <!-- Crossed legs / dark trousers & sneakers -->
+    <path d="M40 156 C24 164 26 178 52 178 L112 176 L112 152 Z" fill="#1E293B"/>
+    <path d="M126 154 C144 164 140 179 114 179 L60 176 L62 152 Z" fill="#0F172A"/>
+    <!-- Left Sneaker -->
+    <ellipse cx="130" cy="170" rx="16" ry="8" fill="#FFFFFF"/>
+    <path d="M116 172 H144 C144 177 116 177 116 172Z" fill="#CBD5E1"/>
+
+    <!-- Violet Hoodie Torso & Sleeves -->
+    <path d="M48 92 C48 74 120 74 120 92 L134 152 C110 158 58 158 34 152 Z" fill="url(#hoodieGrad)" filter="url(#softShadow)"/>
+    <!-- Hoodie pocket & strings -->
+    <path d="M68 84 V104" stroke="#DDD6FE" stroke-width="2" stroke-linecap="round"/>
+    <path d="M98 84 V104" stroke="#DDD6FE" stroke-width="2" stroke-linecap="round"/>
+    <!-- Left & Right Arms resting to laptop -->
+    <path d="M48 96 C26 114 26 136 46 142 L58 134 C46 128 46 116 56 106 Z" fill="#7C3AED"/>
+    <path d="M118 96 C140 114 140 136 120 142 L108 134 C120 128 120 116 110 106 Z" fill="#6D28D9"/>
+
+    <!-- Neck & Head -->
+    <rect x="74" y="64" width="20" height="18" rx="8" fill="#FDBA74"/>
+    <circle cx="84" cy="48" r="24" fill="#FED7AA"/>
+    <!-- Warm blush & smile -->
+    <circle cx="72" cy="53" r="3" fill="#FB7185" fill-opacity="0.45"/>
+    <circle cx="96" cy="53" r="3" fill="#FB7185" fill-opacity="0.45"/>
+    <circle cx="76" cy="46" r="2.2" fill="#1E293B"/>
+    <circle cx="92" cy="46" r="2.2" fill="#1E293B"/>
+    <path d="M78 57 Q84 62 90 57" stroke="#9A3412" stroke-width="2" stroke-linecap="round"/>
+    <!-- Stylized dark curly hair -->
+    <path d="M60 44 C56 26 70 14 86 16 C104 14 114 28 108 44 C104 34 94 31 84 33 C72 31 64 35 60 44Z" fill="#1E1B4B"/>
+    <circle cx="72" cy="24" r="9" fill="#1E1B4B"/>
+    <circle cx="92" cy="22" r="10" fill="#1E1B4B"/>
+
+    <!-- Silver Laptop in front -->
+    <g transform="translate(46, 114)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="76" height="48" rx="7" fill="url(#laptopGrad)" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="38" cy="24" r="5" fill="#94A3B8" fill-opacity="0.6"/>
+      <rect x="-8" y="46" width="92" height="6" rx="3" fill="#E2E8F0"/>
+    </g>
+  </g>
+
+  <!-- Sparkle stars -->
+  <path d="M180 42 L183 50 L191 53 L183 56 L180 64 L177 56 L169 53 L177 50 Z" fill="#FDE047"/>
+  <path d="M326 108 L328 113 L333 115 L328 117 L326 122 L324 117 L319 115 L324 113 Z" fill="#FDE047"/>
+  <circle cx="72" cy="148" r="3" fill="#FDE047"/>
+  <circle cx="294" cy="228" r="3.5" fill="#DDD6FE"/>
+</svg>

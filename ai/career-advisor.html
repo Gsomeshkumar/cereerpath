@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | AI Career Advisor &amp; What Next? Engine</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/ai-suite.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/ai-core.js"></script>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <aside id="cp-sidebar"></aside>
+    <header id="cp-topbar"></header>
+    <main id="main-content" class="app-main">
+      <div class="page-container fade-up" style="display:flex;flex-direction:column;gap:16px;">
+
+        <section class="ai-hero-card">
+          <span class="ai-status-pill">🧭 AI Career Guidance &amp; What Next? Engine</span>
+          <h1 style="margin:8px 0 4px;color:#fff;">Career Advisor &amp; Pathway Comparator</h1>
+          <p style="margin:0;opacity:0.9;">Analyze your qualification, subjects, interests, skills &amp; study preference to map realistic career options, entrance exams, and SSC → Degree → PG → PhD progression.</p>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">Step 1: Tell CareerPath AI About Your Background</h2>
+          <form id="ca-form" class="form-grid" style="margin-top:12px;">
+            <div class="form-group">
+              <label class="form-label" for="ca-qual">Current Qualification</label>
+              <select id="ca-qual" class="form-control">
+                <option value="SSC / Class 10">SSC / Class 10</option>
+                <option value="Intermediate (10+2)">Intermediate (10+2)</option>
+                <option value="Diploma / ITI">Diploma / ITI</option>
+                <option value="Degree (UG)">Degree (UG)</option>
+                <option value="Postgraduate / PhD">Postgraduate / PhD</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ca-goal">Primary Career Goal</label>
+              <select id="ca-goal" class="form-control">
+                <option value="All">Explore All Matches</option>
+                <option value="Engineering / Tech">Engineering / Tech</option>
+                <option value="Medicine / Healthcare">Medicine / Healthcare</option>
+                <option value="Civil Services / Law / Commerce">Civil Services / Law / Commerce</option>
+                <option value="Teaching &amp; Research">Teaching &amp; Research</option>
+                <option value="Engineering Upgrade">Engineering Upgrade (Diploma/ITI)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ca-sub">Strong / Preferred Subjects</label>
+              <input id="ca-sub" class="form-control" placeholder="e.g. Maths, Physics, Biology, Polity, SQL">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ca-int">Areas of Interest</label>
+              <input id="ca-int" class="form-control" placeholder="e.g. Software Building, Medicine, Governance, Finance">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ca-skill">Current Skills</label>
+              <input id="ca-skill" class="form-control" placeholder="e.g. Problem Solving, Communication, Python, Writing">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ca-mode">Preferred Study Mode</label>
+              <select id="ca-mode" class="form-control">
+                <option value="Full-Time Campus">Full-Time Degree / Campus</option>
+                <option value="Self-Paced Exam Prep">Self-Paced Competitive Exam Prep</option>
+                <option value="Work + Upskilling">Apprenticeship / Job + Part-Time Upskilling</option>
+              </select>
+            </div>
+            <div class="form-group full" style="flex-direction:row;gap:10px;flex-wrap:wrap;">
+              <button type="submit" class="btn btn-primary">Generate Career Plan →</button>
+              <a class="btn btn-outline" href="../pages/what-next/education-flowchart.html">Open Visual Flowchart</a>
+              <a class="btn btn-outline" href="../pages/what-next/career-comparison.html">Full Career Comparison Matrix</a>
+            </div>
+          </form>
+        </section>
+
+        <section id="ca-result-root" style="display:flex;flex-direction:column;gap:16px;"></section>
+
+      </div>
+    </main>
+    <footer id="cp-footer"></footer>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.ui.ready(function () {
+        var esc = CP.storage.escapeHtml;
+        var outEl = document.getElementById('ca-result-root');
+
+        var user = CP.auth && CP.auth.getCurrentUser ? CP.auth.getCurrentUser() : null;
+        if (user && user.interests && user.interests.length) {
+          document.getElementById('ca-sub').value = user.interests.join(', ');
+        }
+
+        function generatePlan() {
+          var qual = document.getElementById('ca-qual').value;
+          var goal = document.getElementById('ca-goal').value;
+          var subs = document.getElementById('ca-sub').value.trim() || 'Core Curriculum Subjects';
+          var ints = document.getElementById('ca-int').value.trim() || 'Analytical & Growth Roles';
+          var skills = document.getElementById('ca-skill').value.trim() || 'Communication & Fundamentals';
+          var mode = document.getElementById('ca-mode').value;
+
+          CP.ai.loadKnowledge().then(function (kb) {
+            var mat = (kb.careerAdvisorMatrix && kb.careerAdvisorMatrix[qual]) || kb.careerAdvisorMatrix['SSC / Class 10'];
+            var paths = mat.pathways || [];
+            if (goal !== 'All') {
+              var filtered = paths.filter(function (p) { return p.goal.toLowerCase().indexOf(goal.toLowerCase()) !== -1; });
+              if (filtered.length) paths = filtered;
+            }
+
+            outEl.innerHTML =
+              '<div class="notice-banner info">Exploratory Guidance (Demo Engine): Structured guidance derived from your selected qualification (' + esc(qual) + '), study mode (' + esc(mode) + '), subjects (' + esc(subs) + '), interests (' + esc(ints) + '), and skills (' + esc(skills) + '). Verify official college/exam notices independently.</div>' +
+              '<section class="card">' +
+              '  <div class="card-header"><h2 class="card-title">Recommended Pathways After ' + esc(qual) + '</h2><span class="badge badge-gold">Exploratory Plan</span></div>' +
+              '  <p class="card-muted">' + esc(mat.summary) + '</p>' +
+              '  <div class="grid-3" style="margin-top:12px;">' +
+              paths.map(function (p) {
+                return (
+                  '<article class="nc-topic-box">' +
+                  '  <span class="badge badge-purple">' + esc(p.goal) + '</span>' +
+                  '  <h3 class="card-title" style="margin:8px 0 4px;font-size:0.96rem;">Education Pathway</h3>' +
+                  '  <p style="font-size:0.84rem;margin:0 0 8px;">' + esc(p.route) + '</p>' +
+                  '  <div style="font-size:0.8rem;"><strong>Key Entrance Exams:</strong> ' + esc(p.exams) + '</div>' +
+                  '  <div style="font-size:0.8rem;margin-top:4px;"><strong>Skills to Develop:</strong> ' + esc(p.skills.join(', ')) + '</div>' +
+                  '</article>'
+                );
+              }).join('') +
+              '  </div>' +
+              '</section>' +
+              '<section class="card">' +
+              '  <h2 class="card-title">🪜 What Next? Step-by-Step Progression Ladder</h2>' +
+              '  <p class="card-muted" style="font-size:0.84rem;">SSC → Intermediate / Diploma / ITI → Degree (UG) → Postgraduate (PG) → PhD / Employment</p>' +
+              '  <div class="grid-3">' +
+              '    <div class="nc-topic-box"><strong>Alternative Technical Branch</strong><div class="card-muted" style="font-size:0.82rem;">SSC → 3-Yr Polytechnic Diploma / ITI → ECET Lateral B.Tech or Technical Job</div></div>' +
+              '    <div class="nc-topic-box"><strong>Academic &amp; Civil Services</strong><div class="card-muted" style="font-size:0.82rem;">SSC → Intermediate (MPC/BiPC/MEC/HEC) → Degree → UPSC / State PSC / MBA / M.Sc</div></div>' +
+              '    <div class="nc-topic-box"><strong>Research &amp; Doctoral Track</strong><div class="card-muted" style="font-size:0.82rem;">Degree → PG + CSIR/UGC-NET/GATE → PhD → Postdoc / Faculty / R&amp;D</div></div>' +
+              '  </div>' +
+              '</section>';
+          });
+        }
+
+        document.getElementById('ca-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          generatePlan();
+        });
+        generatePlan();
+      });
+    });
+  </script>
+</body>
+</html>

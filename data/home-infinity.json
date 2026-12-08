@@ -1,0 +1,221 @@
+{
+  "launcher": [
+    { "icon": "📖", "title": "Classes 1–12 Books", "sub": "Boards & Chapter Viewer", "href": "syllabus/index.html#sy-books-section" },
+    { "icon": "📑", "title": "All Syllabus", "sub": "Classes 1 to PG/PhD", "href": "syllabus/index.html" },
+    { "icon": "❓", "title": "Question Bank", "sub": "14 Bilingual Formats", "href": "pages/question-bank.html" },
+    { "icon": "⏱️", "title": "Mock Tests", "sub": "Timed Exam Engine", "href": "pages/mock-test.html" },
+    { "icon": "🏛️", "title": "Competitive Exams", "sub": "UPSC, SSC, NEET, JEE", "href": "pages/competitive-exams.html" },
+    { "icon": "🚀", "title": "What Next?", "sub": "Post-Exam Pathways", "href": "pages/what-next/what-next-home.html" },
+    { "icon": "🧭", "title": "Career Explorer", "sub": "Roles & Comparisons", "href": "pages/what-next/career-roadmap.html" },
+    { "icon": "🗺️", "title": "Education Flowchart", "sub": "Pan & Zoom Tree", "href": "pages/what-next/education-flowchart.html" },
+    { "icon": "🎙️", "title": "Communication Academy", "sub": "English + Telugu Labs", "href": "communication/communication-home.html" },
+    { "icon": "💼", "title": "Mock Interview", "sub": "HR & Technical Rubrics", "href": "pages/mock-interview.html" },
+    { "icon": "📅", "title": "Study Planner", "sub": "Pomodoro & Tasks", "href": "pages/study-planner.html" },
+    { "icon": "🔖", "title": "Bookmarks", "sub": "Saved Topics & Syllabus", "href": "syllabus/syllabus-bookmarks.html" }
+  ],
+  "timelineStages": [
+    {
+      "id": "primary",
+      "step": "Stage 1",
+      "title": "Primary Education",
+      "subtitle": "Classes 1–5 Foundational",
+      "eligibility": "Age 6+ Foundation Years",
+      "courses": ["Languages (English, Telugu, Hindi)", "Foundational Arithmetic", "Environmental Studies (EVS)"],
+      "branches": ["CBSE / ICSE Primary", "AP & Telangana SCERT Primary"],
+      "nextHref": "syllabus/syllabus-search.html",
+      "nextLabel": "Explore Primary Units →"
+    },
+    {
+      "id": "secondary",
+      "step": "Stage 2",
+      "title": "Secondary Education",
+      "subtitle": "Classes 6–9 Core Concepts",
+      "eligibility": "Completed Class 5",
+      "courses": ["Mathematics", "General Science", "Social Science (History, Geo, Polity, Econ)", "Languages & Computer Basics"],
+      "branches": ["Olympiad Foundations", "NTSE / Reasoning Skill Track"],
+      "nextHref": "syllabus/syllabus-search.html",
+      "nextLabel": "Explore Secondary Units →"
+    },
+    {
+      "id": "ssc",
+      "step": "Stage 3",
+      "title": "SSC / Class 10",
+      "subtitle": "Board Qualification",
+      "eligibility": "Class 10 Board Examinations",
+      "courses": ["Intermediate Streams (MPC, BiPC, MEC, CEC, HEC)", "Polytechnic Engineering Diploma", "ITI Vocational Trades"],
+      "branches": ["Direct Skill Certifications", "Defense / Junior Technical Entry (post-age norms)"],
+      "nextHref": "pages/what-next/after-ssc.html",
+      "nextLabel": "What Next After SSC? →"
+    },
+    {
+      "id": "intermediate",
+      "step": "Stage 4",
+      "title": "Intermediate (10+2)",
+      "subtitle": "MPC, BiPC, MEC, CEC, HEC",
+      "eligibility": "SSC / Class 10 Pass",
+      "courses": ["B.Tech / BE (JEE / EAPCET)", "MBBS / BDS / Pharmacy (NEET UG)", "CA Foundation / BBA / B.Com / BA / LLB (CUET / CLAT)"],
+      "branches": ["NDA Written & SSB", "Design (NID/UCEED) & Hotel Management"],
+      "nextHref": "pages/what-next/after-intermediate.html",
+      "nextLabel": "After Intermediate Pathways →"
+    },
+    {
+      "id": "diploma-iti",
+      "step": "Stage 5",
+      "title": "Diploma / ITI",
+      "subtitle": "Technical & Vocational",
+      "eligibility": "Class 10 Pass + State CET",
+      "courses": ["Lateral Entry B.Tech (ECET)", "Apprenticeships & Industrial Technician Roles", "SSC JE / RRB Technician Prep"],
+      "branches": ["Skill Entrepreneurship", "Evening Degree + Work"],
+      "nextHref": "syllabus/diploma.html",
+      "nextLabel": "Diploma & ITI Syllabus →"
+    },
+    {
+      "id": "degree",
+      "step": "Stage 6",
+      "title": "Degree (UG)",
+      "subtitle": "B.Sc, B.Tech, B.Com, BA, BBA",
+      "eligibility": "10+2 or Diploma Lateral Entry",
+      "courses": ["MA / M.Sc / M.Com / M.Tech / MBA / MCA", "UPSC, APPSC, TSPSC, SSC CGL, Banking", "Software, Data Analytics, Core Finance"],
+      "branches": ["CA / CMA / CS / CFA", "Startup & Freelancing"],
+      "nextHref": "pages/what-next/after-degree.html",
+      "nextLabel": "After Degree Roadmap →"
+    },
+    {
+      "id": "pg",
+      "step": "Stage 7",
+      "title": "Postgraduate (PG)",
+      "subtitle": "Masters Specialisation",
+      "eligibility": "Relevant Bachelor's Degree + GATE / CAT / CUET PG",
+      "courses": ["Doctoral PhD Research", "Assistant Professor (UGC-NET)", "Specialist R&D, Policy & Management"],
+      "branches": ["B.Ed & TET Teaching Track", "Global Fellowships & GRE/IELTS"],
+      "nextHref": "pages/what-next/after-pg.html",
+      "nextLabel": "After PG Pathways →"
+    },
+    {
+      "id": "phd",
+      "step": "Stage 8",
+      "title": "PhD / Research",
+      "subtitle": "Doctoral & Academic R&D",
+      "eligibility": "Master's Degree + CSIR/UGC-NET/GATE",
+      "courses": ["Postdoctoral Research Fellowships", "University Faculty", "Industry R&D Scientist"],
+      "branches": ["Scientific Policy Advisory", "Deep-Tech Patents & Spinouts"],
+      "nextHref": "pages/what-next/after-phd.html",
+      "nextLabel": "Research Pathways →"
+    },
+    {
+      "id": "professional",
+      "step": "Stage 9",
+      "title": "Professional Development",
+      "subtitle": "Lifelong Upskilling",
+      "eligibility": "Any Career Stage",
+      "courses": ["Communication & Leadership", "Full-Stack Tech & Cloud", "Interview Mastery & Career Transitions"],
+      "branches": ["Executive Education", "Mentorship & Teaching"],
+      "nextHref": "pages/career-prep.html",
+      "nextLabel": "Career & Skill Prep →"
+    }
+  ],
+  "subjectsCatalog": [
+    { "id": "subj-math", "name": "Mathematics", "level": "School to Degree", "classGroup": "Classes 6–12", "topics": ["Quadratic Equations", "Trigonometry", "Calculus & Matrices", "Probability"], "chapterPreview": "Step-by-step problem solving, formula derivations, and quantitative speed drills.", "bookRef": "All Syllabus Maths Volumes", "tag": "Mathematics" },
+    { "id": "subj-phy", "name": "Physics", "level": "School & Intermediate", "classGroup": "Classes 8–12", "topics": ["Ohm's Law & Circuits", "Laws of Motion", "Optics & Waves", "Electromagnetism"], "chapterPreview": "Conceptual clarity with SI units, numerical problems, and competitive exam graphs.", "bookRef": "Physical Science & MPC Core", "tag": "Physics" },
+    { "id": "subj-chem", "name": "Chemistry", "level": "School & Intermediate", "classGroup": "Classes 8–12", "topics": ["Periodic Table", "Acids, Bases & Salts", "Organic Reactions", "Electrochemistry"], "chapterPreview": "Balanced equations, IUPAC mechanisms, and NEET/JEE inorganic exceptions.", "bookRef": "Chemical Sciences Guide", "tag": "Chemistry" },
+    { "id": "subj-bio", "name": "Biology", "level": "School & Intermediate", "classGroup": "Classes 6–12", "topics": ["Cell Structure", "Molecular Genetics", "Human Physiology", "Ecology & Biodiversity"], "chapterPreview": "Diagram-labeled biological pathways and BiPC / NEET revision summaries.", "bookRef": "Life Sciences & BiPC Core", "tag": "Biology" },
+    { "id": "subj-cs", "name": "Computer Science", "level": "School to PG", "classGroup": "Classes 9–PG", "topics": ["Python Programming", "DBMS & SQL", "Data Structures & Algorithms", "Web Technologies"], "chapterPreview": "Algorithm analysis, normalization (1NF–3NF), and coding interview patterns.", "bookRef": "Computing & IT Series", "tag": "Computer Science" },
+    { "id": "subj-eng", "name": "English", "level": "All Levels", "classGroup": "Classes 1–PG", "topics": ["Tenses & Grammar", "Reading Comprehension", "Essay & Formal Writing", "Spoken Fluency"], "chapterPreview": "Grammar precision paired with Communication Academy pronunciation drills.", "bookRef": "Bilingual Grammar Companion", "tag": "English" },
+    { "id": "subj-te", "name": "Telugu", "level": "School & Degree", "classGroup": "Classes 1–Degree", "topics": ["వ్యాకరణం & ఛందస్సు", "సమాసాలు & సంధులు", "తెలుగు సాహిత్యం", "Bilingual Translation"], "chapterPreview": "Andhra & Telangana SCERT literature, grammar rules, and English-Telugu bridges.", "bookRef": "AP & TS SCERT Telugu", "tag": "Telugu" },
+    { "id": "subj-hi", "name": "Hindi", "level": "School & Degree", "classGroup": "Classes 1–12", "topics": ["व्याकरण व रस-अलंकार", "गद्य एवं पद्य व्याख्या", "पत्र लेखन", "मुहावरे व लोकोक्तियाँ"], "chapterPreview": "Comprehensive school board language comprehension and grammar practice.", "bookRef": "CBSE & State Hindi Syllabus", "tag": "Hindi" },
+    { "id": "subj-hist", "name": "History", "level": "School to Competitive", "classGroup": "Classes 6–Degree", "topics": ["Indus & Vedic Era", "Medieval Administration", "Indian National Movement", "Modern World History"], "chapterPreview": "Chronological timelines connecting school history to UPSC/APPSC GS Paper I.", "bookRef": "Chronological History Atlas", "tag": "History" },
+    { "id": "subj-geo", "name": "Geography", "level": "School to Competitive", "classGroup": "Classes 6–Degree", "topics": ["Monsoon & Climatology", "Indian River Systems", "Minerals & Soils", "World Maps"], "chapterPreview": "Map-based reasoning and physical geography concepts.", "bookRef": "Physical & Indian Geography", "tag": "Geography" },
+    { "id": "subj-econ", "name": "Economics", "level": "Intermediate to PG", "classGroup": "Classes 9–PG", "topics": ["National Income (GDP/GNP)", "Monetary Policy & RBI", "Five-Year Plans & NITI", "Budget & Fiscal Deficit"], "chapterPreview": "Macroeconomics indicators linked directly to Banking & Civil Services.", "bookRef": "Indian & Macro Economics", "tag": "Economics" },
+    { "id": "subj-pol", "name": "Political Science", "level": "School to Competitive", "classGroup": "Classes 6–PG", "topics": ["Fundamental Rights & Duties", "Parliament & Federalism", "Constitutional Bodies", "International Relations"], "chapterPreview": "Articles, schedules, landmark constitutional amendments, and governance briefs.", "bookRef": "Indian Constitution & Polity", "tag": "Polity" },
+    { "id": "subj-com", "name": "Commerce", "level": "Intermediate to PG", "classGroup": "Classes 11–PG", "topics": ["Financial Accounting", "Corporate Law", "Auditing & Taxation", "Business Management"], "chapterPreview": "MEC, CEC, B.Com & CA/CMA foundation accounting principles.", "bookRef": "Accounting & Business Core", "tag": "Commerce" },
+    { "id": "subj-psy", "name": "Psychology", "level": "Intermediate to PG", "classGroup": "Classes 11–PG", "topics": ["Cognitive Processes", "Learning & Memory", "Personality Theories", "Research & Counselling"], "chapterPreview": "Behavioral frameworks, child pedagogy (TET/CTET), and mental wellness foundations.", "bookRef": "Human Behavior & Pedagogy", "tag": "Psychology" },
+    { "id": "subj-soc", "name": "Sociology", "level": "Intermediate to PG", "classGroup": "Classes 11–PG", "topics": ["Social Institutions", "Rural & Urban Change", "Research Methodology", "Indian Social Thinkers"], "chapterPreview": "Structured social analysis helpful for UPSC optional and university BA/MA exams.", "bookRef": "Society & Social Change", "tag": "Sociology" },
+    { "id": "subj-stat", "name": "Statistics", "level": "Intermediate to PG", "classGroup": "Classes 11–PG", "topics": ["Descriptive Measures", "Probability Distributions", "Hypothesis Testing", "Regression & Correlation"], "chapterPreview": "Quantitative foundations for Data Science, Economics, and Competitive exams.", "bookRef": "Applied Statistics Handbook", "tag": "Statistics" },
+    { "id": "subj-other", "name": "Other Subjects", "level": "All Levels", "classGroup": "Cross-Disciplinary", "topics": ["Environmental Science", "Reasoning & Aptitude", "Current Affairs", "Vocational & ITI Trades"], "chapterPreview": "General Awareness, aptitude drills, ethics, and specialized skill electives.", "bookRef": "Multidisciplinary Resource Hub", "tag": "General Knowledge" }
+  ],
+  "learningWall": [
+    { "badge": "Topic of the Day", "title": "Ohm's Law & Power Dissipation", "body": "At constant temperature, V = IR and electrical power P = I^2R = V^2/R. Parallel resistors reduce equivalent resistance while keeping voltage identical.", "ctaLabel": "Practice Electricity Qs →", "href": "pages/question-bank.html?q=Ohm" },
+    { "badge": "Science Discovery", "title": "Photosynthesis Electron Flow", "body": "Light-dependent reactions inside thylakoid membranes split water, releasing O2 and generating ATP + NADPH to fuel the Calvin cycle.", "ctaLabel": "Open Knowledge Lab →", "href": "nextgen/playground.html" },
+    { "badge": "Mathematics Challenge", "title": "Nature of Quadratic Roots", "body": "Challenge: For 2x^2 - 4x + k = 0 to have real and equal roots, what value must k take? Hint: Set D = b^2 - 4ac = 0 (Answer: k = 2).", "ctaLabel": "Try Maths Practice →", "href": "pages/practice.html" },
+    { "badge": "English Word of the Day", "title": "Articulate (adj. / verb)", "body": "Meaning: Expressing ideas fluently, clearly, and coherently. Example: Good candidates articulate project impact concisely using the STAR method.", "ctaLabel": "Train Vocabulary →", "href": "communication/communication-home.html" },
+    { "badge": "Current Affairs (Demo Brief)", "title": "Digital Public Infrastructure & DPI", "body": "Conceptual brief: Open interoperable digital rails enable rapid public service delivery, financial inclusion, and verifiable credentials.", "ctaLabel": "Read Daily Newspaper →", "href": "pages/daily-newspaper.html" },
+    { "badge": "Historical Fact", "title": "Article 32 — Right to Constitutional Remedies", "body": "Dr. B.R. Ambedkar described Article 32 as the 'heart and soul' of the Indian Constitution, empowering writs (Habeas Corpus, Mandamus, Quo Warranto, Certiorari, Prohibition).", "ctaLabel": "Polity Questions →", "href": "pages/question-bank.html?q=Article" },
+    { "badge": "Technology Update (Concept)", "title": "Asymptotic Time Complexity (Big-O)", "body": "Binary search reduces N sorted elements to O(log N) comparisons, outperforming linear O(N) scans dramatically at 1M+ records.", "ctaLabel": "Explore Coding Hub →", "href": "pages/coding-skills.html" }
+  ],
+  "wizardData": {
+    "qualifications": ["Class 10 / SSC", "Intermediate (10+2)", "Diploma / ITI", "Degree (UG)", "Postgraduate / PhD"],
+    "interests": ["Engineering & Tech", "Medicine & Life Sciences", "Civil Services & Policy", "Business & Finance", "Teaching & Research", "Design & Media"],
+    "subjects": ["Mathematics", "Physics & Chemistry", "Biology", "Computer Science", "Economics & Commerce", "Polity & History", "English & Communication"],
+    "skills": ["Analytical Problem Solving", "Coding / SQL / Excel", "Public Speaking & Writing", "Laboratory & Field Observation", "Design / Visual Storytelling", "Teaching & Mentoring"],
+    "pathways": [
+      {
+        "matchInterest": "Engineering & Tech",
+        "title": "Software, Data & Core Engineering Track",
+        "courses": ["B.Tech / B.E / BCA / MCA", "Polytechnic CSE / ECE Lateral Entry"],
+        "qualifications": "10+2 MPC or Engineering Diploma",
+        "skills": ["Data Structures", "SQL", "Python / JavaScript", "System Problem Solving"],
+        "careers": ["Software Developer", "Data Analyst", "Cloud & DevOps Engineer"],
+        "higherEd": "M.Tech (via GATE), MS, MBA Tech Management",
+        "resourceHref": "pages/coding-skills.html"
+      },
+      {
+        "matchInterest": "Medicine & Life Sciences",
+        "title": "Healthcare, Pharma & Biotech Track",
+        "courses": ["MBBS / BDS / BAMS (NEET UG)", "B.Pharm / B.Sc Nursing / B.Sc Biotechnology"],
+        "qualifications": "10+2 BiPC with Biology Core",
+        "skills": ["Clinical Observation", "Molecular Biology", "Patient Communication"],
+        "careers": ["Medical Practitioner", "Clinical Researcher", "Pharmacologist / Microbiologist"],
+        "higherEd": "MD/MS, M.Sc Biotechnology, PhD Life Sciences",
+        "resourceHref": "pages/what-next/after-intermediate.html"
+      },
+      {
+        "matchInterest": "Civil Services & Policy",
+        "title": "Public Administration & Competitive Exams Track",
+        "courses": ["BA / B.Com / B.Sc + Integrated GS", "Law (BA LLB / 3-Yr LLB)"],
+        "qualifications": "Any Recognized Bachelor's Degree (10+2 for Integrated Law)",
+        "skills": ["Polity & Constitution", "Current Affairs Synthesis", "Answer Writing", "Ethics"],
+        "careers": ["IAS / IPS / IFS Officer", "APPSC / TSPSC Group Officer", "Policy Analyst"],
+        "higherEd": "MA Public Policy, LLM, PhD Governance",
+        "resourceHref": "pages/competitive-exams.html"
+      },
+      {
+        "matchInterest": "Business & Finance",
+        "title": "Finance, Accounting & Management Track",
+        "courses": ["B.Com / BBA / BA Economics", "CA / CMA / CS / CFA"],
+        "qualifications": "10+2 MEC / CEC / Any Stream",
+        "skills": ["Accounting Ledgers", "Financial Modeling", "Excel / BI", "Business Communication"],
+        "careers": ["Chartered Accountant", "Financial Analyst", "Product / Operations Manager"],
+        "higherEd": "MBA (CAT), M.Com, M.Sc Economics",
+        "resourceHref": "syllabus/intermediate.html"
+      },
+      {
+        "matchInterest": "Teaching & Research",
+        "title": "Academic Educator & Scientific Research Track",
+        "courses": ["B.Sc / BA + B.Ed / Integrated B.Ed", "M.Sc / MA + UGC-NET / CSIR-NET"],
+        "qualifications": "UG + B.Ed/TET for School; PG + NET/PhD for Higher Education",
+        "skills": ["Subject Pedagogy", "Literature Review", "Research Methodology", "Mentorship"],
+        "careers": ["School Educator (TGT/PGT)", "Assistant Professor", "Research Scientist"],
+        "higherEd": "M.Ed, PhD, Postdoctoral Fellowship",
+        "resourceHref": "pages/what-next/after-pg.html"
+      },
+      {
+        "matchInterest": "Design & Media",
+        "title": "UI/UX, Digital Media & Communication Track",
+        "courses": ["B.Des / BMM / BA Journalism", "UI/UX & Digital Marketing Certifications"],
+        "qualifications": "10+2 Any Stream + Portfolio / Design Entrance",
+        "skills": ["Visual Storytelling", "Figma & Typography", "Public Speaking", "Copywriting"],
+        "careers": ["UI/UX Product Designer", "Content Strategist", "Multimedia Producer"],
+        "higherEd": "M.Des, MA Communication",
+        "resourceHref": "communication/communication-home.html"
+      }
+    ]
+  },
+  "achievementsCatalog": [
+    { "id": "ach-first-attempt", "icon": "🎯", "title": "First Answer Logged", "desc": "Attempt at least 1 MCQ in Practice or Daily Quiz.", "ruleKey": "attempts", "target": 1 },
+    { "id": "ach-five-q", "icon": "⚡", "title": "5-Question Sprint", "desc": "Complete 5 bilingual practice questions.", "ruleKey": "attempts", "target": 5 },
+    { "id": "ach-topic-done", "icon": "📘", "title": "Unit Finisher", "desc": "Mark at least 1 syllabus topic as completed.", "ruleKey": "completedTopics", "target": 1 },
+    { "id": "ach-mock-warrior", "icon": "🏆", "title": "Mock Test Finisher", "desc": "Finish and submit at least 1 timed Mock Test.", "ruleKey": "mockResults", "target": 1 },
+    { "id": "ach-planner-pro", "icon": "📅", "title": "Consistent Planner", "desc": "Complete at least 1 scheduled Study Planner task.", "ruleKey": "completedTasks", "target": 1 },
+    { "id": "ach-streak-3", "icon": "🔥", "title": "3-Day Activity Streak", "desc": "Stay active across 3 distinct days in CareerPath AI.", "ruleKey": "streakDays", "target": 3 }
+  ]
+}

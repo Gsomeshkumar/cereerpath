@@ -1,0 +1,56 @@
+[
+  {
+    "id": "wn-ex-jee",
+    "name": "JEE Main & JEE Advanced",
+    "minStage": "Intermediate MPC",
+    "targetCourses": "BTech / BE / BArch (IITs, NITs, IIITs)",
+    "officialPortal": "https://jeemain.nta.nic.in",
+    "alternatives": "State EAPCET, BITSAT, CUET Engineering, BSc Maths/Physics",
+    "note": "Check official NTA / IIT portals for current attempt rules, eligibility criteria, and schedule."
+  },
+  {
+    "id": "wn-ex-neet",
+    "name": "NEET UG",
+    "minStage": "Intermediate BiPC",
+    "targetCourses": "MBBS / BDS / AYUSH / BSc Nursing (check rules)",
+    "officialPortal": "https://neet.nta.nic.in",
+    "alternatives": "BPharm, BSc Agriculture, Biotechnology, Allied Health Sciences",
+    "note": "Check official NTA & NMC bulletins for current eligibility and counselling norms."
+  },
+  {
+    "id": "wn-ex-cuet",
+    "name": "CUET UG / CUET PG",
+    "minStage": "10+2 or Bachelor's Degree",
+    "targetCourses": "Central & Participating University UG/PG Programmes",
+    "officialPortal": "https://exams.nta.ac.in",
+    "alternatives": "State University Admissions, Integrated Programmes",
+    "note": "Verify university-specific domain subject requirements on the official NTA portal."
+  },
+  {
+    "id": "wn-ex-upsc",
+    "name": "UPSC Civil Services / CDS / NDA",
+    "minStage": "10+2 (NDA) / Bachelor's Degree (CSE, CDS)",
+    "targetCourses": "IAS, IPS, IFS, Central Group A/B & Defence Academies",
+    "officialPortal": "https://upsc.gov.in",
+    "alternatives": "APPSC/TSPSC Groups, SSC CGL, Banking PO, MPP/Law, Corporate Analyst",
+    "note": "No selection is guaranteed; verify official age limits, attempt rules, and notifications directly on upsc.gov.in."
+  },
+  {
+    "id": "wn-ex-state-psc",
+    "name": "APPSC / TSPSC Group Examinations",
+    "minStage": "Bachelor's Degree",
+    "targetCourses": "State Administrative, Revenue, Police & Secretariat Services",
+    "officialPortal": "https://psc.ap.gov.in",
+    "alternatives": "SSC CGL, Banking, State Police SI, Teaching TET/DSC, Private Management",
+    "note": "Consult official APPSC / TGPSC notifications for current syllabus and rules."
+  },
+  {
+    "id": "wn-ex-gate-net",
+    "name": "GATE / UGC-NET / CSIR-NET",
+    "minStage": "UG Engineering (GATE) / PG Degree (NET)",
+    "targetCourses": "MTech, PSU Recruitment, PhD Fellowships (JRF) & Assistant Professor",
+    "officialPortal": "https://ugcnet.nta.ac.in",
+    "alternatives": "Industry R&D, Software/Core Engineering, Private Teaching, Executive MBA",
+    "note": "Verify current score validity and fellowship rules on official portals."
+  }
+]

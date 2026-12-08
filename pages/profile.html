@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Build Your Dream Career</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up" style="max-width:780px;">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title" data-i18n="nav.profile">Student Profile</h1>
+              <p class="page-subtitle">Manage your local demo education details, target exams, and language preference.</p>
+            </div>
+          </div>
+          <div class="notice-banner info">LocalStorage Demo Profile: Data stays strictly in your browser and requires a backend for real production security.</div>
+          <div id="profile-root"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.ui.ready(function () {
+        var root = document.getElementById('profile-root');
+        var esc = CP.storage.escapeHtml;
+
+        function renderProfile() {
+          var user = CP.auth.getCurrentUser();
+          if (!user) {
+            root.innerHTML =
+              '<div class="empty-state">' +
+              '  <h3>No Demo Profile Signed In</h3>' +
+              '  <p>Sign in, register a local demo profile, or load a quick demo student account.</p>' +
+              '  <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">' +
+              '    <a class="btn btn-primary" href="../auth/login.html">Demo Login</a>' +
+              '    <a class="btn btn-secondary" href="../auth/register.html">Register Demo Profile</a>' +
+              '    <button type="button" class="btn btn-gold" id="prof-quick">Load Quick Demo Student</button>' +
+              '  </div>' +
+              '</div>';
+            document.getElementById('prof-quick').addEventListener('click', function () {
+              CP.auth.createQuickDemoStudent();
+              CP.ui.renderTopbar();
+              renderProfile();
+            });
+            return;
+          }
+
+          var avatarPalettes = [
+            { id: 'emerald', label: 'Emerald', bgStart: '#059669', bgEnd: '#065f46' },
+            { id: 'ocean', label: 'Ocean', bgStart: '#2563eb', bgEnd: '#1e40af' },
+            { id: 'royal', label: 'Royal', bgStart: '#7c3aed', bgEnd: '#5b21b6' },
+            { id: 'sunset', label: 'Sunset', bgStart: '#ea580c', bgEnd: '#9a3412' },
+            { id: 'slate', label: 'Slate', bgStart: '#0f172a', bgEnd: '#334155' },
+            { id: 'gold', label: 'Gold', bgStart: '#d97706', bgEnd: '#92400e' }
+          ];
+          var avatarBadges = [
+            { id: 'scholar', emoji: '🎓', label: 'Scholar' },
+            { id: 'coder', emoji: '💻', label: 'Coder' },
+            { id: 'science', emoji: '🔬', label: 'Science' },
+            { id: 'officer', emoji: '🏛️', label: 'Officer' },
+            { id: 'rocket', emoji: '🚀', label: 'Achiever' },
+            { id: 'star', emoji: '⭐', label: 'Topper' }
+          ];
+
+          root.innerHTML =
+            '<div class="card">' +
+            '  <div class="card-header" style="align-items:center;flex-wrap:wrap;gap:14px;">' +
+            '    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">' +
+            '      <div id="prof-avatar-slot">' + CP.auth.getUserAvatarHtml(user, 84) + '</div>' +
+            '      <div><h2 style="margin:0">' + esc(user.fullName) + '</h2><p class="card-muted" style="margin:4px 0 0;">' + esc(user.email) + '</p></div>' +
+            '    </div>' +
+            '    <button type="button" class="btn btn-danger btn-sm" id="prof-logout">Logout</button>' +
+            '  </div>' +
+            '  <div style="margin:8px 0 20px;padding:16px;border-radius:14px;border:1px solid var(--cp-border);background:var(--cp-surface-2, #f8fafc);">' +
+            '    <div style="display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:16px;">' +
+            '      <div style="flex:1 1 280px;">' +
+            '        <h3 style="margin:0 0 4px;font-size:1rem;">Profile Photo &amp; Avatar Studio</h3>' +
+            '        <p class="card-muted" style="margin:0 0 12px;font-size:0.86rem;">Upload a custom photo (auto-cropped &amp; saved locally) or create a personalized CareerPath avatar.</p>' +
+            '        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px;">' +
+            '          <label for="pe-photo-file" class="btn btn-primary btn-sm" style="cursor:pointer;margin:0;">📷 Upload Photo</label>' +
+            '          <input type="file" id="pe-photo-file" accept="image/*" style="display:none" />' +
+            '          <button type="button" class="btn btn-outline btn-sm" id="pe-photo-remove"' + (user.profilePhoto ? '' : ' disabled') + '>Remove Photo</button>' +
+            '        </div>' +
+            '        <div style="display:grid;gap:10px;">' +
+            '          <div>' +
+            '            <span style="display:block;font-size:0.8rem;font-weight:700;color:var(--cp-text-600);margin-bottom:6px;">Avatar Badge Theme</span>' +
+            '            <div id="pe-badge-row" style="display:flex;flex-wrap:wrap;gap:6px;">' +
+            avatarBadges.map(function (b, idx) {
+              return '<button type="button" class="btn btn-sm ' + (idx === 0 ? 'btn-primary' : 'btn-outline') + ' pe-badge-btn" data-emoji="' + esc(b.emoji) + '">' + esc(b.emoji + ' ' + b.label) + '</button>';
+            }).join('') +
+            '            </div>' +
+            '          </div>' +
+            '          <div>' +
+            '            <span style="display:block;font-size:0.8rem;font-weight:700;color:var(--cp-text-600);margin-bottom:6px;">Avatar Color Palette</span>' +
+            '            <div id="pe-color-row" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
+            avatarPalettes.map(function (p, idx) {
+              return '<button type="button" class="pe-color-btn" data-start="' + esc(p.bgStart) + '" data-end="' + esc(p.bgEnd) + '" title="' + esc(p.label) + '" aria-label="' + esc(p.label) + '" style="width:30px;height:30px;border-radius:999px;border:' + (idx === 0 ? '3px solid #0f172a' : '2px solid #fff') + ';box-shadow:0 1px 4px rgba(0,0,0,0.18);cursor:pointer;background:linear-gradient(135deg,' + esc(p.bgStart) + ',' + esc(p.bgEnd) + ');"></button>';
+            }).join('') +
+            '              <button type="button" class="btn btn-primary btn-sm" id="pe-avatar-generate" style="margin-left:4px;">✨ Generate &amp; Save Avatar</button>' +
+            '            </div>' +
+            '          </div>' +
+            '        </div>' +
+            '      </div>' +
+            '      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;min-width:110px;">' +
+            '        <span style="font-size:0.75rem;font-weight:700;color:var(--cp-text-500);text-transform:uppercase;letter-spacing:0.04em;">Preview</span>' +
+            '        <img id="pe-avatar-preview" alt="Avatar preview" width="84" height="84" style="width:84px;height:84px;border-radius:999px;object-fit:cover;border:2px solid var(--cp-border);background:#fff;" />' +
+            '      </div>' +
+            '    </div>' +
+            '  </div>' +
+            '  <form id="prof-edit-form" class="form-grid">' +
+            '    <div class="form-group"><label class="form-label" for="pe-name">Full Name</label><input id="pe-name" class="form-control" value="' + esc(user.fullName) + '" required></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-mobile">Mobile Number</label><input id="pe-mobile" class="form-control" value="' + esc(user.mobile || '') + '"></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-dob">Date of Birth</label><input id="pe-dob" type="date" class="form-control" value="' + esc(user.dob || '') + '"></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-gender">Gender</label><input id="pe-gender" class="form-control" value="' + esc(user.gender || '') + '"></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-edu">Education Level</label><input id="pe-edu" class="form-control" value="' + esc(user.educationLevel) + '"></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-cls">Current Class / Qualification</label><input id="pe-cls" class="form-control" value="' + esc(user.currentClass || '') + '"></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-state">State</label><input id="pe-state" class="form-control" value="' + esc(user.state) + '"></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-dist">District</label><input id="pe-dist" class="form-control" value="' + esc(user.district || '') + '"></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-exam">Target Competitive Exam</label><input id="pe-exam" class="form-control" value="' + esc(user.targetExam || '') + '"></div>' +
+            '    <div class="form-group"><label class="form-label" for="pe-lang">Language Preference</label><select id="pe-lang" class="form-control"><option value="en" ' + (user.preferredLanguage === 'en' ? 'selected' : '') + '>English</option><option value="te" ' + (user.preferredLanguage === 'te' ? 'selected' : '') + '>తెలుగు</option></select></div>' +
+            '    <div class="form-group full"><label class="form-label" for="pe-int">Preferred Subjects / Interests</label><input id="pe-int" class="form-control" value="' + esc((user.interests || []).join(', ')) + '"></div>' +
+            '    <div class="form-group full"><button type="submit" class="btn btn-primary">Save Profile Changes</button></div>' +
+            '  </form>' +
+            '</div>';
+
+          document.getElementById('prof-edit-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            CP.auth.updateCurrentUser({
+              fullName: document.getElementById('pe-name').value.trim(),
+              mobile: document.getElementById('pe-mobile').value.trim(),
+              dob: document.getElementById('pe-dob').value.trim(),
+              gender: document.getElementById('pe-gender').value.trim(),
+              educationLevel: document.getElementById('pe-edu').value.trim(),
+              currentClass: document.getElementById('pe-cls').value.trim(),
+              state: document.getElementById('pe-state').value.trim(),
+              district: document.getElementById('pe-dist').value.trim(),
+              targetExam: document.getElementById('pe-exam').value.trim(),
+              preferredLanguage: document.getElementById('pe-lang').value,
+              interests: document.getElementById('pe-int').value.split(',').map(function (s) { return s.trim(); }).filter(Boolean)
+            });
+            CP.ui.renderTopbar();
+            CP.ui.toast('Demo profile updated.', 'success');
+            renderProfile();
+          });
+
+          var selectedBadge = avatarBadges[0].emoji;
+          var selectedPalette = avatarPalettes[0];
+          var previewImg = document.getElementById('pe-avatar-preview');
+          function refreshAvatarPreview() {
+            if (!previewImg) return;
+            previewImg.src = CP.auth.buildAvatarDataUrl({
+              name: document.getElementById('pe-name').value || user.fullName,
+              badge: selectedBadge,
+              bgStart: selectedPalette.bgStart,
+              bgEnd: selectedPalette.bgEnd
+            });
+          }
+          refreshAvatarPreview();
+
+          document.querySelectorAll('.pe-badge-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              selectedBadge = btn.getAttribute('data-emoji') || '🎓';
+              document.querySelectorAll('.pe-badge-btn').forEach(function (other) {
+                other.classList.toggle('btn-primary', other === btn);
+                other.classList.toggle('btn-outline', other !== btn);
+              });
+              refreshAvatarPreview();
+            });
+          });
+
+          document.querySelectorAll('.pe-color-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              selectedPalette = {
+                bgStart: btn.getAttribute('data-start') || '#059669',
+                bgEnd: btn.getAttribute('data-end') || '#065f46'
+              };
+              document.querySelectorAll('.pe-color-btn').forEach(function (other) {
+                other.style.border = other === btn ? '3px solid #0f172a' : '2px solid #fff';
+              });
+              refreshAvatarPreview();
+            });
+          });
+
+          var genBtn = document.getElementById('pe-avatar-generate');
+          if (genBtn) {
+            genBtn.addEventListener('click', function () {
+              var generatedUrl = CP.auth.buildAvatarDataUrl({
+                name: document.getElementById('pe-name').value || user.fullName,
+                badge: selectedBadge,
+                bgStart: selectedPalette.bgStart,
+                bgEnd: selectedPalette.bgEnd
+              });
+              CP.auth.updateCurrentUser({ profilePhoto: generatedUrl });
+              CP.ui.renderTopbar();
+              CP.ui.toast('Profile avatar saved!', 'success');
+              renderProfile();
+            });
+          }
+
+          var removePhotoBtn = document.getElementById('pe-photo-remove');
+          if (removePhotoBtn) {
+            removePhotoBtn.addEventListener('click', function () {
+              CP.auth.updateCurrentUser({ profilePhoto: '' });
+              CP.ui.renderTopbar();
+              CP.ui.toast('Profile photo removed.', 'success');
+              renderProfile();
+            });
+          }
+
+          var fileInput = document.getElementById('pe-photo-file');
+          if (fileInput) {
+            fileInput.addEventListener('change', function () {
+              var file = fileInput.files && fileInput.files[0];
+              if (!file) return;
+              if (!/^image\//i.test(file.type || '')) {
+                CP.ui.toast('Please select an image file (PNG, JPG, WebP).', 'error');
+                return;
+              }
+              var reader = new FileReader();
+              reader.onload = function () {
+                var img = new Image();
+                img.onload = function () {
+                  try {
+                    var size = 240;
+                    var canvas = document.createElement('canvas');
+                    canvas.width = size;
+                    canvas.height = size;
+                    var ctx = canvas.getContext('2d');
+                    var minSide = Math.min(img.width, img.height) || 1;
+                    var sx = (img.width - minSide) / 2;
+                    var sy = (img.height - minSide) / 2;
+                    ctx.drawImage(img, sx, sy, minSide, minSide, 0, 0, size, size);
+                    var compressedUrl = canvas.toDataURL('image/jpeg', 0.85);
+                    CP.auth.updateCurrentUser({ profilePhoto: compressedUrl });
+                    CP.ui.renderTopbar();
+                    CP.ui.toast('Profile photo uploaded!', 'success');
+                    renderProfile();
+                  } catch (err) {
+                    CP.ui.toast('Could not process that image. Please try another photo.', 'error');
+                  }
+                };
+                img.onerror = function () {
+                  CP.ui.toast('Unable to read the selected image.', 'error');
+                };
+                img.src = String(reader.result || '');
+              };
+              reader.readAsDataURL(file);
+            });
+          }
+
+          document.getElementById('prof-logout').addEventListener('click', function () {
+            CP.auth.logout(true);
+          });
+        }
+
+        renderProfile();
+      });
+    });
+  </script>
+</body>
+</html>

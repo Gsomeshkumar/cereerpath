@@ -1,0 +1,280 @@
+[
+  {
+    "id": "stop-elec-ohm",
+    "chapterId": "sch-10-sci-elec",
+    "subjectId": "ssub-10-sci",
+    "title": "Ohm's Law, Series/Parallel Resistors & Joule's Law",
+    "subtopics": [
+      "V = IR graph",
+      "R_eq formulas",
+      "P = VI"
+    ],
+    "concepts": "At constant temperature, current through an ohmic conductor is proportional to potential difference.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Science"
+  },
+  {
+    "id": "stop-math-disc",
+    "chapterId": "sch-10-math-quad",
+    "subjectId": "ssub-10-math",
+    "title": "Discriminant D = b^2 - 4ac & Quadratic Formula",
+    "subtopics": [
+      "D > 0",
+      "D = 0",
+      "D < 0"
+    ],
+    "concepts": "Quadratic roots exist in R iff b^2 - 4ac >= 0.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Mathematics"
+  },
+  {
+    "id": "stop-bio-dna",
+    "chapterId": "sch-12-bio-mol",
+    "subjectId": "ssub-12-bio",
+    "title": "Chargaff Rule, Semi-Conservative Replication & Lac Operon",
+    "subtopics": [
+      "A=T, G=C",
+      "Meselson-Stahl",
+      "Inducer Lactose"
+    ],
+    "concepts": "Double helix polarity and inducible operon control in E. coli.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Biology"
+  },
+  {
+    "id": "stop-sql-keys",
+    "chapterId": "sch-dip-dbms",
+    "subjectId": "ssub-dip-c",
+    "title": "Keys, Integrity Constraints & SQL Aggregation",
+    "subtopics": [
+      "Primary vs Foreign Key",
+      "WHERE vs HAVING"
+    ],
+    "concepts": "WHERE filters rows before GROUP BY; HAVING filters grouped aggregates.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Computer Science"
+  },
+  {
+    "id": "stop-dsa-bigO",
+    "chapterId": "sch-pro-dsa",
+    "subjectId": "ssub-pro-dsa",
+    "title": "Time Complexity, Binary Search Trees & Graph Traversal",
+    "subtopics": [
+      "O(log n) Binary Search",
+      "BFS Queue vs DFS Stack"
+    ],
+    "concepts": "Choosing optimal data structures minimizes worst-case latency.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Computer Science"
+  },
+  {
+    "id": "stop-res-rpe",
+    "chapterId": "sch-res-ethics",
+    "subjectId": "ssub-res-rpe",
+    "title": "Publication Ethics, COPE Standards & Reference Management",
+    "subtopics": [
+      "Plagiarism thresholds",
+      "Peer review ethics",
+      "BibTeX / Zotero"
+    ],
+    "concepts": "Original academic writing mandates transparent attribution and reproducible data.",
+    "verificationStatus": "verified",
+    "practiceSubject": "English"
+  },
+  {
+    "id": "stop-6-nutrients",
+    "chapterId": "sch-6-sci-food",
+    "subjectId": "ssub-6-sci",
+    "title": "Carbohydrates, Vitamins & Deficiency Diseases",
+    "subtopics": [
+      "Iodine Starch Test",
+      "Vitamin C & Scurvy",
+      "Balanced Diet"
+    ],
+    "concepts": "Deficiency of Vitamin C causes Scurvy; balanced diets combine macronutrients with roughage and water.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Science"
+  },
+  {
+    "id": "stop-8-pressure",
+    "chapterId": "sch-8-sci-force",
+    "subjectId": "ssub-8-sci",
+    "title": "Pressure Formula P = F/A & Friction Applications",
+    "subtopics": [
+      "SI Unit Pascal",
+      "Area-Pressure Inverse Link",
+      "Atmospheric Pressure"
+    ],
+    "concepts": "Increasing contact area reduces pressure for the same applied force.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Science"
+  },
+  {
+    "id": "stop-9-india-geo",
+    "chapterId": "sch-9-soc-india",
+    "subjectId": "ssub-9-soc",
+    "title": "82°30'E IST Meridian & 8 States on Tropic of Cancer",
+    "subtopics": [
+      "GMT +5:30 Offset",
+      "23°30'N States List",
+      "Peninsular River Basins"
+    ],
+    "concepts": "India stretches from 8°4'N to 37°6'N and aligns national time with 82°30'E.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Geography"
+  },
+  {
+    "id": "stop-11-proj",
+    "chapterId": "sch-11-phy-motion",
+    "subjectId": "ssub-11-phy",
+    "title": "Projectile Range (u² sin2θ / g) & Impulse-Momentum",
+    "subtopics": [
+      "Max Range at 45°",
+      "Newton's Second Law F=dp/dt",
+      "Free-Body Diagrams"
+    ],
+    "concepts": "Horizontal projectile velocity remains uniform while vertical motion accelerates under g.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Physics"
+  },
+  {
+    "id": "stop-11-quant",
+    "chapterId": "sch-11-chem-atom",
+    "subjectId": "ssub-11-chem",
+    "title": "Azimuthal Quantum Number (l) & 2n² Shell Rule",
+    "subtopics": [
+      "n, l, m, s Quantum Numbers",
+      "M-shell = 18 Electrons",
+      "sp / sp² / sp³ Geometry"
+    ],
+    "concepts": "Orbitals fill by Aufbau principle; M-shell (n=3) holds up to 18 electrons.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Chemistry"
+  },
+  {
+    "id": "stop-12-rbi-monetary",
+    "chapterId": "sch-12-eco-rbi",
+    "subjectId": "ssub-12-eco",
+    "title": "CRR, Open Market Operations & Primary Deficit",
+    "subtopics": [
+      "GDP + NFIA = GNP",
+      "CRR Liquidity Tightening",
+      "Primary Deficit = FD − Interest"
+    ],
+    "concepts": "Raising CRR shrinks commercial banks' lendable reserves; OMO trades government bonds.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Economics"
+  },
+  {
+    "id": "stop-int-calc",
+    "chapterId": "sch-int-math-calc",
+    "subjectId": "ssub-int-math",
+    "title": "Chain Rule Derivatives & Singular Matrices",
+    "subtopics": [
+      "d/dx sin(kx) = k cos(kx)",
+      "det(A) = 0 Singularity",
+      "Integration ∫(1/x)dx = ln|x|"
+    ],
+    "concepts": "Determinant zero marks a singular non-invertible matrix; chain rule scales trig derivatives.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Mathematics"
+  },
+  {
+    "id": "stop-int-bio",
+    "chapterId": "sch-int-bio-phys",
+    "subjectId": "ssub-int-bio",
+    "title": "Nephron Filtration, Xylem/Phloem & Pulmonary Veins",
+    "subtopics": [
+      "Ultrafiltration in Bowman's Capsule",
+      "Double Circulation",
+      "Gibberellin Elongation"
+    ],
+    "concepts": "Pulmonary veins carry oxygenated blood to the left atrium; xylem conducts water upwards.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Biology"
+  },
+  {
+    "id": "stop-pro-ai-ml",
+    "chapterId": "sch-pro-ai-ml",
+    "subjectId": "ssub-pro-ai",
+    "title": "Gradient Descent, Cross-Validation & Linear Algebra",
+    "subtopics": [
+      "Train/Val/Test Split",
+      "Eigenvalues & SVD",
+      "Bias-Variance Tradeoff"
+    ],
+    "concepts": "Regularisation and cross-validation prevent overfitting while preserving generalisation.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Mathematics"
+  },
+  {
+    "id": "stop-pro-writs",
+    "chapterId": "sch-pro-law-const",
+    "subjectId": "ssub-pro-law",
+    "title": "Article 32 Writs, Article 21 Privacy & Amendments",
+    "subtopics": [
+      "Mandamus vs Habeas Corpus",
+      "K.S. Puttaswamy Privacy",
+      "73rd Amendment"
+    ],
+    "concepts": "Article 32 gives citizens direct Supreme Court access to enforce Part III Fundamental Rights.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Political Science"
+  },
+  {
+    "id": "stop-pro-pedagogy",
+    "chapterId": "sch-pro-bed-ped",
+    "subjectId": "ssub-pro-bed",
+    "title": "NEP Experiential Pedagogy & Bilingual Concept Scaffolding",
+    "subtopics": [
+      "Formative Feedback",
+      "Mother-Tongue Scaffolding",
+      "Inclusive Classrooms"
+    ],
+    "concepts": "Pairing Telugu and English terminology accelerates conceptual retention for first-gen learners.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Teaching"
+  },
+  {
+    "id": "stop-pg-semicond",
+    "chapterId": "sch-pg-vlsi-cmos",
+    "subjectId": "ssub-pg-vlsi",
+    "title": "N-Type/P-Type Doping, Zener Breakdown & CMOS Gates",
+    "subtopics": [
+      "Group 15 vs Group 13 Dopants",
+      "Reverse Bias Regulation",
+      "CMOS Inverter Power"
+    ],
+    "concepts": "Pentavalent dopants contribute free electrons (n-type); trivalent dopants create holes (p-type).",
+    "verificationStatus": "verified",
+    "practiceSubject": "Physics"
+  },
+  {
+    "id": "stop-pg-finance",
+    "chapterId": "sch-pg-mba-fin",
+    "subjectId": "ssub-pg-mba-fin",
+    "title": "NPV Capital Budgeting & Macroeconomic Fiscal Policy",
+    "subtopics": [
+      "Discounted Cash Flow",
+      "WACC vs IRR",
+      "Fiscal Deficit Analysis"
+    ],
+    "concepts": "Positive NPV indicates value-creating capital allocation adjusted for risk and time value.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Economics"
+  },
+  {
+    "id": "stop-res-ipr",
+    "chapterId": "sch-res-ipr",
+    "subjectId": "ssub-res-ipr",
+    "title": "Patent Novelty, Open Data & COPE Authorship Credits",
+    "subtopics": [
+      "CRediT Contributor Roles",
+      "Reproducible Code/Data",
+      "Plagiarism Prevention"
+    ],
+    "concepts": "Ethical scholarship mandates transparent methods, proper citation, and zero data fabrication.",
+    "verificationStatus": "verified",
+    "practiceSubject": "Research"
+  }
+]

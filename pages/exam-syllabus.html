@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Build Your Dream Career</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/practice.css">
+  <link rel="stylesheet" href="../css/advanced-modules.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/exam-syllabus.js"></script>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <aside id="cp-sidebar"></aside>
+    <header id="cp-topbar"></header>
+    <main id="main-content" class="app-main">
+      <div class="page-container fade-up">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title" data-i18n="nav.examSyllabus">Competitive Exams Syllabus Library</h1>
+            <p class="page-subtitle">9 exam categories covering UPSC, SSC, Banking, Railway, AP, TS, Defence, Teaching &amp; Entrance syllabi.</p>
+          </div>
+          <a class="btn btn-secondary" href="../syllabus/index.html">Open All India Syllabus Centre →</a>
+        </div>
+        <div id="syllabus-root" style="display:flex;flex-direction:column;gap:16px;"></div>
+      </div>
+    </main>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.ui.ready(function () {
+        CP.syllabus.initPage();
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,726 @@
+{
+  "categories": [
+    {
+      "id": "govt",
+      "name": {
+        "en": "Government Jobs",
+        "te": "ప్రభుత్వ ఉద్యోగాలు"
+      },
+      "icon": "🏛️"
+    },
+    {
+      "id": "private",
+      "name": {
+        "en": "Private Jobs",
+        "te": "ప్రైవేట్ ఉద్యోగాలు"
+      },
+      "icon": "🏢"
+    },
+    {
+      "id": "it",
+      "name": {
+        "en": "IT Careers",
+        "te": "IT కెరీర్లు"
+      },
+      "icon": "💻"
+    },
+    {
+      "id": "medical",
+      "name": {
+        "en": "Medical Careers",
+        "te": "వైద్య కెరీర్లు"
+      },
+      "icon": "🩺"
+    },
+    {
+      "id": "engineering",
+      "name": {
+        "en": "Engineering Careers",
+        "te": "ఇంజనీరింగ్ కెరీర్లు"
+      },
+      "icon": "⚙️"
+    },
+    {
+      "id": "teaching",
+      "name": {
+        "en": "Teaching",
+        "te": "బోధన (టీచింగ్)"
+      },
+      "icon": "👩‍🏫"
+    },
+    {
+      "id": "research",
+      "name": {
+        "en": "Research",
+        "te": "పరిశోధన"
+      },
+      "icon": "🔬"
+    },
+    {
+      "id": "banking",
+      "name": {
+        "en": "Banking",
+        "te": "బ్యాంకింగ్"
+      },
+      "icon": "🏦"
+    },
+    {
+      "id": "defence",
+      "name": {
+        "en": "Defence",
+        "te": "రక్షణ రంగం"
+      },
+      "icon": "🎖️"
+    },
+    {
+      "id": "business",
+      "name": {
+        "en": "Business",
+        "te": "వ్యాపారం"
+      },
+      "icon": "📊"
+    },
+    {
+      "id": "entrepreneurship",
+      "name": {
+        "en": "Entrepreneurship",
+        "te": "ఎంటర్‌ప్రెన్యూర్‌షిప్"
+      },
+      "icon": "🚀"
+    },
+    {
+      "id": "freelancing",
+      "name": {
+        "en": "Freelancing",
+        "te": "ఫ్రీలాన్సింగ్"
+      },
+      "icon": "🌐"
+    },
+    {
+      "id": "creative",
+      "name": {
+        "en": "Creative Careers",
+        "te": "సృజనాత్మక కెరీర్లు"
+      },
+      "icon": "🎨"
+    },
+    {
+      "id": "agriculture",
+      "name": {
+        "en": "Agriculture",
+        "te": "వ్యవసాయం"
+      },
+      "icon": "🌾"
+    },
+    {
+      "id": "finance",
+      "name": {
+        "en": "Finance",
+        "te": "ఫైనాన్స్"
+      },
+      "icon": "💹"
+    },
+    {
+      "id": "law",
+      "name": {
+        "en": "Law",
+        "te": "న్యాయశాస్త్రం (లా)"
+      },
+      "icon": "⚖️"
+    },
+    {
+      "id": "social",
+      "name": {
+        "en": "Social Sciences",
+        "te": "సామాజిక శాస్త్రాలు"
+      },
+      "icon": "🌍"
+    },
+    {
+      "id": "international",
+      "name": {
+        "en": "International Careers",
+        "te": "అంతర్జాతీయ కెరీర్లు"
+      },
+      "icon": "✈️"
+    }
+  ],
+  "pathways": [
+    {
+      "id": "path-software-dev",
+      "title": {
+        "en": "Full Stack / Software Developer",
+        "te": "ఫుల్ స్టాక్ / సాఫ్ట్‌వేర్ డెవలపర్"
+      },
+      "category": "it",
+      "minEducation": "ug",
+      "sector": "private",
+      "qualificationReq": "BTech / BE / BCA / BSc CS / MCA (or Diploma + Strong Portfolio)",
+      "eligibility": "Bachelor's degree or equivalent skill-verified portfolio",
+      "duration": "3–4 Years Degree + 6 Months Project Prep",
+      "estimatedCost": "Estimated: Low (self-paced + open tools) to Moderate (degree fees)",
+      "requiredSkills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "SQL",
+        "Git",
+        "Django",
+        "React",
+        "Communication"
+      ],
+      "entranceExams": "JEE / EAPCET / CUET (for degree); Coding assessments for jobs",
+      "furtherEducation": "MTech, MS, Cloud/AI Specialisations",
+      "jobOpportunities": "Frontend Dev, Backend Dev, Full Stack Engineer, Product Engineer",
+      "flexibility": "High (Remote, Startup, MNC, Freelancing)",
+      "advantages": "Merit-driven via projects & GitHub; high demand across sectors",
+      "challenges": "Requires continuous learning as frameworks evolve",
+      "careers": [
+        "Software Developer",
+        "Web Developer",
+        "Full Stack Developer"
+      ]
+    },
+    {
+      "id": "path-data-analyst",
+      "title": {
+        "en": "Data Analyst / Data Scientist",
+        "te": "డేటా అనలిస్ట్ / డేటా సైంటిస్ట్"
+      },
+      "category": "it",
+      "minEducation": "ug",
+      "sector": "private",
+      "qualificationReq": "Any Quantitative Degree (BTech / BSc / BCom / BBA / MSc)",
+      "eligibility": "UG Degree with Statistics/Maths comfort",
+      "duration": "3–4 Years Degree + 4–6 Months Analytics Portfolio",
+      "estimatedCost": "Estimated: Low–Moderate",
+      "requiredSkills": [
+        "SQL",
+        "Python",
+        "Data Analytics",
+        "Data Science",
+        "Machine Learning",
+        "Communication"
+      ],
+      "entranceExams": "CUET / GATE DA (for MTech) / Company Case Tests",
+      "furtherEducation": "MSc Data Science, MBA Business Analytics, PhD",
+      "jobOpportunities": "Data Analyst, Business Analyst, BI Developer, ML Engineer",
+      "flexibility": "High across Banking, E-commerce, Healthcare, Govt Analytics",
+      "advantages": "Accessible to non-CS quantitative graduates",
+      "challenges": "Requires strong business framing alongside SQL/Python",
+      "careers": [
+        "Data Analyst",
+        "Business Analyst",
+        "ML Engineer"
+      ]
+    },
+    {
+      "id": "path-civil-services",
+      "title": {
+        "en": "Civil Services & State PSC (UPSC / APPSC / TSPSC)",
+        "te": "సివిల్ సర్వీసెస్ & రాష్ట్ర PSC"
+      },
+      "category": "govt",
+      "minEducation": "ug",
+      "sector": "govt",
+      "qualificationReq": "Any Bachelor's Degree from a recognized university",
+      "eligibility": "Verify exact official age, nationality, and attempt notifications on UPSC/APPSC/TSPSC",
+      "duration": "1–2+ Years Focused Preparation after/during Degree",
+      "estimatedCost": "Estimated: Low (Standard Books) to Moderate",
+      "requiredSkills": [
+        "Communication",
+        "English",
+        "Leadership",
+        "Polity & Economy",
+        "Writing"
+      ],
+      "entranceExams": "UPSC CSE, APPSC Group 1/2, TSPSC Group 1/2",
+      "furtherEducation": "Public Policy (MPP), LLB, PhD",
+      "jobOpportunities": "IAS/IPS/IFS, State Deputy Collector, DSP, Secretariat Services",
+      "flexibility": "Transferable GS base for SSC, Banking, and Teaching backups",
+      "advantages": "High public impact, stability, and leadership scope",
+      "challenges": "Extremely competitive; backup plan strongly recommended",
+      "careers": [
+        "Civil Servant",
+        "State Group Officer",
+        "Policy Analyst"
+      ]
+    },
+    {
+      "id": "path-banking-ssc",
+      "title": {
+        "en": "Banking PO / SSC CGL / Railway Officer",
+        "te": "బ్యాంకింగ్ PO / SSC CGL / రైల్వే"
+      },
+      "category": "banking",
+      "minEducation": "ug",
+      "sector": "govt",
+      "qualificationReq": "Bachelor's Degree (10th/12th for MTS/CHSL/RRB trades)",
+      "eligibility": "Verify official IBPS / SBI / SSC / RRB notifications",
+      "duration": "6–12 Months Targeted Prep",
+      "estimatedCost": "Estimated: Very Low",
+      "requiredSkills": [
+        "Quantitative Aptitude",
+        "Reasoning",
+        "English",
+        "Communication",
+        "SQL/Finance Basics"
+      ],
+      "entranceExams": "IBPS PO/Clerk, SBI PO, SSC CGL/CHSL, RRB NTPC",
+      "furtherEducation": "MBA Banking/Finance, JAIIB/CAIIB",
+      "jobOpportunities": "Bank PO, Probationary Officer, ASO, Income Tax Inspector, Station Master",
+      "flexibility": "High (multiple annual recruitment cycles)",
+      "advantages": "Objective, speed-based exams with frequent cycles",
+      "challenges": "High speed and accuracy cutoffs",
+      "careers": [
+        "Bank PO",
+        "SSC Officer",
+        "Railway Supervisor"
+      ]
+    },
+    {
+      "id": "path-medical-doctor",
+      "title": {
+        "en": "Medical & Healthcare Practitioner (MBBS / MD / MPH)",
+        "te": "వైద్య & ఆరోగ్య రంగం"
+      },
+      "category": "medical",
+      "minEducation": "intermediate",
+      "sector": "both",
+      "qualificationReq": "10+2 BiPC → MBBS / BDS / BPharm / Nursing",
+      "eligibility": "NEET UG qualification & NMC/state counselling norms",
+      "duration": "5.5 Years (MBBS) + 3 Years (MD/MS optional)",
+      "estimatedCost": "Estimated: Low in Govt colleges; High in Private colleges",
+      "requiredSkills": [
+        "Biology",
+        "Clinical Diagnostics",
+        "Communication",
+        "Leadership"
+      ],
+      "entranceExams": "NEET UG, NEET PG / INI-CET",
+      "furtherEducation": "MD, MS, DM/MCh, MPH",
+      "jobOpportunities": "Doctor, Hospital Specialist, UPSC CMS Medical Officer, Researcher",
+      "flexibility": "Clinical Practice, Govt Health Services, Research",
+      "advantages": "Evergreen demand and noble service",
+      "challenges": "Long training duration and intense entrance competition",
+      "careers": [
+        "Physician",
+        "Surgeon",
+        "Public Health Specialist"
+      ]
+    },
+    {
+      "id": "path-research-faculty",
+      "title": {
+        "en": "Academic Professor & R&D Scientist (PG → PhD → Postdoc)",
+        "te": "ప్రొఫెసర్ & R&D సైంటిస్ట్"
+      },
+      "category": "research",
+      "minEducation": "pg",
+      "sector": "both",
+      "qualificationReq": "Master's Degree → PhD → Postdoctoral Research",
+      "eligibility": "UGC-NET / CSIR-NET / GATE + PhD regulations",
+      "duration": "2 Yrs PG + 4–5 Yrs PhD + 2 Yrs Postdoc",
+      "estimatedCost": "Estimated: Often funded via JRF/SRF/Postdoc Fellowships",
+      "requiredSkills": [
+        "Research",
+        "Python",
+        "Data Science",
+        "Leadership",
+        "Communication"
+      ],
+      "entranceExams": "UGC-NET, CSIR-NET, GATE, Institutional Fellowships",
+      "furtherEducation": "Postdoctoral Fellowship, Principal Investigator",
+      "jobOpportunities": "Assistant Professor, Research Scientist (CSIR/ISRO/DRDO), Industry R&D Lead",
+      "flexibility": "Global academic & R&D mobility",
+      "advantages": "Deep intellectual impact and scientific discovery",
+      "challenges": "Long timeline requiring strong publication persistence",
+      "careers": [
+        "University Professor",
+        "Research Scientist",
+        "Principal Investigator"
+      ]
+    },
+    {
+      "id": "path-commerce-ca",
+      "title": {
+        "en": "Chartered Accountant / Finance & Business Executive",
+        "te": "చార్టర్డ్ అకౌంటెంట్ & ఫైనాన్స్"
+      },
+      "category": "finance",
+      "minEducation": "intermediate",
+      "sector": "private",
+      "qualificationReq": "10+2 or BCom/BBA + CA / CMA / CS / CFA",
+      "eligibility": "ICAI / ICMAI / ICSI / CFA registration rules",
+      "duration": "3–5 Years",
+      "estimatedCost": "Estimated: Moderate",
+      "requiredSkills": [
+        "Business Skills",
+        "Accounting",
+        "Data Analytics",
+        "Communication",
+        "Leadership"
+      ],
+      "entranceExams": "CA Foundation, CSEET, CAT (if MBA)",
+      "furtherEducation": "MBA Finance, CFA, Law (LLB)",
+      "jobOpportunities": "CA, Financial Controller, Tax Consultant, Investment Analyst",
+      "flexibility": "High (Corporate, Advisory Practice, Entrepreneurship)",
+      "advantages": "High credibility and entrepreneurial practice potential",
+      "challenges": "Rigorous multi-level professional exams",
+      "careers": [
+        "Chartered Accountant",
+        "Financial Analyst",
+        "Business Analyst"
+      ]
+    },
+    {
+      "id": "path-creative-freelance",
+      "title": {
+        "en": "UI/UX Designer, Digital Marketer & Freelancer",
+        "te": "UI/UX డిజైనర్, డిజిటల్ మార్కెటర్ & ఫ్రీలాన్సర్"
+      },
+      "category": "creative",
+      "minEducation": "school",
+      "sector": "private",
+      "qualificationReq": "Any Stream + Strong Portfolio (Degree helpful for corporate roles)",
+      "eligibility": "Portfolio-driven; BDes/Mass Comm helpful",
+      "duration": "3–12 Months Focused Skill Building",
+      "estimatedCost": "Estimated: Low",
+      "requiredSkills": [
+        "UI/UX",
+        "Graphic Design",
+        "Digital Marketing",
+        "Video Editing",
+        "HTML",
+        "CSS",
+        "Communication"
+      ],
+      "entranceExams": "NID/UCEED (optional for BDes); Portfolio reviews",
+      "furtherEducation": "MDes, Brand Strategy, Product Management",
+      "jobOpportunities": "UI/UX Designer, Content Strategist, Growth Marketer, Freelance Consultant",
+      "flexibility": "Very High (Freelancing, Agencies, Remote Startups)",
+      "advantages": "Low barrier to entry; fast portfolio feedback loop",
+      "challenges": "Income stability in early freelancing requires client skills",
+      "careers": [
+        "UI/UX Designer",
+        "Digital Marketer",
+        "Creative Freelancer"
+      ]
+    },
+    {
+      "id": "path-ai-cloud-eng",
+      "title": {
+        "en": "AI / Machine Learning & Cloud Engineer",
+        "te": "AI / మెషిన్ లెర్నింగ్ & క్లౌడ్ ఇంజనీర్"
+      },
+      "category": "engineering",
+      "minEducation": "ug",
+      "sector": "private",
+      "qualificationReq": "BTech / BE / MCA / MSc CS / Mathematics or Verified Portfolio",
+      "eligibility": "Bachelor's degree with strong Linear Algebra, Statistics & Python foundations",
+      "duration": "3–4 Years Degree + 6 Months Cloud/ML Projects",
+      "estimatedCost": "Low–Moderate (Open datasets & free tier cloud labs)",
+      "requiredSkills": [
+        "Python",
+        "Statistics",
+        "Linear Algebra",
+        "Machine Learning",
+        "SQL",
+        "Docker",
+        "Cloud Basics"
+      ],
+      "entranceExams": "JEE / EAPCET / GATE / Technical Coding Challenges",
+      "furtherEducation": "MTech in AI/DS, MS in Machine Learning",
+      "jobOpportunities": "ML Engineer, AI Application Dev, MLOps / Cloud Associate",
+      "flexibility": "High (Product MNCs, Startups, Research Labs, Remote)",
+      "advantages": "Rapidly growing demand across every technology domain",
+      "challenges": "Needs solid maths foundations and continuous experimentation",
+      "careers": [
+        "AI Engineer",
+        "Machine Learning Developer",
+        "Cloud Engineer"
+      ]
+    },
+    {
+      "id": "path-core-engineering",
+      "title": {
+        "en": "Core Engineering & VLSI / PSU Specialist",
+        "te": "కోర్ ఇంజనీరింగ్ & VLSI / PSU నిపుణులు"
+      },
+      "category": "engineering",
+      "minEducation": "diploma",
+      "sector": "govt",
+      "qualificationReq": "Diploma / BTech / MTech in ECE, EEE, Mechanical, or Civil Engineering",
+      "eligibility": "Accredited Polytechnic Diploma or Engineering Degree",
+      "duration": "3 Years Diploma / 4 Years BTech",
+      "estimatedCost": "Moderate (Govt Polytechnic / Engineering Colleges)",
+      "requiredSkills": [
+        "Circuit Analysis / Semiconductors",
+        "Engineering Maths",
+        "CAD / Embedded C",
+        "Thermodynamics / Mechanics"
+      ],
+      "entranceExams": "EAPCET, ECET, GATE, SSC JE, ISRO ICRB, DRDO CEPTAM",
+      "furtherEducation": "MTech via GATE, MBA in Operations",
+      "jobOpportunities": "PSU Trainee Engineer (BHEL/NTPC/ONGC), ISRO Scientist, VLSI Designer, Junior Engineer",
+      "flexibility": "Moderate–High (PSU Stability or High-Pay Semiconductor Hubs)",
+      "advantages": "Strong job stability in PSUs and booming semiconductor design in India",
+      "challenges": "Competitive GATE & SSC JE cutoffs require strong core concepts",
+      "careers": [
+        "PSU Engineer",
+        "VLSI Design Engineer",
+        "Junior Engineer (JE)"
+      ]
+    },
+    {
+      "id": "path-teaching-educator",
+      "title": {
+        "en": "School Teacher, Gurukulam PGT & Assistant Professor",
+        "te": "పాఠశాల ఉపాధ్యాయుడు, గురుకులం & లెక్చరర్"
+      },
+      "category": "teaching",
+      "minEducation": "ug",
+      "sector": "govt",
+      "qualificationReq": "D.El.Ed / B.Ed + TET (Schools) | Master's + UGC NET / PhD (Colleges)",
+      "eligibility": "Bachelor's/Master's degree with qualifying Teacher Eligibility Test",
+      "duration": "2 Years B.Ed / PG + Competitive DSC/NET Prep",
+      "estimatedCost": "Low–Moderate (Govt DIET / State Universities)",
+      "requiredSkills": [
+        "Child Pedagogy",
+        "Bilingual Subject Mastery",
+        "Communication",
+        "Assessment Design"
+      ],
+      "entranceExams": "AP TET, TG TET, CTET, AP DSC, TS Gurukulam (TREIRB), UGC NET",
+      "furtherEducation": "M.Ed, PhD in Education or Subject Domain",
+      "jobOpportunities": "SGT, School Assistant, Gurukulam TGT/PGT, Kendriya Vidyalaya, Assistant Professor",
+      "flexibility": "High Work-Life Balance & Social Respect",
+      "advantages": "Respectable career shaping young minds with stable govt pay & holidays",
+      "challenges": "Requires high accuracy in SCERT/NCERT concepts & pedagogy MCQs",
+      "careers": [
+        "Government Teacher (DSC)",
+        "PGT / Lecturer",
+        "Academic Content Creator"
+      ]
+    },
+    {
+      "id": "path-defence-officer",
+      "title": {
+        "en": "Armed Forces Officer & Paramilitary (NDA / CDS / CAPF)",
+        "te": "రక్షణ దళాల అధికారి & CAPF (NDA / CDS)"
+      },
+      "category": "defence",
+      "minEducation": "12th",
+      "sector": "govt",
+      "qualificationReq": "12th MPC/Any (NDA) | Any Degree / Engineering (CDS, AFCAT, CAPF AC)",
+      "eligibility": "Unmarried Indian Citizen meeting official age, written & medical standards",
+      "duration": "3–4 Years Academy Training / Direct Entry Prep",
+      "estimatedCost": "Minimal (Full government sponsorship inside NDA/IMA/OTA)",
+      "requiredSkills": [
+        "Physical Fitness",
+        "Officer-Like Qualities (OLQs)",
+        "General Ability & Science",
+        "Leadership & English"
+      ],
+      "entranceExams": "UPSC NDA, UPSC CDS, AFCAT, UPSC CAPF (AC), Agniveer",
+      "furtherEducation": "MSc Defence Studies, Executive MBA post-service",
+      "jobOpportunities": "Lieutenant / Flying Officer / Sub-Lieutenant / Assistant Commandant",
+      "flexibility": "Structured National Service with Unmatched Prestige",
+      "advantages": "Prestige, adventure, comprehensive medical & lifetime pension/benefits",
+      "challenges": "Rigorous SSB 5-day psychological evaluation and medical fitness criteria",
+      "careers": [
+        "Army / Navy / Air Force Officer",
+        "CAPF Assistant Commandant",
+        "Coast Guard Officer"
+      ]
+    },
+    {
+      "id": "path-law-advocate",
+      "title": {
+        "en": "Advocate, Corporate Counsel & Judicial Services",
+        "te": "న్యాయవాది, కార్పొరేట్ లాయర్ & జ్యుడీషియల్ సర్వీసెస్"
+      },
+      "category": "law",
+      "minEducation": "12th",
+      "sector": "private",
+      "qualificationReq": "5-Year Integrated BA/BBA LLB (after 12th) or 3-Year LLB (after Degree) + AIBE",
+      "eligibility": "45%+ in 12th or Graduation; Clear All India Bar Examination to practice",
+      "duration": "3 or 5 Years LLB Degree",
+      "estimatedCost": "Low (State Law Colleges) to High (Private Law Universities)",
+      "requiredSkills": [
+        "Constitutional Law",
+        "Legal Drafting",
+        "Logical Reasoning",
+        "Public Speaking"
+      ],
+      "entranceExams": "CLAT, AILET, AP LAWCET, TS LAWCET, State Judicial Services",
+      "furtherEducation": "LLM in Constitutional / Corporate / IP Law",
+      "jobOpportunities": "Advocate, Civil Judge (Junior Division), Legal Officer in Banks/PSUs, Corporate Counsel",
+      "flexibility": "Independent Practice, Law Firms, or Judiciary",
+      "advantages": "Lifelong independent profession with public influence & PSU legal posts",
+      "challenges": "Initial litigation years require strong mentorship & perseverance",
+      "careers": [
+        "Advocate",
+        "Corporate Legal Advisor",
+        "Judicial Magistrate"
+      ]
+    },
+    {
+      "id": "path-agri-foodtech",
+      "title": {
+        "en": "Agricultural Officer, Food Technologist & NABARD",
+        "te": "వ్యవసాయ అధికారి, ఫుడ్ టెక్నాలజీ & నాబార్డ్"
+      },
+      "category": "agriculture",
+      "minEducation": "12th",
+      "sector": "govt",
+      "qualificationReq": "BSc Agriculture / Horticulture / BTech Food Tech (after 12th BiPC/MPC)",
+      "eligibility": "10+2 Science stream -> 4-year professional Agri/Horti/Food Tech degree",
+      "duration": "4 Years Degree + Competitive Exam Prep",
+      "estimatedCost": "Low–Moderate (State Agricultural Universities like ANGRAU / PJTSAU)",
+      "requiredSkills": [
+        "Soil & Crop Science",
+        "Biotechnology",
+        "Agri-Economics",
+        "Supply Chain Management"
+      ],
+      "entranceExams": "ICAR AIEEA, AP/TS EAPCET (BiPC), IBPS AFO, NABARD Grade A",
+      "furtherEducation": "MSc Agriculture, MBA in Agribusiness Management",
+      "jobOpportunities": "Agriculture Field Officer (Bank AFO), NABARD Officer, State AO/AEO, Food Safety Officer",
+      "flexibility": "Government Extension Services & Modern Agri-Tech Startups",
+      "advantages": "Reserved specialist officer posts in public sector banks and state departments",
+      "challenges": "Field visits in rural districts and technical agronomy exams",
+      "careers": [
+        "Bank Agriculture Field Officer",
+        "Mandal Agriculture Officer",
+        "Food Safety Officer"
+      ]
+    },
+    {
+      "id": "path-startup-founder",
+      "title": {
+        "en": "Tech Entrepreneur, Startup Builder & Freelancer",
+        "te": "స్టార్టప్ వ్యవస్థాపకుడు & ఫ్రీలాన్సర్"
+      },
+      "category": "entrepreneurship",
+      "minEducation": "12th",
+      "sector": "private",
+      "qualificationReq": "Any Educational Background + Domain Problem-Solving & Digital Execution",
+      "eligibility": "Valid business registration (Udyam MSME / Startup India) when scaling",
+      "duration": "Continuous Product Building & Market Iteration",
+      "estimatedCost": "Low (Bootstrapped SaaS/Services) + Govt Seed Grants",
+      "requiredSkills": [
+        "Product Thinking",
+        "Software / Design",
+        "Digital Marketing",
+        "Financial Literacy",
+        "Sales"
+      ],
+      "entranceExams": "Startup India Seed Fund, T-Hub / AP Innovation Society Incubators",
+      "furtherEducation": "Executive Business Programs & Accelerator Cohorts",
+      "jobOpportunities": "SaaS Founder, EdTech Creator, Digital Agency Lead, Freelance Consultant",
+      "flexibility": "Complete Autonomy & Scalable Income Potential",
+      "advantages": "Create employment and build solutions directly for local & global problems",
+      "challenges": "Income uncertainty in early stage; demands resilience & disciplined execution",
+      "careers": [
+        "Startup Founder",
+        "Independent Tech Consultant",
+        "E-Commerce Brand Builder"
+      ]
+    },
+    {
+      "id": "path-business-mgmt",
+      "title": {
+        "en": "Business Manager, Operations & Strategy Analyst",
+        "te": "బిజినెస్ మేనేజర్ & ఆపరేషన్స్ అనలిస్ట్"
+      },
+      "category": "business",
+      "minEducation": "ug",
+      "sector": "private",
+      "qualificationReq": "BBA / BCom / BTech + MBA / PGDM from IIMs or Reputed B-Schools",
+      "eligibility": "Bachelor's degree with 50%+ aggregate",
+      "duration": "3 Years UG + 2 Years MBA",
+      "estimatedCost": "Moderate (State Universities via ICET) to High (IIMs / Private)",
+      "requiredSkills": [
+        "Data Analysis",
+        "Financial Accounting",
+        "Leadership",
+        "Strategic Communication"
+      ],
+      "entranceExams": "CAT, XAT, AP ICET, TS ICET, CMAT, SNAP",
+      "furtherEducation": "CFA, Project Management (PMP), Executive Leadership",
+      "jobOpportunities": "Product Manager, Business Analyst, HR Lead, Supply Chain & Operations Manager",
+      "flexibility": "High Across Banking, Retail, IT, Consulting & Manufacturing",
+      "advantages": "Rapid progression to leadership & cross-industry mobility",
+      "challenges": "High entrance exam percentiles for premier B-schools",
+      "careers": [
+        "Business Analyst",
+        "Operations Manager",
+        "Management Consultant"
+      ]
+    },
+    {
+      "id": "path-social-policy",
+      "title": {
+        "en": "Public Policy Analyst, Social Work & Development Fellow",
+        "te": "పబ్లిక్ పాలసీ అనలిస్ట్ & సోషల్ వర్క్ నిపుణుడు"
+      },
+      "category": "social",
+      "minEducation": "ug",
+      "sector": "govt",
+      "qualificationReq": "BA / BSW / MA Public Policy / MSW from TISS or Central Universities",
+      "eligibility": "Any Graduate interested in governance, economics, and community impact",
+      "duration": "3 Years UG + 2 Years Master's",
+      "estimatedCost": "Low (Central Universities & Fellowships)",
+      "requiredSkills": [
+        "Qualitative Research",
+        "Policy Evaluation",
+        "Indian Constitution",
+        "Report Writing"
+      ],
+      "entranceExams": "CUET PG, TISSNET/CUET, Gandhi Fellowship, CM/State Policy Fellowships",
+      "furtherEducation": "MPhil / PhD in Public Policy & Economics",
+      "jobOpportunities": "Policy Associate (NITI Aayog / State Think Tanks), NGO Program Manager, CSR Lead",
+      "flexibility": "Government Think Tanks, UN Agencies, CSR Foundations",
+      "advantages": "Direct contribution to rural education, health, and welfare programs",
+      "challenges": "Fewer structured openings compared to corporate IT",
+      "careers": [
+        "Public Policy Researcher",
+        "CSR Program Manager",
+        "Social Development Officer"
+      ]
+    },
+    {
+      "id": "path-global-tech",
+      "title": {
+        "en": "Global Software Engineer & International Research Scholar",
+        "te": "గ్లోబల్ సాఫ్ట్‌వేర్ ఇంజనీర్ & అంతర్జాతీయ పరిశోధకుడు"
+      },
+      "category": "international",
+      "minEducation": "ug",
+      "sector": "private",
+      "qualificationReq": "BTech / BSc / Master's with Strong English Proficiency & Open-Source Portfolio",
+      "eligibility": "Recognized degree + IELTS / TOEFL / GRE (for MS/PhD abroad)",
+      "duration": "Degree + 1–2 Years Specialized Global Prep",
+      "estimatedCost": "Low for Remote Global Hiring; High for Abroad MS (Scholarships Available)",
+      "requiredSkills": [
+        "System Design",
+        "Data Structures & Algorithms",
+        "English Fluency",
+        "Cloud Architecture"
+      ],
+      "entranceExams": "GRE, IELTS, TOEFL, Global Coding Challenges",
+      "furtherEducation": "MS / Funded PhD in Europe, USA, Japan, Singapore",
+      "jobOpportunities": "Remote International Software Engineer, Global Research Fellow, Overseas Product Engineer",
+      "flexibility": "Work From Home Globally or Relocate Worldwide",
+      "advantages": "Global compensation standards, international exposure & research funding",
+      "challenges": "High standards in system design, communication & visa documentation",
+      "careers": [
+        "Global Remote Developer",
+        "International MS/PhD Fellow",
+        "Cross-Border Tech Architect"
+      ]
+    }
+  ]
+}

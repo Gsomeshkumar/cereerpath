@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <defs>
+    <linearGradient id="logoGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2447"/>
+      <stop offset="65%" stop-color="#5B3CE6"/>
+      <stop offset="100%" stop-color="#D99B16"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="11" fill="url(#logoGrad)"/>
+  <path d="M12 31V17L22 12L32 17V31L22 36L12 31Z" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M22 12V36M12 17L22 22L32 17" stroke="#F5B727" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="22" cy="22" r="2.8" fill="#FFFFFF"/>
+  <text x="52" y="23" font-family="Poppins, Inter, system-ui, sans-serif" font-size="16" font-weight="700" fill="#0F2447">Career<tspan fill="#5B3CE6">Nest</tspan></text>
+  <text x="52" y="37" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">BUILD YOUR DREAM CAREER.</text>
+</svg>

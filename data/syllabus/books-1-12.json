@@ -1,0 +1,3314 @@
+[
+  {
+    "id": "bk-1-math-ncert",
+    "classNum": 1,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Mathematics",
+    "title": "Joyful Mathematics — Class 1",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "Official Unit Index",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#6D3DF5",
+      "#3B1E8A"
+    ],
+    "icon": "🔢",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Finding the Furry Cat (Pre-number Concepts)",
+        "topics": [
+          "Spatial Vocabulary",
+          "Sorting & Matching"
+        ],
+        "readingNote": "Foundational positional sense: inside/outside, above/below, and comparing collections.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Numbers 1 to 20 & Counting",
+        "topics": [
+          "Counting Objects",
+          "Order & Number Names"
+        ],
+        "readingNote": "Recognize numerals 1–20, count forward/backward, and compare quantities.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-1-eng-ncert",
+    "classNum": 1,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "English",
+    "title": "Mridang — Class 1 English",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#2563EB",
+      "#1E3A8A"
+    ],
+    "icon": "📘",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 1 Prose & Reading Comprehension",
+        "topics": [
+          "Vocabulary in Context",
+          "Main Idea & Inference"
+        ],
+        "readingNote": "Develops active reading speed and comprehension skills.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 2,
+        "title": "Class 1 Grammar Foundations",
+        "topics": [
+          "Tenses & Agreement",
+          "Parts of Speech"
+        ],
+        "readingNote": "Core grammatical accuracy for exams and communication.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 3,
+        "title": "Class 1 Poetry & Guided Writing",
+        "topics": [
+          "Letter & Paragraph Writing",
+          "Synonyms & Antonyms"
+        ],
+        "readingNote": "Structured written expression and poetic devices.",
+        "practiceQuery": "English"
+      }
+    ]
+  },
+  {
+    "id": "bk-1-te-apscert",
+    "classNum": 1,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT"
+    ],
+    "subject": "Telugu",
+    "title": "తెలుగు తోట 1 — AP SCERT Class 1",
+    "medium": "Telugu",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.ap.gov.in/",
+    "colors": [
+      "#B45309",
+      "#78350F"
+    ],
+    "icon": "📕",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "1వ తరగతి గద్యం & పద్య సౌరభం",
+        "topics": [
+          "భావార్థం",
+          "కవి పరిచయం"
+        ],
+        "readingNote": "తెలుగు సాహిత్య అవగాహన మరియు పఠన నైపుణ్యాలు.",
+        "practiceQuery": "Telugu"
+      },
+      {
+        "num": 2,
+        "title": "1వ తరగతి తెలుగు వ్యాకరణం",
+        "topics": [
+          "అచ్చులు, హల్లులు & గుణింతాలు",
+          "వచనాలు & పర్యాయపదాలు"
+        ],
+        "readingNote": "పాఠశాల మరియు TET/DSC పరీక్షలకు కీలక వ్యాకరణ అంశాలు.",
+        "practiceQuery": "Telugu"
+      },
+      {
+        "num": 3,
+        "title": "1వ తరగతి సృజనాత్మక రచన",
+        "topics": [
+          "లేఖా రచన",
+          "సామెతలు & జాతీయాలు"
+        ],
+        "readingNote": "నిత్యజీవితంలో చక్కని తెలుగు భాషా ప్రయోగం.",
+        "practiceQuery": "Telugu"
+      }
+    ]
+  },
+  {
+    "id": "bk-2-math-tsscert",
+    "classNum": 2,
+    "board": "Telangana SCERT",
+    "boards": [
+      "Telangana SCERT",
+      "CBSE"
+    ],
+    "subject": "Mathematics",
+    "title": "Class 2 Mathematics (TS SCERT / CBSE)",
+    "medium": "Bilingual",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "pending",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.telangana.gov.in/",
+    "colors": [
+      "#0F766E",
+      "#134E4A"
+    ],
+    "icon": "🧮",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Number Systems & Arithmetic Core (Class 2)",
+        "topics": [
+          "Place Value & Fractions",
+          "Operations & Patterns"
+        ],
+        "readingNote": "Builds speed and algebraic thinking step-by-step.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Algebra, Equations & Functions (Class 2)",
+        "topics": [
+          "Linear & Quadratic Equations",
+          "Word Problems"
+        ],
+        "readingNote": "Translating quantitative scenarios into algebraic models.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 3,
+        "title": "Geometry, Mensuration & Data (Class 2)",
+        "topics": [
+          "Triangles, Angles & Perimeter",
+          "Statistics & Probability"
+        ],
+        "readingNote": "Visual proofs and competitive quantitative aptitude foundations.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-2-hi-cbse",
+    "classNum": 2,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT"
+    ],
+    "subject": "Hindi",
+    "title": "Sarangi — Class 2 Hindi",
+    "medium": "Hindi",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#9D174D",
+      "#500724"
+    ],
+    "icon": "📙",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 2 Hindi Varna, Matra & Gadya",
+        "topics": [
+          "Varnamala & Matrayein",
+          "Kahani Pathan"
+        ],
+        "readingNote": "Foundational Hindi reading and pronunciation.",
+        "practiceQuery": "Hindi"
+      },
+      {
+        "num": 2,
+        "title": "Class 2 Vyakaran & Rachna",
+        "topics": [
+          "Sangya, Sarvanam & Visheshan",
+          "Vilom & Paryayvachi"
+        ],
+        "readingNote": "Grammar accuracy for school and competitive Hindi.",
+        "practiceQuery": "Hindi"
+      },
+      {
+        "num": 3,
+        "title": "Class 2 Kavita & Patra Lekhan",
+        "topics": [
+          "Prashnottar",
+          "Anuchhed Lekhan"
+        ],
+        "readingNote": "Comprehension and creative Hindi writing.",
+        "practiceQuery": "Hindi"
+      }
+    ]
+  },
+  {
+    "id": "bk-3-evs-ncert",
+    "classNum": 3,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Environmental Studies",
+    "title": "Our Wondrous World — Class 3 EVS",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#15803D",
+      "#14532D"
+    ],
+    "icon": "🌿",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Family, Neighbourhood & Living World (Class 3)",
+        "topics": [
+          "Five Sense Organs",
+          "Plants & Animals"
+        ],
+        "readingNote": "Connecting everyday surroundings to scientific curiosity.",
+        "practiceQuery": "EVS"
+      },
+      {
+        "num": 2,
+        "title": "Food, Water & Shelter (Class 3)",
+        "topics": [
+          "Balanced Food",
+          "Water Conservation"
+        ],
+        "readingNote": "Nutrition, safe drinking water, and healthy living habits.",
+        "practiceQuery": "Water"
+      },
+      {
+        "num": 3,
+        "title": "Maps, Directions & Clean Earth (Class 3)",
+        "topics": [
+          "Cardinal Directions",
+          "Renewable Habits"
+        ],
+        "readingNote": "Protecting ecosystems and basic map orientation.",
+        "practiceQuery": "Environment"
+      }
+    ]
+  },
+  {
+    "id": "bk-3-math-icse",
+    "classNum": 3,
+    "board": "ICSE",
+    "boards": [
+      "ICSE"
+    ],
+    "subject": "Mathematics",
+    "title": "CISCE Class 3 Mathematics Curriculum",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "pending",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://cisce.org/",
+    "colors": [
+      "#1D4ED8",
+      "#0F172A"
+    ],
+    "icon": "📐",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Number Systems & Arithmetic Core (Class 3)",
+        "topics": [
+          "Place Value & Fractions",
+          "Operations & Patterns"
+        ],
+        "readingNote": "Builds speed and algebraic thinking step-by-step.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Algebra, Equations & Functions (Class 3)",
+        "topics": [
+          "Linear & Quadratic Equations",
+          "Word Problems"
+        ],
+        "readingNote": "Translating quantitative scenarios into algebraic models.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 3,
+        "title": "Geometry, Mensuration & Data (Class 3)",
+        "topics": [
+          "Triangles, Angles & Perimeter",
+          "Statistics & Probability"
+        ],
+        "readingNote": "Visual proofs and competitive quantitative aptitude foundations.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-4-evs-apscert",
+    "classNum": 4,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT"
+    ],
+    "subject": "Environmental Studies",
+    "title": "We & Our World — AP SCERT Class 4",
+    "medium": "Bilingual",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.ap.gov.in/",
+    "colors": [
+      "#15803D",
+      "#14532D"
+    ],
+    "icon": "🌎",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Family, Neighbourhood & Living World (Class 4)",
+        "topics": [
+          "Five Sense Organs",
+          "Plants & Animals"
+        ],
+        "readingNote": "Connecting everyday surroundings to scientific curiosity.",
+        "practiceQuery": "EVS"
+      },
+      {
+        "num": 2,
+        "title": "Food, Water & Shelter (Class 4)",
+        "topics": [
+          "Balanced Food",
+          "Water Conservation"
+        ],
+        "readingNote": "Nutrition, safe drinking water, and healthy living habits.",
+        "practiceQuery": "Water"
+      },
+      {
+        "num": 3,
+        "title": "Maps, Directions & Clean Earth (Class 4)",
+        "topics": [
+          "Cardinal Directions",
+          "Renewable Habits"
+        ],
+        "readingNote": "Protecting ecosystems and basic map orientation.",
+        "practiceQuery": "Environment"
+      }
+    ]
+  },
+  {
+    "id": "bk-4-eng-other",
+    "classNum": 4,
+    "board": "Other State Boards",
+    "boards": [
+      "Other State Boards"
+    ],
+    "subject": "English",
+    "title": "State Curriculum Class 4 English Reader",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "pending",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://diksha.gov.in/",
+    "colors": [
+      "#475569",
+      "#1E293B"
+    ],
+    "icon": "📘",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 4 Prose & Reading Comprehension",
+        "topics": [
+          "Vocabulary in Context",
+          "Main Idea & Inference"
+        ],
+        "readingNote": "Develops active reading speed and comprehension skills.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 2,
+        "title": "Class 4 Grammar Foundations",
+        "topics": [
+          "Tenses & Agreement",
+          "Parts of Speech"
+        ],
+        "readingNote": "Core grammatical accuracy for exams and communication.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 3,
+        "title": "Class 4 Poetry & Guided Writing",
+        "topics": [
+          "Letter & Paragraph Writing",
+          "Synonyms & Antonyms"
+        ],
+        "readingNote": "Structured written expression and poetic devices.",
+        "practiceQuery": "English"
+      }
+    ]
+  },
+  {
+    "id": "bk-5-math-cbse",
+    "classNum": 5,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT"
+    ],
+    "subject": "Mathematics",
+    "title": "Math-Magic — Class 5 Mathematics",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#6D3DF5",
+      "#3B1E8A"
+    ],
+    "icon": "📊",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Number Systems & Arithmetic Core (Class 5)",
+        "topics": [
+          "Place Value & Fractions",
+          "Operations & Patterns"
+        ],
+        "readingNote": "Builds speed and algebraic thinking step-by-step.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Algebra, Equations & Functions (Class 5)",
+        "topics": [
+          "Linear & Quadratic Equations",
+          "Word Problems"
+        ],
+        "readingNote": "Translating quantitative scenarios into algebraic models.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 3,
+        "title": "Geometry, Mensuration & Data (Class 5)",
+        "topics": [
+          "Triangles, Angles & Perimeter",
+          "Statistics & Probability"
+        ],
+        "readingNote": "Visual proofs and competitive quantitative aptitude foundations.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-5-te-tsscert",
+    "classNum": 5,
+    "board": "Telangana SCERT",
+    "boards": [
+      "Telangana SCERT"
+    ],
+    "subject": "Telugu",
+    "title": "జాబిలి 5 (తెలుగు వాచకం) — TS SCERT Class 5",
+    "medium": "Telugu",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.telangana.gov.in/",
+    "colors": [
+      "#B45309",
+      "#78350F"
+    ],
+    "icon": "📕",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "5వ తరగతి గద్యం & పద్య సౌరభం",
+        "topics": [
+          "భావార్థం",
+          "కవి పరిచయం"
+        ],
+        "readingNote": "తెలుగు సాహిత్య అవగాహన మరియు పఠన నైపుణ్యాలు.",
+        "practiceQuery": "Telugu"
+      },
+      {
+        "num": 2,
+        "title": "5వ తరగతి తెలుగు వ్యాకరణం",
+        "topics": [
+          "అచ్చులు, హల్లులు & గుణింతాలు",
+          "వచనాలు & పర్యాయపదాలు"
+        ],
+        "readingNote": "పాఠశాల మరియు TET/DSC పరీక్షలకు కీలక వ్యాకరణ అంశాలు.",
+        "practiceQuery": "Telugu"
+      },
+      {
+        "num": 3,
+        "title": "5వ తరగతి సృజనాత్మక రచన",
+        "topics": [
+          "లేఖా రచన",
+          "సామెతలు & జాతీయాలు"
+        ],
+        "readingNote": "నిత్యజీవితంలో చక్కని తెలుగు భాషా ప్రయోగం.",
+        "practiceQuery": "Telugu"
+      }
+    ]
+  },
+  {
+    "id": "bk-6-math-ncert",
+    "classNum": 6,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Mathematics",
+    "title": "Ganita Prakash — Class 6 Mathematics",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "10 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#6D3DF5",
+      "#3B1E8A"
+    ],
+    "icon": "📏",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Patterns in Mathematics",
+        "topics": [
+          "Triangular & Square Numbers",
+          "Shape Sequences"
+        ],
+        "readingNote": "Discovering arithmetic and visual number sequences in nature and geometry.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Lines and Angles",
+        "topics": [
+          "Points, Rays & Segments",
+          "Acute, Right & Obtuse Angles"
+        ],
+        "readingNote": "Using protractor degree measurements to classify geometric turns.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-6-sci-ncert",
+    "classNum": 6,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Science",
+    "title": "Curiosity — Class 6 Science",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "12 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#0F766E",
+      "#134E4A"
+    ],
+    "icon": "🔬",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "The Wonderful World of Science",
+        "topics": [
+          "Scientific Inquiry",
+          "Observation & Hypothesis"
+        ],
+        "readingNote": "Science develops curiosity through experimentation and evidence-based reasoning.",
+        "practiceQuery": "Science"
+      },
+      {
+        "num": 3,
+        "title": "Mindful Eating: A Path to a Healthy Body",
+        "topics": [
+          "Carbohydrates, Proteins & Vitamins",
+          "Balanced Diet"
+        ],
+        "readingNote": "Major nutrients, deficiency diseases, and roughage roles in daily health.",
+        "practiceQuery": "Nutrition"
+      }
+    ]
+  },
+  {
+    "id": "bk-6-eng-ncert",
+    "classNum": 6,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT"
+    ],
+    "subject": "English",
+    "title": "Poorvi — Class 6 English",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#2563EB",
+      "#1E3A8A"
+    ],
+    "icon": "📘",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 6 Prose & Reading Comprehension",
+        "topics": [
+          "Vocabulary in Context",
+          "Main Idea & Inference"
+        ],
+        "readingNote": "Develops active reading speed and comprehension skills.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 2,
+        "title": "Class 6 Grammar Foundations",
+        "topics": [
+          "Tenses & Agreement",
+          "Parts of Speech"
+        ],
+        "readingNote": "Core grammatical accuracy for exams and communication.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 3,
+        "title": "Class 6 Poetry & Guided Writing",
+        "topics": [
+          "Letter & Paragraph Writing",
+          "Synonyms & Antonyms"
+        ],
+        "readingNote": "Structured written expression and poetic devices.",
+        "practiceQuery": "English"
+      }
+    ]
+  },
+  {
+    "id": "bk-7-sci-ncert",
+    "classNum": 7,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Science",
+    "title": "Science — Class 7",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "13 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#0F766E",
+      "#134E4A"
+    ],
+    "icon": "⚗️",
+    "chapters": [
+      {
+        "num": 4,
+        "title": "Acids, Bases and Salts",
+        "topics": [
+          "Litmus Indicator",
+          "Neutralisation"
+        ],
+        "readingNote": "Acidic substances turn blue litmus red; basic substances turn red litmus blue.",
+        "practiceQuery": "Acids"
+      }
+    ]
+  },
+  {
+    "id": "bk-7-soc-apscert",
+    "classNum": 7,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT"
+    ],
+    "subject": "Social Studies",
+    "title": "Our World — Class 7 Social Studies (AP SCERT)",
+    "medium": "Bilingual",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.ap.gov.in/",
+    "colors": [
+      "#B45309",
+      "#78350F"
+    ],
+    "icon": "🗺️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Historical Heritage & Governance (Class 7)",
+        "topics": [
+          "Indus Valley, Ashoka & 1857",
+          "Indian Constitution & Rights"
+        ],
+        "readingNote": "Connects heritage milestones to democratic values.",
+        "practiceQuery": "History"
+      },
+      {
+        "num": 2,
+        "title": "Indian Geography, Climate & Rivers (Class 7)",
+        "topics": [
+          "Tropic of Cancer & IST",
+          "Monsoon & Godavari-Krishna"
+        ],
+        "readingNote": "Physical features and resource mapping across India.",
+        "practiceQuery": "Geography"
+      },
+      {
+        "num": 3,
+        "title": "Civic Institutions & Local Bodies (Class 7)",
+        "topics": [
+          "Article 32 Writs",
+          "73rd & 74th Amendments"
+        ],
+        "readingNote": "Parliamentary democracy and grassroots Panchayati Raj.",
+        "practiceQuery": "Political Science"
+      }
+    ]
+  },
+  {
+    "id": "bk-8-sci-ncert",
+    "classNum": 8,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Science",
+    "title": "Science — Class 8",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "13 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#0F766E",
+      "#134E4A"
+    ],
+    "icon": "🔭",
+    "chapters": [
+      {
+        "num": 8,
+        "title": "Force and Pressure",
+        "topics": [
+          "Contact & Non-Contact Forces",
+          "Pressure P = F/A"
+        ],
+        "readingNote": "Force changes motion or shape; pressure equals normal force per unit surface area.",
+        "practiceQuery": "Pressure"
+      }
+    ]
+  },
+  {
+    "id": "bk-8-cs-cbse",
+    "classNum": 8,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "ICSE"
+    ],
+    "subject": "Computer Science",
+    "title": "Coding & Digital Citizenship — Class 8",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://cbseacademic.nic.in/",
+    "colors": [
+      "#1D4ED8",
+      "#0F172A"
+    ],
+    "icon": "💻",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Programming & Algorithmic Logic (Class 8)",
+        "topics": [
+          "Variables, Loops & Functions",
+          "Arrays & Strings"
+        ],
+        "readingNote": "Structured computational thinking and problem decomposition.",
+        "practiceQuery": "Computer"
+      },
+      {
+        "num": 2,
+        "title": "Databases (SQL) & Web Basics (Class 8)",
+        "topics": [
+          "SELECT, WHERE & JOIN",
+          "HTML5 & Networking"
+        ],
+        "readingNote": "Relational data modeling and internet protocols.",
+        "practiceQuery": "SQL"
+      },
+      {
+        "num": 3,
+        "title": "Data Structures & Cyber Hygiene (Class 8)",
+        "topics": [
+          "Stacks, Queues & Binary Search",
+          "Digital Safety"
+        ],
+        "readingNote": "Core data structures and ethical computing.",
+        "practiceQuery": "Computer"
+      }
+    ]
+  },
+  {
+    "id": "bk-9-math-ncert",
+    "classNum": 9,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Mathematics",
+    "title": "Mathematics — Class 9",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#6D3DF5",
+      "#3B1E8A"
+    ],
+    "icon": "📐",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Number Systems & Arithmetic Core (Class 9)",
+        "topics": [
+          "Rational Numbers, Exponents & AP",
+          "Operations & Patterns"
+        ],
+        "readingNote": "Builds speed and algebraic thinking step-by-step.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Algebra, Equations & Functions (Class 9)",
+        "topics": [
+          "Linear & Quadratic Equations",
+          "Word Problems"
+        ],
+        "readingNote": "Translating quantitative scenarios into algebraic models.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 3,
+        "title": "Geometry, Mensuration & Data (Class 9)",
+        "topics": [
+          "Triangles, Angles & Perimeter",
+          "Statistics & Probability"
+        ],
+        "readingNote": "Visual proofs and competitive quantitative aptitude foundations.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-9-soc-ncert",
+    "classNum": 9,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Social Studies",
+    "title": "Democratic Politics I & Contemporary India I — Class 9",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#B45309",
+      "#78350F"
+    ],
+    "icon": "⚖️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Historical Heritage & Governance (Class 9)",
+        "topics": [
+          "Indus Valley, Ashoka & 1857",
+          "Indian Constitution & Rights"
+        ],
+        "readingNote": "Connects heritage milestones to democratic values.",
+        "practiceQuery": "History"
+      },
+      {
+        "num": 2,
+        "title": "Indian Geography, Climate & Rivers (Class 9)",
+        "topics": [
+          "Tropic of Cancer & IST",
+          "Monsoon & Godavari-Krishna"
+        ],
+        "readingNote": "Physical features and resource mapping across India.",
+        "practiceQuery": "Geography"
+      },
+      {
+        "num": 3,
+        "title": "Civic Institutions & Local Bodies (Class 9)",
+        "topics": [
+          "Article 32 Writs",
+          "73rd & 74th Amendments"
+        ],
+        "readingNote": "Parliamentary democracy and grassroots Panchayati Raj.",
+        "practiceQuery": "Political Science"
+      }
+    ]
+  },
+  {
+    "id": "bk-10-math-ncert",
+    "classNum": 10,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE",
+      "Andhra Pradesh SCERT",
+      "Telangana SCERT"
+    ],
+    "subject": "Mathematics",
+    "title": "Mathematics — Class 10",
+    "medium": "Bilingual",
+    "academicYear": "2024-25",
+    "chapterCount": "14 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#6D3DF5",
+      "#172033"
+    ],
+    "icon": "📏",
+    "chapters": [
+      {
+        "num": 4,
+        "title": "Quadratic Equations",
+        "topics": [
+          "Standard Form ax² + bx + c = 0",
+          "Discriminant D = b² - 4ac"
+        ],
+        "readingNote": "Determine root nature cleanly using discriminant sign before factoring.",
+        "practiceQuery": "Quadratic"
+      },
+      {
+        "num": 8,
+        "title": "Introduction to Trigonometry",
+        "topics": [
+          "Trigonometric Ratios",
+          "Standard Identities"
+        ],
+        "readingNote": "sin²θ + cos²θ = 1 and complementary angle identities.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-10-sci-ncert",
+    "classNum": 10,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE",
+      "Andhra Pradesh SCERT",
+      "Telangana SCERT"
+    ],
+    "subject": "Science",
+    "title": "Science — Class 10",
+    "medium": "Bilingual",
+    "academicYear": "2024-25",
+    "chapterCount": "13 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#0F766E",
+      "#134E4A"
+    ],
+    "icon": "⚡",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Chemical Reactions and Equations",
+        "topics": [
+          "Balancing Equations",
+          "Redox & Displacement"
+        ],
+        "readingNote": "Mass conservation requires balanced atom counts across reactants and products.",
+        "practiceQuery": "Science"
+      },
+      {
+        "num": 11,
+        "title": "Electricity",
+        "topics": [
+          "Ohm's Law V = IR",
+          "Series & Parallel Resistors",
+          "Joule Heating"
+        ],
+        "readingNote": "Series R_eq = R1 + R2; Parallel 1/R_eq = 1/R1 + 1/R2; Power P = VI.",
+        "practiceQuery": "Ohm"
+      }
+    ]
+  },
+  {
+    "id": "bk-10-eng-ncert",
+    "classNum": 10,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT"
+    ],
+    "subject": "English",
+    "title": "First Flight — Class 10 English",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#2563EB",
+      "#1E3A8A"
+    ],
+    "icon": "📘",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 10 Prose & Reading Comprehension",
+        "topics": [
+          "Vocabulary in Context",
+          "Main Idea & Inference"
+        ],
+        "readingNote": "Develops active reading speed and comprehension skills.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 2,
+        "title": "Class 10 Grammar Foundations",
+        "topics": [
+          "Tenses & Agreement",
+          "Active-Passive & Modals"
+        ],
+        "readingNote": "Core grammatical accuracy for exams and communication.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 3,
+        "title": "Class 10 Poetry & Guided Writing",
+        "topics": [
+          "Letter & Paragraph Writing",
+          "Synonyms & Antonyms"
+        ],
+        "readingNote": "Structured written expression and poetic devices.",
+        "practiceQuery": "English"
+      }
+    ]
+  },
+  {
+    "id": "bk-10-te-tsscert",
+    "classNum": 10,
+    "board": "Telangana SCERT",
+    "boards": [
+      "Telangana SCERT",
+      "Andhra Pradesh SCERT"
+    ],
+    "subject": "Telugu",
+    "title": "సింగిడి / తెలుగు వాచకం — Class 10 Telugu",
+    "medium": "Telugu",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.telangana.gov.in/",
+    "colors": [
+      "#B45309",
+      "#78350F"
+    ],
+    "icon": "📕",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "10వ తరగతి గద్యం & పద్య సౌరభం",
+        "topics": [
+          "భావార్థం",
+          "కవి పరిచయం"
+        ],
+        "readingNote": "తెలుగు సాహిత్య అవగాహన మరియు పఠన నైపుణ్యాలు.",
+        "practiceQuery": "Telugu"
+      },
+      {
+        "num": 2,
+        "title": "10వ తరగతి తెలుగు వ్యాకరణం",
+        "topics": [
+          "సంధులు & సమాసాలు",
+          "వచనాలు & పర్యాయపదాలు"
+        ],
+        "readingNote": "పాఠశాల మరియు TET/DSC పరీక్షలకు కీలక వ్యాకరణ అంశాలు.",
+        "practiceQuery": "Telugu"
+      },
+      {
+        "num": 3,
+        "title": "10వ తరగతి సృజనాత్మక రచన",
+        "topics": [
+          "లేఖా రచన",
+          "సామెతలు & జాతీయాలు"
+        ],
+        "readingNote": "నిత్యజీవితంలో చక్కని తెలుగు భాషా ప్రయోగం.",
+        "practiceQuery": "Telugu"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-phy-ncert",
+    "classNum": 11,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE",
+      "Andhra Pradesh SCERT",
+      "Telangana SCERT"
+    ],
+    "subject": "Physics",
+    "title": "Physics Part I & II — Class 11",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#1D4ED8",
+      "#0F172A"
+    ],
+    "icon": "🚀",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Mechanics: Motion, Force & Energy (Class 11)",
+        "topics": [
+          "Newton's Laws",
+          "Projectile & Work-Energy"
+        ],
+        "readingNote": "Core physical kinematics and conservation principles.",
+        "practiceQuery": "Physics"
+      },
+      {
+        "num": 2,
+        "title": "Electricity, Magnetism & Induction (Class 11)",
+        "topics": [
+          "Ohm's Law & Circuits",
+          "Lenz's Law & Transformers"
+        ],
+        "readingNote": "Essential circuits and electromagnetic induction.",
+        "practiceQuery": "Physics"
+      },
+      {
+        "num": 3,
+        "title": "Optics, Waves & Semiconductors (Class 11)",
+        "topics": [
+          "Total Internal Reflection",
+          "P-N Junction & Logic"
+        ],
+        "readingNote": "Wave phenomena, lenses, and modern electronics.",
+        "practiceQuery": "Physics"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-chem-ncert",
+    "classNum": 11,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Chemistry",
+    "title": "Chemistry Part I & II — Class 11",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#0F766E",
+      "#134E4A"
+    ],
+    "icon": "🧪",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Atomic Structure & Chemical Bonding (Class 11)",
+        "topics": [
+          "Quantum Numbers",
+          "Hybridization & VSEPR"
+        ],
+        "readingNote": "Explains electronic configuration and molecular shape.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 2,
+        "title": "Solutions, Electrochemistry & Kinetics (Class 11)",
+        "topics": [
+          "Molarity & Nernst Equation",
+          "First-Order Half-Life"
+        ],
+        "readingNote": "High-weightage physical chemistry calculations.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 3,
+        "title": "Organic Mechanisms & IUPAC Naming (Class 11)",
+        "topics": [
+          "Alcohols, Aldehydes & Acids",
+          "Tollens' & Functional Tests"
+        ],
+        "readingNote": "Systematic organic transformations for boards & NEET/JEE.",
+        "practiceQuery": "Chemistry"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-pol-ncert",
+    "classNum": 11,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Political Science",
+    "title": "Indian Constitution at Work — Class 11",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "10 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#B45309",
+      "#78350F"
+    ],
+    "icon": "⚖️",
+    "chapters": [
+      {
+        "num": 2,
+        "title": "Rights in the Indian Constitution",
+        "topics": [
+          "Fundamental Rights",
+          "Article 32 Constitutional Remedies"
+        ],
+        "readingNote": "Article 32 grants citizens direct access to the Supreme Court via writs to enforce Part III rights.",
+        "practiceQuery": "Article"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-bot-ap",
+    "classNum": 11,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT",
+      "Telangana SCERT"
+    ],
+    "subject": "Botany",
+    "title": "First Year Intermediate Botany — Class 11",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://bieap.apcfss.in/",
+    "colors": [
+      "#15803D",
+      "#14532D"
+    ],
+    "icon": "🌱",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Cellular Organization & Classification (Class 11)",
+        "topics": [
+          "Cell Organelles & ATP",
+          "Five-Kingdom System"
+        ],
+        "readingNote": "Microscopic cell machinery and biodiversity.",
+        "practiceQuery": "Biology"
+      },
+      {
+        "num": 2,
+        "title": "Plant & Human Physiology (Class 11)",
+        "topics": [
+          "Photosynthesis & Xylem",
+          "Nephron, Heart & Neuron"
+        ],
+        "readingNote": "Vital life processes and transport mechanisms.",
+        "practiceQuery": "Biology"
+      },
+      {
+        "num": 3,
+        "title": "Genetics, DNA & Biotechnology (Class 11)",
+        "topics": [
+          "Chargaff's Rule & AUG Start Codon",
+          "PCR & Mitosis/Meiosis"
+        ],
+        "readingNote": "Molecular basis of inheritance for NEET/EAPCET.",
+        "practiceQuery": "Biology"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-zoo-ap",
+    "classNum": 11,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT",
+      "Telangana SCERT"
+    ],
+    "subject": "Zoology",
+    "title": "First Year Intermediate Zoology — Class 11",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://bieap.apcfss.in/",
+    "colors": [
+      "#0F766E",
+      "#134E4A"
+    ],
+    "icon": "🦋",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Cellular Organization & Classification (Class 11)",
+        "topics": [
+          "Cell Organelles & ATP",
+          "Five-Kingdom System"
+        ],
+        "readingNote": "Microscopic cell machinery and biodiversity.",
+        "practiceQuery": "Biology"
+      },
+      {
+        "num": 2,
+        "title": "Plant & Human Physiology (Class 11)",
+        "topics": [
+          "Photosynthesis & Xylem",
+          "Nephron, Heart & Neuron"
+        ],
+        "readingNote": "Vital life processes and transport mechanisms.",
+        "practiceQuery": "Biology"
+      },
+      {
+        "num": 3,
+        "title": "Genetics, DNA & Biotechnology (Class 11)",
+        "topics": [
+          "Chargaff's Rule & AUG Start Codon",
+          "PCR & Mitosis/Meiosis"
+        ],
+        "readingNote": "Molecular basis of inheritance for NEET/EAPCET.",
+        "practiceQuery": "Biology"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-acc-ncert",
+    "classNum": 11,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT",
+      "ICSE"
+    ],
+    "subject": "Accountancy",
+    "title": "Financial Accounting Part I — Class 11",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#4338CA",
+      "#1E1B4B"
+    ],
+    "icon": "🧾",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Accounting, Markets & Finance Core (Class 11)",
+        "topics": [
+          "Ledgers & Trial Balance",
+          "Business Organisations"
+        ],
+        "readingNote": "Foundational commerce and balance-sheet principles.",
+        "practiceQuery": "Economics"
+      },
+      {
+        "num": 2,
+        "title": "Macroeconomics, GDP & RBI Policy (Class 11)",
+        "topics": [
+          "GDP vs GNP & Primary Deficit",
+          "CRR, Repo Rate & OMO"
+        ],
+        "readingNote": "National income accounting and banking regulation.",
+        "practiceQuery": "GDP"
+      },
+      {
+        "num": 3,
+        "title": "Indian Economic Reforms & Trade (Class 11)",
+        "topics": [
+          "1991 LPG Reforms",
+          "Human Capital & Budgets"
+        ],
+        "readingNote": "Post-1991 economic policy and Union Budget analysis.",
+        "practiceQuery": "Economics"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-phy-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE",
+      "ICSE"
+    ],
+    "subject": "Physics",
+    "title": "Physics Part I & II — Class 12",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#1D4ED8",
+      "#0F172A"
+    ],
+    "icon": "⚛️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Mechanics: Motion, Force & Energy (Class 12)",
+        "topics": [
+          "Newton's Laws",
+          "Projectile & Work-Energy"
+        ],
+        "readingNote": "Core physical kinematics and conservation principles.",
+        "practiceQuery": "Physics"
+      },
+      {
+        "num": 2,
+        "title": "Electricity, Magnetism & Induction (Class 12)",
+        "topics": [
+          "Ohm's Law & Circuits",
+          "Lenz's Law & Transformers"
+        ],
+        "readingNote": "Essential circuits and electromagnetic induction.",
+        "practiceQuery": "Physics"
+      },
+      {
+        "num": 3,
+        "title": "Optics, Waves & Semiconductors (Class 12)",
+        "topics": [
+          "Total Internal Reflection",
+          "P-N Junction & Logic"
+        ],
+        "readingNote": "Wave phenomena, lenses, and modern electronics.",
+        "practiceQuery": "Physics"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-math-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE",
+      "ICSE"
+    ],
+    "subject": "Mathematics",
+    "title": "Mathematics Part I & II — Class 12",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#6D3DF5",
+      "#3B1E8A"
+    ],
+    "icon": "∫",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Number Systems & Arithmetic Core (Class 12)",
+        "topics": [
+          "Rational Numbers, Exponents & AP",
+          "Operations & Patterns"
+        ],
+        "readingNote": "Builds speed and algebraic thinking step-by-step.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Algebra, Equations & Functions (Class 12)",
+        "topics": [
+          "Sets, Matrices & Derivatives",
+          "Word Problems"
+        ],
+        "readingNote": "Translating quantitative scenarios into algebraic models.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 3,
+        "title": "Geometry, Mensuration & Data (Class 12)",
+        "topics": [
+          "Triangles, Angles & Perimeter",
+          "Statistics & Probability"
+        ],
+        "readingNote": "Visual proofs and competitive quantitative aptitude foundations.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-bio-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Biology",
+    "title": "Biology — Class 12",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "13 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#15803D",
+      "#14532D"
+    ],
+    "icon": "🧬",
+    "chapters": [
+      {
+        "num": 5,
+        "title": "Molecular Basis of Inheritance",
+        "topics": [
+          "DNA Structure & Chargaff Rule",
+          "Transcription & Lac Operon"
+        ],
+        "readingNote": "A pairs with T, G pairs with C; semi-conservative replication preserves one parental strand.",
+        "practiceQuery": "DNA"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-cs-cbse",
+    "classNum": 12,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT",
+      "ICSE"
+    ],
+    "subject": "Computer Science",
+    "title": "Computer Science with Python & SQL — Class 12",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "12 Chapters",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://cbseacademic.nic.in/",
+    "colors": [
+      "#1E40AF",
+      "#0F172A"
+    ],
+    "icon": "💻",
+    "chapters": [
+      {
+        "num": 8,
+        "title": "Database Concepts & SQL",
+        "topics": [
+          "Relational Keys",
+          "GROUP BY & JOIN Queries"
+        ],
+        "readingNote": "Primary keys uniquely identify tuples; WHERE filters rows while HAVING filters grouped rows.",
+        "practiceQuery": "SQL"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-econ-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Economics",
+    "title": "Introductory Macroeconomics — Class 12",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#92400E",
+      "#451A03"
+    ],
+    "icon": "📈",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Accounting, Markets & Finance Core (Class 12)",
+        "topics": [
+          "Ledgers & Trial Balance",
+          "Business Organisations"
+        ],
+        "readingNote": "Foundational commerce and balance-sheet principles.",
+        "practiceQuery": "Economics"
+      },
+      {
+        "num": 2,
+        "title": "Macroeconomics, GDP & RBI Policy (Class 12)",
+        "topics": [
+          "GDP vs GNP & Primary Deficit",
+          "CRR, Repo Rate & OMO"
+        ],
+        "readingNote": "National income accounting and banking regulation.",
+        "practiceQuery": "GDP"
+      },
+      {
+        "num": 3,
+        "title": "Indian Economic Reforms & Trade (Class 12)",
+        "topics": [
+          "1991 LPG Reforms",
+          "Human Capital & Budgets"
+        ],
+        "readingNote": "Post-1991 economic policy and Union Budget analysis.",
+        "practiceQuery": "Economics"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-bst-cbse",
+    "classNum": 12,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT",
+      "ICSE"
+    ],
+    "subject": "Business Studies",
+    "title": "Business Studies Part I & II — Class 12",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#5B21B6",
+      "#2E1065"
+    ],
+    "icon": "🏢",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Accounting, Markets & Finance Core (Class 12)",
+        "topics": [
+          "Ledgers & Trial Balance",
+          "Business Organisations"
+        ],
+        "readingNote": "Foundational commerce and balance-sheet principles.",
+        "practiceQuery": "Economics"
+      },
+      {
+        "num": 2,
+        "title": "Macroeconomics, GDP & RBI Policy (Class 12)",
+        "topics": [
+          "GDP vs GNP & Primary Deficit",
+          "CRR, Repo Rate & OMO"
+        ],
+        "readingNote": "National income accounting and banking regulation.",
+        "practiceQuery": "GDP"
+      },
+      {
+        "num": 3,
+        "title": "Indian Economic Reforms & Trade (Class 12)",
+        "topics": [
+          "1991 LPG Reforms",
+          "Human Capital & Budgets"
+        ],
+        "readingNote": "Post-1991 economic policy and Union Budget analysis.",
+        "practiceQuery": "Economics"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-com-cbse",
+    "classNum": 12,
+    "board": "ICSE",
+    "boards": [
+      "ICSE",
+      "CBSE"
+    ],
+    "subject": "Commerce",
+    "title": "ISC Commerce & Corporate Management — Class 12",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://cisce.org/",
+    "colors": [
+      "#312E81",
+      "#0F172A"
+    ],
+    "icon": "💼",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Accounting, Markets & Finance Core (Class 12)",
+        "topics": [
+          "Ledgers & Trial Balance",
+          "Business Organisations"
+        ],
+        "readingNote": "Foundational commerce and balance-sheet principles.",
+        "practiceQuery": "Economics"
+      },
+      {
+        "num": 2,
+        "title": "Macroeconomics, GDP & RBI Policy (Class 12)",
+        "topics": [
+          "GDP vs GNP & Primary Deficit",
+          "CRR, Repo Rate & OMO"
+        ],
+        "readingNote": "National income accounting and banking regulation.",
+        "practiceQuery": "GDP"
+      },
+      {
+        "num": 3,
+        "title": "Indian Economic Reforms & Trade (Class 12)",
+        "topics": [
+          "1991 LPG Reforms",
+          "Human Capital & Budgets"
+        ],
+        "readingNote": "Post-1991 economic policy and Union Budget analysis.",
+        "practiceQuery": "Economics"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-hist-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "History",
+    "title": "Themes in Indian History I, II & III — Class 12",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#9A3412",
+      "#431407"
+    ],
+    "icon": "🏺",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Historical Heritage & Governance (Class 12)",
+        "topics": [
+          "Indus Valley, Ashoka & 1857",
+          "Indian Constitution & Rights"
+        ],
+        "readingNote": "Connects heritage milestones to democratic values.",
+        "practiceQuery": "History"
+      },
+      {
+        "num": 2,
+        "title": "Indian Geography, Climate & Rivers (Class 12)",
+        "topics": [
+          "Tropic of Cancer & IST",
+          "Monsoon & Godavari-Krishna"
+        ],
+        "readingNote": "Physical features and resource mapping across India.",
+        "practiceQuery": "Geography"
+      },
+      {
+        "num": 3,
+        "title": "Civic Institutions & Local Bodies (Class 12)",
+        "topics": [
+          "Article 32 Writs",
+          "73rd & 74th Amendments"
+        ],
+        "readingNote": "Parliamentary democracy and grassroots Panchayati Raj.",
+        "practiceQuery": "Political Science"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-geo-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Geography",
+    "title": "Fundamentals of Human Geography — Class 12",
+    "medium": "English",
+    "academicYear": "2024-25",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#0369A1",
+      "#0C4A6E"
+    ],
+    "icon": "🌐",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Historical Heritage & Governance (Class 12)",
+        "topics": [
+          "Indus Valley, Ashoka & 1857",
+          "Indian Constitution & Rights"
+        ],
+        "readingNote": "Connects heritage milestones to democratic values.",
+        "practiceQuery": "History"
+      },
+      {
+        "num": 2,
+        "title": "Indian Geography, Climate & Rivers (Class 12)",
+        "topics": [
+          "Tropic of Cancer & IST",
+          "Monsoon & Godavari-Krishna"
+        ],
+        "readingNote": "Physical features and resource mapping across India.",
+        "practiceQuery": "Geography"
+      },
+      {
+        "num": 3,
+        "title": "Civic Institutions & Local Bodies (Class 12)",
+        "topics": [
+          "Article 32 Writs",
+          "73rd & 74th Amendments"
+        ],
+        "readingNote": "Parliamentary democracy and grassroots Panchayati Raj.",
+        "practiceQuery": "Political Science"
+      }
+    ]
+  },
+  {
+    "id": "bk-6-soc-apscert",
+    "classNum": 6,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT",
+      "Telangana SCERT"
+    ],
+    "subject": "Social Studies",
+    "title": "Our World Through Ages — Class 6 Social Studies",
+    "medium": "Bilingual (EN / TE)",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.ap.gov.in",
+    "colors": [
+      "#0F766E",
+      "#134E4A"
+    ],
+    "icon": "🗺️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Our Earth in the Solar System",
+        "topics": [
+          "Planets & Orbits",
+          "Latitudes & Longitudes"
+        ],
+        "readingNote": "Covers globe coordinates, heat zones, and solar system basics.",
+        "practiceQuery": "Earth"
+      },
+      {
+        "num": 2,
+        "title": "Early Human Settlers to First Cities",
+        "topics": [
+          "Agriculture Origins",
+          "Indus Civilization"
+        ],
+        "readingNote": "Traces transition from hunter-gatherers to Harappan urban centres.",
+        "practiceQuery": "History"
+      },
+      {
+        "num": 3,
+        "title": "Andhra Desam & Early Kingdoms",
+        "topics": [
+          "Satavahanas",
+          "Trade Routes"
+        ],
+        "readingNote": "Regional heritage of coastal Andhra and Deccan inscriptions.",
+        "practiceQuery": "Andhra"
+      },
+      {
+        "num": 4,
+        "title": "Local Self-Government",
+        "topics": [
+          "Gram Sabha",
+          "Gram Panchayat"
+        ],
+        "readingNote": "Grassroots civic participation and village administration.",
+        "practiceQuery": "Panchayat"
+      }
+    ]
+  },
+  {
+    "id": "bk-7-math-tsscert",
+    "classNum": 7,
+    "board": "Telangana SCERT",
+    "boards": [
+      "Telangana SCERT",
+      "Andhra Pradesh SCERT"
+    ],
+    "subject": "Mathematics",
+    "title": "Mathematics Class 7 — గణిత శాస్త్రం (తెలుగు / EN)",
+    "medium": "Telugu",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.telangana.gov.in",
+    "colors": [
+      "#047857",
+      "#064E3B"
+    ],
+    "icon": "📐",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Integers (పూర్ణ సంఖ్యలు)",
+        "topics": [
+          "Number Line",
+          "Closure & Associative Laws"
+        ],
+        "readingNote": "Signed integer operations with real-world temperature and elevation examples.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Fractions, Decimals & Rational Numbers",
+        "topics": [
+          "Equivalent Fractions",
+          "Decimal Division"
+        ],
+        "readingNote": "Core arithmetic precision for school boards and foundation tests.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 3,
+        "title": "Lines, Angles & Triangles",
+        "topics": [
+          "Complementary Angles",
+          "Angle Sum Property"
+        ],
+        "readingNote": "Geometric proofs of parallel lines and triangle properties.",
+        "practiceQuery": "Triangle"
+      },
+      {
+        "num": 4,
+        "title": "Ratio, Proportion & Percentage",
+        "topics": [
+          "Unitary Method",
+          "Simple Interest"
+        ],
+        "readingNote": "Commercial maths bridging school syllabus and aptitude tests.",
+        "practiceQuery": "Percentage"
+      }
+    ]
+  },
+  {
+    "id": "bk-8-math-ncert",
+    "classNum": 8,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Mathematics",
+    "title": "Mathematics — Class 8 Textbook (NCERT)",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#4F46E5",
+      "#312E81"
+    ],
+    "icon": "🧮",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Rational Numbers",
+        "topics": [
+          "Distributivity",
+          "Number Line Representation"
+        ],
+        "readingNote": "Properties of rational numbers under arithmetic operations.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Linear Equations in One Variable",
+        "topics": [
+          "Word Problems",
+          "Transposition Method"
+        ],
+        "readingNote": "Solving algebraic equations systematically.",
+        "practiceQuery": "Algebra"
+      },
+      {
+        "num": 3,
+        "title": "Squares, Cubes & Exponents",
+        "topics": [
+          "Pythagorean Triplets",
+          "Scientific Notation"
+        ],
+        "readingNote": "Laws of exponents and prime factorization for square roots.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 4,
+        "title": "Comparing Quantities & Mensuration",
+        "topics": [
+          "Compound Interest",
+          "Surface Area & Volume"
+        ],
+        "readingNote": "Percentage discounts, GST, and cylinder/cuboid calculations.",
+        "practiceQuery": "Percentage"
+      }
+    ]
+  },
+  {
+    "id": "bk-8-te-apscert",
+    "classNum": 8,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT"
+    ],
+    "subject": "Telugu",
+    "title": "తెలుగు వాచకం (ప్రథమ భాష) — 8వ తరగతి",
+    "medium": "Telugu",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.ap.gov.in",
+    "colors": [
+      "#D97706",
+      "#92400E"
+    ],
+    "icon": "📜",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "ఆంధ్ర వైభవం & తెలుగు కవిత్వం",
+        "topics": [
+          "పద్య భావార్థం",
+          "అలంకారాలు"
+        ],
+        "readingNote": "తెలుగు భాషా సౌందర్యం మరియు ప్రాచీన కవుల ప్రశస్తి.",
+        "practiceQuery": "తెలుగు"
+      },
+      {
+        "num": 2,
+        "title": "తెలుగు సంధులు & సమాసాలు",
+        "topics": [
+          "సవర్ణదీర్ఘ",
+          "గుణ సంధి",
+          "ద్వంద్వ సమాసం"
+        ],
+        "readingNote": "పాఠశాల మరియు TET/DSC పరీక్షలకు కీలక వ్యాకరణ అంశాలు.",
+        "practiceQuery": "సంధి"
+      },
+      {
+        "num": 3,
+        "title": "సమాజ స్పృహ & విలువల కథలు",
+        "topics": [
+          "వ్యాస రచన",
+          "పర్యాయపదాలు"
+        ],
+        "readingNote": "సామాజిక విలువలు మరియు సృజనాత్మక రచనా నైపుణ్యాలు.",
+        "practiceQuery": "తెలుగు"
+      }
+    ]
+  },
+  {
+    "id": "bk-9-sci-ncert",
+    "classNum": 9,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Science",
+    "title": "Science — Class 9 (Physics, Chemistry & Biology)",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#0284C7",
+      "#075985"
+    ],
+    "icon": "⚗️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Matter, Atoms & Molecules",
+        "topics": [
+          "Dalton's Theory",
+          "Mole Concept Basics"
+        ],
+        "readingNote": "Laws of chemical combination and atomic mass units.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 2,
+        "title": "The Fundamental Unit of Life (Cell)",
+        "topics": [
+          "Cell Organelles",
+          "Mitosis Overview"
+        ],
+        "readingNote": "Structure and functions of prokaryotic and eukaryotic cells.",
+        "practiceQuery": "Biology"
+      },
+      {
+        "num": 3,
+        "title": "Motion, Force & Gravitation",
+        "topics": [
+          "Newton's Laws",
+          "Universal Law of Gravitation"
+        ],
+        "readingNote": "Kinematic equations and momentum conservation.",
+        "practiceQuery": "Newton"
+      },
+      {
+        "num": 4,
+        "title": "Work, Energy & Sound Waves",
+        "topics": [
+          "Kinetic Energy",
+          "Wave Frequency & Echo"
+        ],
+        "readingNote": "Energy conservation theorem and sound propagation.",
+        "practiceQuery": "Energy"
+      }
+    ]
+  },
+  {
+    "id": "bk-9-te-tsscert",
+    "classNum": 9,
+    "board": "Telangana SCERT",
+    "boards": [
+      "Telangana SCERT"
+    ],
+    "subject": "Telugu",
+    "title": "నవ వసంతం (ప్రథమ భాష తెలుగు) — 9వ తరగతి",
+    "medium": "Telugu",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.telangana.gov.in",
+    "colors": [
+      "#059669",
+      "#065F46"
+    ],
+    "icon": "✍️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "ధర్మార్జునులు & శతక మధురిమ",
+        "topics": [
+          "శతక పద్యాలు",
+          "ఛందస్సు"
+        ],
+        "readingNote": "నైతిక విలువలు, ఉత్పలమాల & చంపకమాల ఛందస్సు పరిచయం.",
+        "practiceQuery": "తెలుగు"
+      },
+      {
+        "num": 2,
+        "title": "తెలంగాణ పల్లె సంస్కృతి",
+        "topics": [
+          "జానపద సాహిత్యం",
+          "జాతీయాలు"
+        ],
+        "readingNote": "తెలంగాణ గ్రామీణ జీవనం మరియు సామెతల విశ్లేషణ.",
+        "practiceQuery": "తెలుగు"
+      },
+      {
+        "num": 3,
+        "title": "సంపూర్ణ వ్యాకరణ దర్శిని",
+        "topics": [
+          "సంధులు",
+          "ప్రత్యక్ష పరోక్ష కథనాలు"
+        ],
+        "readingNote": "TSPSC, TET మరియు 10వ తరగతి బోర్డు పరీక్షల పునాది వ్యాకరణం.",
+        "practiceQuery": "సంధి"
+      }
+    ]
+  },
+  {
+    "id": "bk-10-soc-apscert",
+    "classNum": 10,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT",
+      "Telangana SCERT"
+    ],
+    "subject": "Social Studies",
+    "title": "Contemporary World & India — Class 10 Social Studies",
+    "medium": "Bilingual (EN / TE)",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.ap.gov.in",
+    "colors": [
+      "#B45309",
+      "#78350F"
+    ],
+    "icon": "🌏",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "India: Relief Features & Rivers",
+        "topics": [
+          "Himalayas & Peninsular Plateau",
+          "Godavari & Krishna Basins"
+        ],
+        "readingNote": "Physiographic divisions essential for Board & APPSC exams.",
+        "practiceQuery": "India"
+      },
+      {
+        "num": 2,
+        "title": "Development, Sectors & Globalization",
+        "topics": [
+          "GDP Indicators",
+          "HDI & Employment"
+        ],
+        "readingNote": "Understanding primary, secondary, and tertiary sectors.",
+        "practiceQuery": "GDP"
+      },
+      {
+        "num": 3,
+        "title": "National Movement & Constitution Making",
+        "topics": [
+          "Quit India",
+          "Constituent Assembly"
+        ],
+        "readingNote": "Preamble ideals, federalism, and Constitutional amendments.",
+        "practiceQuery": "Constitution"
+      },
+      {
+        "num": 4,
+        "title": "Independent India (1947–Present)",
+        "topics": [
+          "Green Revolution",
+          "73rd & 74th Amendments"
+        ],
+        "readingNote": "Post-independence economic planning and local bodies.",
+        "practiceQuery": "Amendment"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-math-ncert",
+    "classNum": 11,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Mathematics",
+    "title": "Mathematics — Class 11 (Sets, Trigonometry & Calculus)",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#6D3DF5",
+      "#4C1D95"
+    ],
+    "icon": "📈",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Sets, Relations & Functions",
+        "topics": [
+          "Venn Diagrams",
+          "Domain & Range"
+        ],
+        "readingNote": "Set notation and function mapping for JEE/EAPCET.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Trigonometric Functions",
+        "topics": [
+          "Radian Measure",
+          "Compound Angle Identities"
+        ],
+        "readingNote": "Identities used heavily in calculus and physics.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 3,
+        "title": "Permutations, Combinations & Binomial Theorem",
+        "topics": [
+          "nCr Properties",
+          "General Term"
+        ],
+        "readingNote": "Counting principles and discrete probability foundations.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 4,
+        "title": "Straight Lines, Conics & Limits",
+        "topics": [
+          "Parabola & Circle",
+          "First-Principle Derivatives"
+        ],
+        "readingNote": "Coordinate geometry and limit laws.",
+        "practiceQuery": "Derivative"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-econ-ncert",
+    "classNum": 11,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Economics",
+    "title": "Indian Economic Development — Class 11",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#0D9488",
+      "#115E59"
+    ],
+    "icon": "📊",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Five-Year Plans & Agricultural Reforms (1950–1990)",
+        "topics": [
+          "Green Revolution",
+          "Industrial Policy 1956"
+        ],
+        "readingNote": "Core economic history tested in UPSC Prelims & Mains.",
+        "practiceQuery": "GDP"
+      },
+      {
+        "num": 2,
+        "title": "Liberalisation, Privatisation & Globalisation (1991)",
+        "topics": [
+          "LPG Reforms",
+          "WTO & Trade"
+        ],
+        "readingNote": "Structural economic shift of 1991.",
+        "practiceQuery": "Economy"
+      },
+      {
+        "num": 3,
+        "title": "Human Capital Formation & Rural Development",
+        "topics": [
+          "Education & Health",
+          "Self-Help Groups"
+        ],
+        "readingNote": "Role of skill development and rural credit.",
+        "practiceQuery": "Economy"
+      },
+      {
+        "num": 4,
+        "title": "Sustainable Development & Environment",
+        "topics": [
+          "Carrying Capacity",
+          "Renewable Transition"
+        ],
+        "readingNote": "Balancing growth with ecological preservation.",
+        "practiceQuery": "Environment"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-chem1-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Chemistry",
+    "title": "Chemistry Part I — Class 12 (Physical & Inorganic)",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#2563EB",
+      "#1E3A8A"
+    ],
+    "icon": "🧪",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Solutions & Colligative Properties",
+        "topics": [
+          "Raoult's Law",
+          "Molarity & Osmotic Pressure"
+        ],
+        "readingNote": "High-yield numerical problems for NEET and JEE.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 2,
+        "title": "Electrochemistry",
+        "topics": [
+          "Nernst Equation",
+          "Conductance & Fuel Cells"
+        ],
+        "readingNote": "Electrode potentials, Faraday's laws, and batteries.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 3,
+        "title": "Chemical Kinetics",
+        "topics": [
+          "Order of Reaction",
+          "Arrhenius Equation"
+        ],
+        "readingNote": "Rate laws and half-life calculations.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 4,
+        "title": "d- & f-Block Elements and Coordination Compounds",
+        "topics": [
+          "Crystal Field Theory",
+          "IUPAC Naming"
+        ],
+        "readingNote": "Transition metal oxidation states and ligands.",
+        "practiceQuery": "Chemistry"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-chem2-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Chemistry",
+    "title": "Chemistry Part II — Class 12 (Organic & Biomolecules)",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#7C3AED",
+      "#4C1D95"
+    ],
+    "icon": "🧬",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Haloalkanes & Haloarenes",
+        "topics": [
+          "SN1 vs SN2 Mechanisms",
+          "Chirality"
+        ],
+        "readingNote": "Stereochemistry and nucleophilic substitution reactions.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 2,
+        "title": "Alcohols, Phenols & Ethers",
+        "topics": [
+          "Acidity of Phenol",
+          "Williamson Synthesis"
+        ],
+        "readingNote": "Named reactions frequently asked in NEET/JEE.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 3,
+        "title": "Aldehydes, Ketones & Carboxylic Acids",
+        "topics": [
+          "Aldol Condensation",
+          "Cannizzaro Reaction"
+        ],
+        "readingNote": "Carbonyl nucleophilic additions and tests.",
+        "practiceQuery": "Chemistry"
+      },
+      {
+        "num": 4,
+        "title": "Amines & Biomolecules",
+        "topics": [
+          "Diazonium Salts",
+          "Proteins & Nucleic Acids"
+        ],
+        "readingNote": "Essential organic conversions and DNA/RNA chemistry.",
+        "practiceQuery": "DNA"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-pol-ncert",
+    "classNum": 12,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Political Science",
+    "title": "Politics in India Since Independence — Class 12",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#BE123C",
+      "#881337"
+    ],
+    "icon": "⚖️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Challenges of Nation Building",
+        "topics": [
+          "Integration of Princely States",
+          "Linguistic Reorganization"
+        ],
+        "readingNote": "Formation of Andhra State and States Reorganisation Commission.",
+        "practiceQuery": "Constitution"
+      },
+      {
+        "num": 2,
+        "title": "Planning, Politics & Foreign Policy",
+        "topics": [
+          "Non-Aligned Movement",
+          "Planned Development"
+        ],
+        "readingNote": "India's early development and diplomatic principles.",
+        "practiceQuery": "Polity"
+      },
+      {
+        "num": 3,
+        "title": "Crisis of Democratic Order & Constitutional Safeguards",
+        "topics": [
+          "Judicial Review",
+          "Basic Structure Doctrine"
+        ],
+        "readingNote": "Parliamentary balance and citizen liberties.",
+        "practiceQuery": "Fundamental Rights"
+      },
+      {
+        "num": 4,
+        "title": "Regional Aspirations & Coalition Politics",
+        "topics": [
+          "Federalism",
+          "73rd Amendment Decentralization"
+        ],
+        "readingNote": "Cooperative federalism in modern India.",
+        "practiceQuery": "Federalism"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-apt-comp",
+    "classNum": 12,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT",
+      "ICSE"
+    ],
+    "subject": "Competitive Exams Foundation",
+    "title": "Competitive Exams Quantitative, Reasoning & GS Companion",
+    "medium": "Bilingual (EN / TE)",
+    "academicYear": "2025-26",
+    "chapterCount": "4 Featured Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://upsc.gov.in",
+    "colors": [
+      "#059669",
+      "#064E3B"
+    ],
+    "icon": "🏆",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Quantitative Aptitude Core Formulas",
+        "topics": [
+          "Percentages",
+          "Time-Speed-Distance",
+          "Profit & Loss"
+        ],
+        "readingNote": "High-speed problem solving for SSC CGL, Banking, and RRB.",
+        "practiceQuery": "Percentage"
+      },
+      {
+        "num": 2,
+        "title": "Logical Reasoning & Number Series",
+        "topics": [
+          "Series Patterns",
+          "Syllogisms & Coding-Decoding"
+        ],
+        "readingNote": "Structured analytical techniques for CSAT, Police, and Bank PO.",
+        "practiceQuery": "Reasoning"
+      },
+      {
+        "num": 3,
+        "title": "Indian Polity, Economy & Budget Basics",
+        "topics": [
+          "Writs & Amendments",
+          "RBI Policy & Deficits"
+        ],
+        "readingNote": "High-weightage GS handbook for UPSC, APPSC, and TSPSC.",
+        "practiceQuery": "Fiscal Deficit"
+      },
+      {
+        "num": 4,
+        "title": "General Science & Current Tech Capsule",
+        "topics": [
+          "ISRO Missions",
+          "Vitamins & Everyday Physics"
+        ],
+        "readingNote": "Quick revision notes for all national and state competitive exams.",
+        "practiceQuery": "Vitamin"
+      }
+    ]
+  },
+  {
+    "id": "bk-3-te-apscert",
+    "classNum": 3,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT"
+    ],
+    "subject": "Telugu",
+    "title": "తెలుగు తోట — 3వ తరగతి (AP SCERT)",
+    "medium": "Telugu",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.ap.gov.in",
+    "colors": [
+      "#059669",
+      "#065F46"
+    ],
+    "icon": "📘",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "3వ తరగతి గద్యం & పద్య సౌరభం",
+        "topics": [
+          "భావార్థం",
+          "కవి పరిచయం"
+        ],
+        "readingNote": "తెలుగు సాహిత్య అవగాహన మరియు పఠన నైపుణ్యాలు.",
+        "practiceQuery": "Telugu"
+      },
+      {
+        "num": 2,
+        "title": "3వ తరగతి తెలుగు వ్యాకరణం",
+        "topics": [
+          "అచ్చులు, హల్లులు & గుణింతాలు",
+          "వచనాలు & పర్యాయపదాలు"
+        ],
+        "readingNote": "పాఠశాల మరియు TET/DSC పరీక్షలకు కీలక వ్యాకరణ అంశాలు.",
+        "practiceQuery": "Telugu"
+      },
+      {
+        "num": 3,
+        "title": "3వ తరగతి సృజనాత్మక రచన",
+        "topics": [
+          "లేఖా రచన",
+          "సామెతలు & జాతీయాలు"
+        ],
+        "readingNote": "నిత్యజీవితంలో చక్కని తెలుగు భాషా ప్రయోగం.",
+        "practiceQuery": "Telugu"
+      }
+    ]
+  },
+  {
+    "id": "bk-4-math-icse",
+    "classNum": 4,
+    "board": "ICSE",
+    "boards": [
+      "ICSE"
+    ],
+    "subject": "Mathematics",
+    "title": "Primary Foundation Mathematics — Class 4 (ICSE)",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://cisce.org",
+    "colors": [
+      "#2563EB",
+      "#1E3A8A"
+    ],
+    "icon": "📐",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Number Systems & Arithmetic Core (Class 4)",
+        "topics": [
+          "Place Value & Fractions",
+          "Operations & Patterns"
+        ],
+        "readingNote": "Builds speed and algebraic thinking step-by-step.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 2,
+        "title": "Algebra, Equations & Functions (Class 4)",
+        "topics": [
+          "Linear & Quadratic Equations",
+          "Word Problems"
+        ],
+        "readingNote": "Translating quantitative scenarios into algebraic models.",
+        "practiceQuery": "Mathematics"
+      },
+      {
+        "num": 3,
+        "title": "Geometry, Mensuration & Data (Class 4)",
+        "topics": [
+          "Triangles, Angles & Perimeter",
+          "Statistics & Probability"
+        ],
+        "readingNote": "Visual proofs and competitive quantitative aptitude foundations.",
+        "practiceQuery": "Mathematics"
+      }
+    ]
+  },
+  {
+    "id": "bk-5-evs-apscert",
+    "classNum": 5,
+    "board": "Andhra Pradesh SCERT",
+    "boards": [
+      "Andhra Pradesh SCERT",
+      "Telangana SCERT"
+    ],
+    "subject": "Environmental Studies",
+    "title": "We & Our Environment — Class 5 EVS (Bilingual)",
+    "medium": "Bilingual (EN / TE)",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.ap.gov.in",
+    "colors": [
+      "#0D9488",
+      "#115E59"
+    ],
+    "icon": "🌿",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Family, Neighbourhood & Living World (Class 5)",
+        "topics": [
+          "Five Sense Organs",
+          "Plants & Animals"
+        ],
+        "readingNote": "Connecting everyday surroundings to scientific curiosity.",
+        "practiceQuery": "EVS"
+      },
+      {
+        "num": 2,
+        "title": "Food, Water & Shelter (Class 5)",
+        "topics": [
+          "Balanced Food",
+          "Water Conservation"
+        ],
+        "readingNote": "Nutrition, safe drinking water, and healthy living habits.",
+        "practiceQuery": "Water"
+      },
+      {
+        "num": 3,
+        "title": "Maps, Directions & Clean Earth (Class 5)",
+        "topics": [
+          "Cardinal Directions",
+          "Renewable Habits"
+        ],
+        "readingNote": "Protecting ecosystems and basic map orientation.",
+        "practiceQuery": "Environment"
+      }
+    ]
+  },
+  {
+    "id": "bk-6-cs-cbse",
+    "classNum": 6,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "ICSE"
+    ],
+    "subject": "Computer Science",
+    "title": "Coding, Logic & Digital Citizenship — Class 6",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://cbseacademic.nic.in",
+    "colors": [
+      "#7C3AED",
+      "#4C1D95"
+    ],
+    "icon": "💻",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Programming & Algorithmic Logic (Class 6)",
+        "topics": [
+          "Variables, Loops & Functions",
+          "Arrays & Strings"
+        ],
+        "readingNote": "Structured computational thinking and problem decomposition.",
+        "practiceQuery": "Computer"
+      },
+      {
+        "num": 2,
+        "title": "Databases (SQL) & Web Basics (Class 6)",
+        "topics": [
+          "SELECT, WHERE & JOIN",
+          "HTML5 & Networking"
+        ],
+        "readingNote": "Relational data modeling and internet protocols.",
+        "practiceQuery": "SQL"
+      },
+      {
+        "num": 3,
+        "title": "Data Structures & Cyber Hygiene (Class 6)",
+        "topics": [
+          "Stacks, Queues & Binary Search",
+          "Digital Safety"
+        ],
+        "readingNote": "Core data structures and ethical computing.",
+        "practiceQuery": "Computer"
+      }
+    ]
+  },
+  {
+    "id": "bk-7-eng-cbse",
+    "classNum": 7,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT"
+    ],
+    "subject": "English",
+    "title": "Honeycomb & An Alien Hand — Class 7 English",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#D97706",
+      "#92400E"
+    ],
+    "icon": "🔤",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 7 Prose & Reading Comprehension",
+        "topics": [
+          "Vocabulary in Context",
+          "Main Idea & Inference"
+        ],
+        "readingNote": "Develops active reading speed and comprehension skills.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 2,
+        "title": "Class 7 Grammar Foundations",
+        "topics": [
+          "Tenses & Agreement",
+          "Active-Passive & Modals"
+        ],
+        "readingNote": "Core grammatical accuracy for exams and communication.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 3,
+        "title": "Class 7 Poetry & Guided Writing",
+        "topics": [
+          "Letter & Paragraph Writing",
+          "Synonyms & Antonyms"
+        ],
+        "readingNote": "Structured written expression and poetic devices.",
+        "practiceQuery": "English"
+      }
+    ]
+  },
+  {
+    "id": "bk-8-soc-tsscert",
+    "classNum": 8,
+    "board": "Telangana SCERT",
+    "boards": [
+      "Telangana SCERT",
+      "Andhra Pradesh SCERT"
+    ],
+    "subject": "Social Studies",
+    "title": "Social Studies Class 8 — సాంఘిక శాస్త్రం (TS SCERT)",
+    "medium": "Bilingual (EN / TE)",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://scert.telangana.gov.in",
+    "colors": [
+      "#047857",
+      "#064E3B"
+    ],
+    "icon": "🗺️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Historical Heritage & Governance (Class 8)",
+        "topics": [
+          "Indus Valley, Ashoka & 1857",
+          "Indian Constitution & Rights"
+        ],
+        "readingNote": "Connects heritage milestones to democratic values.",
+        "practiceQuery": "History"
+      },
+      {
+        "num": 2,
+        "title": "Indian Geography, Climate & Rivers (Class 8)",
+        "topics": [
+          "Tropic of Cancer & IST",
+          "Monsoon & Godavari-Krishna"
+        ],
+        "readingNote": "Physical features and resource mapping across India.",
+        "practiceQuery": "Geography"
+      },
+      {
+        "num": 3,
+        "title": "Civic Institutions & Local Bodies (Class 8)",
+        "topics": [
+          "Article 32 Writs",
+          "73rd & 74th Amendments"
+        ],
+        "readingNote": "Parliamentary democracy and grassroots Panchayati Raj.",
+        "practiceQuery": "Political Science"
+      }
+    ]
+  },
+  {
+    "id": "bk-9-eng-icse",
+    "classNum": 9,
+    "board": "ICSE",
+    "boards": [
+      "ICSE"
+    ],
+    "subject": "English",
+    "title": "ICSE Literature & Total English — Class 9",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://cisce.org",
+    "colors": [
+      "#1D4ED8",
+      "#1E3A8A"
+    ],
+    "icon": "✍️",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 9 Prose & Reading Comprehension",
+        "topics": [
+          "Vocabulary in Context",
+          "Main Idea & Inference"
+        ],
+        "readingNote": "Develops active reading speed and comprehension skills.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 2,
+        "title": "Class 9 Grammar Foundations",
+        "topics": [
+          "Tenses & Agreement",
+          "Active-Passive & Modals"
+        ],
+        "readingNote": "Core grammatical accuracy for exams and communication.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 3,
+        "title": "Class 9 Poetry & Guided Writing",
+        "topics": [
+          "Letter & Paragraph Writing",
+          "Synonyms & Antonyms"
+        ],
+        "readingNote": "Structured written expression and poetic devices.",
+        "practiceQuery": "English"
+      }
+    ]
+  },
+  {
+    "id": "bk-10-hi-cbse",
+    "classNum": 10,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT"
+    ],
+    "subject": "Hindi",
+    "title": "Kshitij & Kritika Part II — Class 10 Hindi",
+    "medium": "Hindi",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#EA580C",
+      "#9A3412"
+    ],
+    "icon": "📕",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 10 Hindi Varna, Matra & Gadya",
+        "topics": [
+          "Varnamala & Matrayein",
+          "Kahani Pathan"
+        ],
+        "readingNote": "Foundational Hindi reading and pronunciation.",
+        "practiceQuery": "Hindi"
+      },
+      {
+        "num": 2,
+        "title": "Class 10 Vyakaran & Rachna",
+        "topics": [
+          "Sangya, Sarvanam & Visheshan",
+          "Vilom & Paryayvachi"
+        ],
+        "readingNote": "Grammar accuracy for school and competitive Hindi.",
+        "practiceQuery": "Hindi"
+      },
+      {
+        "num": 3,
+        "title": "Class 10 Kavita & Patra Lekhan",
+        "topics": [
+          "Prashnottar",
+          "Anuchhed Lekhan"
+        ],
+        "readingNote": "Comprehension and creative Hindi writing.",
+        "practiceQuery": "Hindi"
+      }
+    ]
+  },
+  {
+    "id": "bk-11-bio-ncert",
+    "classNum": 11,
+    "board": "NCERT",
+    "boards": [
+      "NCERT",
+      "CBSE"
+    ],
+    "subject": "Biology",
+    "title": "Biology — Class 11 (Plant & Human Physiology)",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#10B981",
+      "#065F46"
+    ],
+    "icon": "🧬",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Cellular Organization & Classification (Class 11)",
+        "topics": [
+          "Cell Organelles & ATP",
+          "Five-Kingdom System"
+        ],
+        "readingNote": "Microscopic cell machinery and biodiversity.",
+        "practiceQuery": "Biology"
+      },
+      {
+        "num": 2,
+        "title": "Plant & Human Physiology (Class 11)",
+        "topics": [
+          "Photosynthesis & Xylem",
+          "Nephron, Heart & Neuron"
+        ],
+        "readingNote": "Vital life processes and transport mechanisms.",
+        "practiceQuery": "Biology"
+      },
+      {
+        "num": 3,
+        "title": "Genetics, DNA & Biotechnology (Class 11)",
+        "topics": [
+          "Chargaff's Rule & AUG Start Codon",
+          "PCR & Mitosis/Meiosis"
+        ],
+        "readingNote": "Molecular basis of inheritance for NEET/EAPCET.",
+        "practiceQuery": "Biology"
+      }
+    ]
+  },
+  {
+    "id": "bk-12-eng-cbse",
+    "classNum": 12,
+    "board": "CBSE",
+    "boards": [
+      "CBSE",
+      "NCERT"
+    ],
+    "subject": "English",
+    "title": "Flamingo & Vistas — Class 12 Core English",
+    "medium": "English",
+    "academicYear": "2025-26",
+    "chapterCount": "3 Core Units",
+    "verificationStatus": "verified",
+    "authorizedPdfUrl": null,
+    "officialPortalUrl": "https://ncert.nic.in/textbook.php",
+    "colors": [
+      "#6D3DF5",
+      "#3B1E8A"
+    ],
+    "icon": "📖",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Class 12 Prose & Reading Comprehension",
+        "topics": [
+          "Vocabulary in Context",
+          "Main Idea & Inference"
+        ],
+        "readingNote": "Develops active reading speed and comprehension skills.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 2,
+        "title": "Class 12 Grammar Foundations",
+        "topics": [
+          "Tenses & Agreement",
+          "Active-Passive & Modals"
+        ],
+        "readingNote": "Core grammatical accuracy for exams and communication.",
+        "practiceQuery": "English"
+      },
+      {
+        "num": 3,
+        "title": "Class 12 Poetry & Guided Writing",
+        "topics": [
+          "Letter & Paragraph Writing",
+          "Synonyms & Antonyms"
+        ],
+        "readingNote": "Structured written expression and poetic devices.",
+        "practiceQuery": "English"
+      }
+    ]
+  }
+]

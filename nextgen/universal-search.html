@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Universal 9-Domain Search</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/nextgen.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/nextgen/nextgen-core.js"></script>
+  <script defer src="../js/nextgen/universal-search.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+
+          <section class="card">
+            <h1 class="page-title">Universal Search Across All 9 Knowledge Domains</h1>
+            <p class="card-muted" style="margin:4px 0 12px;">Search Books, Subjects, Chapters, Topics, Questions, Exams, Careers, Skills, and Learning Resources with highlighted results.</p>
+            <form id="us-form" class="hero-search-wrap" style="max-width:680px;margin-bottom:12px;">
+              <span aria-hidden="true">🔍</span>
+              <input id="us-q" type="search" placeholder="Type any keyword (e.g., Ohm's Law, Quadratic, UPSC, Python, Article 32)...">
+              <button type="submit" class="btn btn-secondary" style="border-radius:999px;">Search →</button>
+            </form>
+            <div id="us-cats" class="nc-subject-chips"></div>
+            <div id="us-hist" style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;"></div>
+          </section>
+
+          <div id="us-results" style="display:flex;flex-direction:column;gap:12px;"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.nextgen.ready(function () {
+        var NG = CP.nextgen;
+
+        var activeCat = 'All';
+        var inp = document.getElementById('us-q');
+        inp.value = CP.router.getParam('q', '');
+
+        function renderCats() {
+          document.getElementById('us-cats').innerHTML = NG.search.CATEGORIES.map(function (c) {
+            return '<button type="button" class="cm-pill' + (activeCat === c ? ' active' : '') + '" data-cat="' + NG.esc(c) + '">' + NG.esc(c) + '</button>';
+          }).join('');
+          document.querySelectorAll('#us-cats .cm-pill').forEach(function (b) {
+            b.addEventListener('click', function () { activeCat = b.getAttribute('data-cat'); run(); });
+          });
+        }
+
+        function renderHist() {
+          var hist = NG.search.getHistory();
+          document.getElementById('us-hist').innerHTML = hist.length
+            ? '<span style="font-size:0.78rem;color:var(--cp-text-500);">Recent:</span>' + hist.map(function (h) {
+                return '<button type="button" class="nc-pill us-h" data-h="' + NG.esc(h) + '">🕒 ' + NG.esc(h) + '</button>';
+              }).join('')
+            : '';
+          document.querySelectorAll('.us-h').forEach(function (b) {
+            b.addEventListener('click', function () { inp.value = b.getAttribute('data-h'); run(); });
+          });
+        }
+
+        function run() {
+          renderCats();
+          renderHist();
+          var q = inp.value.trim();
+          var out = document.getElementById('us-results');
+          if (!q) {
+            out.innerHTML = '<div class="empty-state"><h3>Start typing to search across all 9 domains</h3><p>Or use <code>Ctrl + K</code> from any page for instant autocomplete.</p></div>';
+            return;
+          }
+          NG.search.runQuery(q, activeCat).then(function (hits) {
+            if (!hits.length) {
+              out.innerHTML = '<div class="empty-state"><h3>No matches for "' + NG.esc(q) + '"</h3><p>Try another keyword or switch category to All.</p></div>';
+              return;
+            }
+            out.innerHTML = '<section class="card"><h2 class="card-title">' + hits.length + ' Result(s) for "' + NG.esc(q) + '"</h2><div style="display:flex;flex-direction:column;gap:8px;margin-top:10px;">' +
+              hits.slice(0, 40).map(function (h) {
+                return (
+                  '<a class="quick-link-row" href="' + CP.router.url(h.href) + '">' +
+                  '  <span class="badge badge-purple">' + NG.esc(h.cat) + '</span>' +
+                  '  <span style="flex:1;">' + NG.search.highlightMatch(h.title, q) + '<div class="card-muted" style="font-size:0.78rem;">' + NG.search.highlightMatch(h.sub, q) + '</div></span>' +
+                  '  <span>Open →</span>' +
+                  '</a>'
+                );
+              }).join('') +
+              '</div></section>';
+          });
+        }
+
+        document.getElementById('us-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          NG.search.pushHistory(inp.value);
+          run();
+        });
+        inp.addEventListener('input', run);
+        run();
+      });
+    });
+  </script>
+</body>
+</html>

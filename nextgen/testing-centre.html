@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Knowledge Testing Centre (GK, Reasoning, Quant, Verbal &amp; Negative Marking)</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/exam.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/nextgen.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/nextgen/nextgen-core.js"></script>
+  <script defer src="../js/nextgen/universal-search.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Knowledge Testing Centre &amp; Aptitude Arena</h1>
+              <p class="page-subtitle">General Knowledge, Logical Reasoning, Quantitative Aptitude, Verbal Ability, Negative Marking Configurator &amp; Practice Modules.</p>
+            </div>
+          </div>
+          <div id="ng-test-root" style="display:flex;flex-direction:column;gap:16px;"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.nextgen.ready(function () {
+        var NG = CP.nextgen;
+
+        var cat = 'All';
+        var diff = 'All';
+        var negPenalty = 0.25;
+        var answers = {};
+        var submitted = false;
+        var secLeft = 600;
+        var timerId = null;
+
+        function startTimer() {
+          if (timerId) clearInterval(timerId);
+          secLeft = 600;
+          timerId = setInterval(function () {
+            secLeft -= 1;
+            var el = document.getElementById('tc-clock');
+            if (el) el.textContent = String(Math.floor(secLeft / 60)).padStart(2, '0') + ':' + String(secLeft % 60).padStart(2, '0');
+            if (secLeft <= 0) { clearInterval(timerId); submitted = true; render(); }
+          }, 1000);
+        }
+
+        function render() {
+          var pool = NG.getData().aptitude.filter(function (q) {
+            if (cat !== 'All' && q.category !== cat) return false;
+            if (diff !== 'All' && q.difficulty !== diff) return false;
+            return true;
+          });
+          var esc = NG.esc;
+          var ok = 0, bad = 0;
+          if (submitted) {
+            pool.forEach(function (q) {
+              if (!answers[q.id]) return;
+              if (answers[q.id] === q.ans) ok += 1;
+              else bad += 1;
+            });
+          }
+          var netScore = (ok - bad * negPenalty).toFixed(2);
+
+          document.getElementById('ng-test-root').innerHTML =
+            '<section class="nc-filter-panel">' +
+            '  <select id="tc-cat" class="form-control"><option value="All">All Aptitude Categories</option><option value="General Knowledge">General Knowledge</option><option value="Logical Reasoning">Logical Reasoning</option><option value="Quantitative Aptitude">Quantitative Aptitude</option><option value="Verbal Ability">Verbal Ability</option><option value="Science Challenge">Science Challenge</option><option value="Mathematics Challenge">Mathematics Challenge</option></select>' +
+            '  <select id="tc-diff" class="form-control"><option value="All">All Difficulties</option><option value="Easy">Easy</option><option value="Medium">Medium</option><option value="Hard">Hard</option></select>' +
+            '  <select id="tc-neg" class="form-control"><option value="0"' + (negPenalty === 0 ? ' selected' : '') + '>No Negative Marking (0)</option><option value="0.25"' + (negPenalty === 0.25 ? ' selected' : '') + '>-0.25 Negative Marking</option><option value="0.33"' + (negPenalty === 0.33 ? ' selected' : '') + '>-0.33 Negative Marking</option><option value="0.5"' + (negPenalty === 0.5 ? ' selected' : '') + '>-0.50 Negative Marking</option></select>' +
+            '  <span id="tc-clock" class="timer-pill">⏱ ' + String(Math.floor(secLeft / 60)).padStart(2, '0') + ':' + String(secLeft % 60).padStart(2, '0') + '</span>' +
+            '</section>' +
+
+            (submitted
+              ? '<section class="card"><div class="nc-stat-row">' +
+                '<div class="nc-stat-card"><strong>' + netScore + ' / ' + pool.length + '</strong><span>Net Score (Penalty -' + negPenalty + ')</span></div>' +
+                '<div class="nc-stat-card"><strong>' + ok + ' / ' + bad + '</strong><span>Correct / Incorrect</span></div>' +
+                '<div class="nc-stat-card"><strong>' + (ok + bad ? Math.round((ok / (ok + bad)) * 100) : 0) + '%</strong><span>Accuracy</span></div>' +
+                '</div></section>'
+              : '') +
+
+            '<section style="display:flex;flex-direction:column;gap:14px;">' +
+            pool.map(function (q, idx) {
+              var picked = answers[q.id];
+              return (
+                '<article class="nc-q-card">' +
+                '  <div class="nc-q-meta"><span class="badge badge-navy">Q' + (idx + 1) + '</span><span class="badge badge-purple">' + esc(q.category) + '</span><span class="badge badge-gold">' + esc(q.difficulty) + '</span></div>' +
+                '  <strong>' + esc(q.q) + '</strong>' +
+                '  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;">' +
+                q.options.map(function (opt) {
+                  var cls = 'nc-opt-btn';
+                  if (submitted) {
+                    if (opt === q.ans) cls += ' correct';
+                    else if (opt === picked) cls += ' wrong';
+                  } else if (opt === picked) cls += ' selected';
+                  return '<button type="button" class="' + cls + ' tc-opt" data-qid="' + esc(q.id) + '" data-opt="' + esc(opt) + '">' + esc(opt) + '</button>';
+                }).join('') +
+                '  </div>' +
+                (submitted ? '<div class="notice-banner ' + (picked === q.ans ? 'success' : 'info') + '"><strong>Answer: ' + esc(q.ans) + '</strong> — ' + esc(q.exp) + '</div>' : '') +
+                '</article>'
+              );
+            }).join('') +
+            '</section>' +
+
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+            '  <button type="button" id="tc-submit" class="btn btn-secondary">Submit Examination</button>' +
+            '  <button type="button" id="tc-reset" class="btn btn-outline">Reset &amp; Restart Timer</button>' +
+            '</div>';
+
+          document.getElementById('tc-cat').value = cat;
+          document.getElementById('tc-diff').value = diff;
+          document.getElementById('tc-cat').addEventListener('change', function (e) { cat = e.target.value; answers = {}; submitted = false; render(); });
+          document.getElementById('tc-diff').addEventListener('change', function (e) { diff = e.target.value; answers = {}; submitted = false; render(); });
+          document.getElementById('tc-neg').addEventListener('change', function (e) { negPenalty = Number(e.target.value); render(); });
+          document.querySelectorAll('.tc-opt').forEach(function (b) {
+            b.addEventListener('click', function () {
+              if (submitted) return;
+              answers[b.getAttribute('data-qid')] = b.getAttribute('data-opt');
+              render();
+            });
+          });
+          document.getElementById('tc-submit').addEventListener('click', function () {
+            clearInterval(timerId);
+            submitted = true;
+            pool.forEach(function (q) {
+              if (answers[q.id]) {
+                CP.storage.recordAttempt({ questionId: q.id, topicId: q.category, isCorrect: answers[q.id] === q.ans, selectedIndex: 0, mode: 'testing-centre' });
+              }
+            });
+            render();
+          });
+          document.getElementById('tc-reset').addEventListener('click', function () {
+            answers = {}; submitted = false; startTimer(); render();
+          });
+        }
+
+        startTimer();
+        render();
+      });
+    });
+  </script>
+</body>
+</html>

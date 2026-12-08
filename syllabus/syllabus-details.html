@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Syllabus Details &amp; Interactive Topic Tree</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/syllabus.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/syllabus/syllabusManager.js"></script>
+  <script defer src="../js/syllabus/boardManager.js"></script>
+  <script defer src="../js/syllabus/courseManager.js"></script>
+  <script defer src="../js/syllabus/subjectManager.js"></script>
+  <script defer src="../js/syllabus/chapterManager.js"></script>
+  <script defer src="../js/syllabus/topicManager.js"></script>
+  <script defer src="../js/syllabus/syllabusProgress.js"></script>
+  <script defer src="../js/syllabus/syllabusBookmarks.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div id="sy-detail-root" style="display:flex;flex-direction:column;gap:16px;"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.syllabus.ready(function () {
+        var SY = CP.syllabus;
+
+        var subId = CP.router.getParam('subjectId', '');
+        var courseId = CP.router.getParam('courseId', '');
+        var targetSubs = [];
+        var headerTitle = 'Syllabus Details';
+        var headerSub = '';
+        var practicalNote = '';
+
+        if (subId) {
+          var s = SY.subjects.getById(subId);
+          if (s) { targetSubs = [s]; headerTitle = s.name; }
+        } else if (courseId) {
+          var c = SY.courses.getById(courseId);
+          if (c) {
+            headerTitle = c.name;
+            headerSub = c.duration;
+            practicalNote = c.practicals || '';
+            targetSubs = SY.subjects.filter({ courseId: c.id });
+          }
+        }
+        if (!subId && !courseId) {
+          targetSubs = SY.subjects.getAll().slice(0, 3);
+        }
+
+        SY.progress.recordRecent(headerTitle, 'syllabus-details.html' + global.location.search);
+
+        function render() {
+          var noteKey = subId || courseId || 'general';
+          var noteTxt = SY.progress.getNote(noteKey);
+
+          document.getElementById('sy-detail-root').innerHTML =
+            '<section class="card">' +
+            '  <div class="section-head">' +
+            '    <div><h1 class="page-title">' + SY.esc(headerTitle) + '</h1>' +
+            (headerSub ? '<p class="card-muted" style="margin:0;">Duration: ' + SY.esc(headerSub) + ' • Practicals: ' + SY.esc(practicalNote) + '</p>' : '') +
+            '    </div>' +
+            '    <div style="display:flex;gap:8px;flex-wrap:wrap;" class="no-print">' +
+            '      <button type="button" onclick="window.print()" class="btn btn-sm btn-outline">🖨️ Print Syllabus</button>' +
+            '      <button type="button" id="sd-plan-btn" class="btn btn-sm btn-secondary">+ Schedule in Study Planner</button>' +
+            '    </div>' +
+            '  </div>' +
+            '</section>' +
+
+            (targetSubs.length
+              ? targetSubs.map(function (s) {
+                  var chs = SY.chapters.getBySubject(s.id);
+                  var brd = SY.boards.getById(s.boardId);
+                  return (
+                    '<section class="card">' +
+                    '  <div class="card-header"><div><span class="badge badge-purple">' + (brd ? SY.esc(brd.short) : 'Authority') + '</span> <span class="badge ' + (s.verificationStatus === 'verified' ? 'nc-badge-official' : 'nc-badge-pending') + '">' + SY.esc(s.verificationStatus) + '</span><h2 class="card-title" style="margin-top:6px;">' + SY.esc(s.name) + '</h2></div>' +
+                    '    <div style="display:flex;gap:6px;flex-wrap:wrap;" class="no-print">' +
+                    '      <a class="btn btn-sm btn-outline" href="index.html#sy-books-section">📖 Textbook Library</a>' +
+                    '      <a class="btn btn-sm btn-outline" href="../pages/question-bank.html?q=' + encodeURIComponent(s.practiceTag || '') + '">❓ Question Bank</a>' +
+                    '    </div>' +
+                    '  </div>' +
+                    (chs.length
+                      ? '<div style="display:flex;flex-direction:column;gap:12px;margin-top:10px;">' + chs.map(function (ch) {
+                          var tps = SY.topics.getByChapter(ch.id);
+                          return (
+                            '<div class="sy-tree-item' + (ch.verificationStatus === 'pending' ? ' is-pending' : '') + '">' +
+                            '  <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;"><strong>Unit ' + ch.unitNumber + ': ' + SY.esc(ch.title) + '</strong><span class="badge ' + (ch.verificationStatus === 'verified' ? 'nc-badge-official' : 'nc-badge-pending') + '">' + SY.esc(ch.verificationStatus) + '</span></div>' +
+                            '  <p class="card-muted" style="font-size:0.82rem;margin:4px 0 8px;">Objective: ' + SY.esc(ch.objectives) + '</p>' +
+                            (tps.length
+                              ? tps.map(function (tp) {
+                                  var done = SY.progress.isCompleted(tp.id);
+                                  var rev = SY.progress.isRevision(tp.id);
+                                  return (
+                                    '<div class="nc-topic-box" style="margin-top:8px;">' +
+                                    '  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">' +
+                                    '    <strong>' + (done ? '✅ ' : '') + SY.esc(tp.title) + '</strong>' +
+                                    '    <div style="display:flex;gap:6px;flex-wrap:wrap;" class="no-print">' +
+                                    '      <button type="button" class="btn btn-sm ' + (done ? 'btn-secondary' : 'btn-outline') + ' sy-done-btn" data-tid="' + SY.esc(tp.id) + '">' + (done ? 'Completed ✓' : 'Mark Complete') + '</button>' +
+                                    '      <button type="button" class="btn btn-sm ' + (rev ? 'btn-gold' : 'btn-outline') + ' sy-rev-btn" data-tid="' + SY.esc(tp.id) + '">' + (rev ? '⭐ In Revision' : 'Mark Revision') + '</button>' +
+                                    '      <a class="btn btn-sm btn-outline" href="../pages/practice.html">Practice MCQs →</a>' +
+                                    '    </div>' +
+                                    '  </div>' +
+                                    '  <div class="card-muted" style="font-size:0.8rem;margin-top:4px;">Subtopics: ' + SY.esc((tp.subtopics || []).join(' • ')) + '</div>' +
+                                    '  <div style="font-size:0.82rem;margin-top:4px;">Concepts: ' + SY.esc(tp.concepts) + '</div>' +
+                                    '</div>'
+                                  );
+                                }).join('')
+                              : '<span class="badge nc-badge-pending">Topics pending detailed breakdown</span>') +
+                            '</div>'
+                          );
+                        }).join('') + '</div>'
+                      : '<div class="notice-banner info">Unit/chapter syllabus mapping pending detailed ingestion — connect or add verified chapters in Syllabus Admin.</div>') +
+                    '</section>'
+                  );
+                }).join('')
+              : '<div class="empty-state"><h3>Course Syllabus Pending Detailed Breakdown</h3><p>Use Admin Syllabus Manager to add semester units and chapters for this university/board.</p><a class="btn btn-secondary" href="admin-syllabus.html">Open Syllabus Admin</a></div>') +
+
+            '<section class="card no-print">' +
+            '  <h2 class="card-title">Personal Study Notes for This Syllabus</h2>' +
+            '  <textarea id="sd-note" rows="3" class="form-control" style="margin:8px 0;" placeholder="Write university syllabus codes, textbook editions, or exam focus notes...">' + SY.esc(noteTxt) + '</textarea>' +
+            '  <button type="button" id="sd-save-note" class="btn btn-sm btn-secondary">Save Note</button>' +
+            '</section>';
+
+          document.getElementById('sd-plan-btn').addEventListener('click', function () {
+            SY.progress.scheduleRevision(headerTitle);
+          });
+          document.getElementById('sd-save-note').addEventListener('click', function () {
+            SY.progress.saveNote(noteKey, document.getElementById('sd-note').value);
+            CP.ui.toast('Syllabus note saved!', 'success');
+          });
+          document.querySelectorAll('.sy-done-btn').forEach(function (b) {
+            b.addEventListener('click', function () { SY.progress.toggleCompleted(b.getAttribute('data-tid')); render(); });
+          });
+          document.querySelectorAll('.sy-rev-btn').forEach(function (b) {
+            b.addEventListener('click', function () { SY.progress.toggleRevision(b.getAttribute('data-tid')); render(); });
+          });
+        }
+        render();
+      });
+    });
+  </script>
+</body>
+</html>

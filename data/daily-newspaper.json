@@ -1,0 +1,723 @@
+{
+  "isSampleDemo": true,
+  "demoNotice": {
+    "en": "Sample Demo Newspaper & Current Affairs Digest — For live daily news, connect an external editorial/RSS API via CP.newspaper.apiAdapter.",
+    "te": "నమూనా డెమో వార్తాపత్రిక & కరెంట్ అఫైర్స్ — లైవ్ వార్తల కోసం CP.newspaper.apiAdapter ద్వారా API ని అనుసంధానించవచ్చు."
+  },
+  "newspapers": [
+    {
+      "id": "NP-AP-EENADU",
+      "region": "andhra-pradesh",
+      "name": { "en": "Eenadu", "te": "ఈనాడు" },
+      "language": "Telugu",
+      "editions": "Amaravati, Vijayawada, Visakhapatnam, Tirupati, Kurnool",
+      "focus": ["APPSC", "AP DSC / TET", "AP Current Affairs"],
+      "description": { "en": "Leading Telugu daily covering Andhra Pradesh governance, districts, agriculture, and APPSC Pratibha exam supplements.", "te": "ఆంధ్రప్రదేశ్ పాలన, జిల్లాలు, వ్యవసాయం మరియు APPSC ప్రతిభ పోటీ పరీక్షల సమాచారాన్ని అందించే ప్రముఖ తెలుగు దినపత్రిక." },
+      "portalUrl": "https://www.eenadu.net",
+      "epaperUrl": "https://epaper.eenadu.net"
+    },
+    {
+      "id": "NP-AP-SAKSHI",
+      "region": "andhra-pradesh",
+      "name": { "en": "Sakshi", "te": "సాక్షి" },
+      "language": "Telugu",
+      "editions": "All 26 Districts of Andhra Pradesh",
+      "focus": ["APPSC", "Sakshi Education", "State Policies"],
+      "description": { "en": "Telugu daily with district editions and dedicated competitive exam study pages for APPSC & Police exams.", "te": "ఆంధ్రప్రదేశ్ 26 జిల్లాల ఎడిషన్లు మరియు APPSC/పోలీస్ పరీక్షల ప్రత్యేక విద్యా పేజీలను అందించే తెలుగు దినపత్రిక." },
+      "portalUrl": "https://www.sakshi.com",
+      "epaperUrl": "https://epaper.sakshi.com"
+    },
+    {
+      "id": "NP-AP-ANDHRAJYOTHY",
+      "region": "andhra-pradesh",
+      "name": { "en": "Andhra Jyothy", "te": "ఆంధ్రజ్యోతి" },
+      "language": "Telugu",
+      "editions": "Vijayawada, Visakhapatnam, Guntur, Tirupati, Rajamahendravaram",
+      "focus": ["AP Polity", "Regional News", "APPSC"],
+      "description": { "en": "Widely read Telugu newspaper covering AP legislative affairs, local administration, and editorial analysis.", "te": "ఆంధ్రప్రదేశ్ శాసనసభ, స్థానిక పాలన మరియు సంపాదకీయ విశ్లేషణలను అందించే తెలుగు దినపత్రిక." },
+      "portalUrl": "https://www.andhrajyothy.com",
+      "epaperUrl": "https://epaper.andhrajyothy.com"
+    },
+    {
+      "id": "NP-AP-HANS",
+      "region": "andhra-pradesh",
+      "name": { "en": "The Hans India (AP Edition)", "te": "ది హన్స్ ఇండియా (AP ఎడిషన్)" },
+      "language": "English",
+      "editions": "Amaravati, Visakhapatnam, Vijayawada, Tirupati",
+      "focus": ["APPSC English", "AP Economy", "Infrastructure"],
+      "description": { "en": "English daily dedicated to coastal corridors, industrial policy, and Andhra Pradesh administration news.", "te": "ఆంధ్రప్రదేశ్ తీరప్రాంత కారిడార్లు, పారిశ్రామిక విధానం మరియు పాలనా వార్తలను అందించే ఆంగ్ల దినపత్రిక." },
+      "portalUrl": "https://www.thehansindia.com/andhra-pradesh"
+    },
+    {
+      "id": "NP-AP-PRAJASAKTI",
+      "region": "andhra-pradesh",
+      "name": { "en": "Prajasakti", "te": "ప్రజాశక్తి" },
+      "language": "Telugu",
+      "editions": "Andhra Pradesh Statewide",
+      "focus": ["Welfare Schemes", "Agriculture", "State Economy"],
+      "description": { "en": "Telugu daily focusing on public policy debates, rural development, labour welfare, and civic issues in AP.", "te": "ఆంధ్రప్రదేశ్ ప్రజా విధానాలు, గ్రామీణాభివృద్ధి మరియు సామాజిక అంశాలను అందించే తెలుగు దినపత్రిక." },
+      "portalUrl": "https://www.prajasakti.com"
+    },
+    {
+      "id": "NP-AP-THEHINDU-AP",
+      "region": "andhra-pradesh",
+      "name": { "en": "The Hindu — Andhra Pradesh Desk", "te": "ది హిందూ — ఆంధ్రప్రదేశ్ విభాగం" },
+      "language": "English",
+      "editions": "Vijayawada & Visakhapatnam Bureaus",
+      "focus": ["APPSC Group 1/2", "High Court", "Policy"],
+      "description": { "en": "Reliable English reporting on AP budgets, irrigation projects, ports, and AP High Court rulings.", "te": "AP బడ్జెట్, సాగునీటి ప్రాజెక్టులు, ఓడరేవులు మరియు హైకోర్టు తీర్పులపై ప్రామాణిక ఆంగ్ల వార్తలు." },
+      "portalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/"
+    },
+    {
+      "id": "NP-IN-THEHINDU",
+      "region": "all-india",
+      "name": { "en": "The Hindu", "te": "ది హిందూ (ఆల్ ఇండియా)" },
+      "language": "English",
+      "editions": "All India National Editions",
+      "focus": ["UPSC CSE", "Editorials", "Science & Tech"],
+      "description": { "en": "Premier national daily recommended for UPSC GS Papers I–IV, editorial viewpoints, and Science & Tech weekly updates.", "te": "UPSC GS మరియు సంపాదకీయ విశ్లేషణలకు ప్రధానమైన జాతీయ ఆంగ్ల దినపత్రిక." },
+      "portalUrl": "https://www.thehindu.com",
+      "epaperUrl": "https://epaper.thehindu.com"
+    },
+    {
+      "id": "NP-IN-INDIANEXPRESS",
+      "region": "all-india",
+      "name": { "en": "The Indian Express", "te": "ది ఇండియన్ ఎక్స్‌ప్రెస్" },
+      "language": "English",
+      "editions": "All India National Editions",
+      "focus": ["UPSC Explained", "Constitutional Law", "Economy"],
+      "description": { "en": "Renowned for its 'Explained' column simplifying Supreme Court verdicts, bills, international relations, and RBI policy.", "te": "సుప్రీంకోర్టు తీర్పులు, బిల్లులు మరియు ఆర్థిక అంశాలను సులభంగా వివరించే జాతీయ ఆంగ్ల పత్రిక." },
+      "portalUrl": "https://indianexpress.com"
+    },
+    {
+      "id": "NP-IN-PIB",
+      "region": "all-india",
+      "name": { "en": "Press Information Bureau (PIB India)", "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో (PIB ఇండియా)" },
+      "language": "Multilingual (EN / TE / HI)",
+      "editions": "Official Government of India Portal",
+      "focus": ["UPSC", "SSC", "Banking", "Govt Schemes"],
+      "description": { "en": "Primary official source for Cabinet decisions, Ministry notifications, Union Budget highlights, and Government schemes.", "te": "కేంద్ర మంత్రివర్గ నిర్ణయాలు, బడ్జెట్ మరియు ప్రభుత్వ పథకాలకు అధికారిక మూలం." },
+      "portalUrl": "https://pib.gov.in"
+    },
+    {
+      "id": "NP-IN-TOI",
+      "region": "all-india",
+      "name": { "en": "The Times of India", "te": "ది టైమ్స్ ఆఫ్ ఇండియా" },
+      "language": "English",
+      "editions": "All India & Regional Editions",
+      "focus": ["SSC", "National Affairs", "Education"],
+      "description": { "en": "National broadsheet covering breaking current affairs, national education policy, sports, and international diplomacy.", "te": "జాతీయ వార్తలు, విద్య, క్రీడలు మరియు అంతర్జాతీయ వ్యవహారాలను అందించే జాతీయ దినపత్రిక." },
+      "portalUrl": "https://timesofindia.indiatimes.com"
+    },
+    {
+      "id": "NP-IN-ET",
+      "region": "all-india",
+      "name": { "en": "The Economic Times", "te": "ది ఎకనామిక్ టైమ్స్" },
+      "language": "English",
+      "editions": "All India Financial & Policy Desk",
+      "focus": ["Banking IBPS/SBI", "RBI Grade B", "Economy"],
+      "description": { "en": "Essential financial daily for RBI repo updates, fiscal deficit data, SEBI regulations, and macroeconomic indicators.", "te": "RBI రెపో రేటు, బ్యాంకింగ్, ద్రవ్య లోటు మరియు ఆర్థిక గణాంకాలకు కీలకమైన పత్రిక." },
+      "portalUrl": "https://economictimes.indiatimes.com"
+    },
+    {
+      "id": "NP-IN-MINT",
+      "region": "all-india",
+      "name": { "en": "Mint", "te": "మింట్ (Mint)" },
+      "language": "English",
+      "editions": "All India Business & Policy",
+      "focus": ["Banking", "GS Paper III", "Tech Economy"],
+      "description": { "en": "Concise national business daily offering data-driven charts on inflation, DPI, energy transition, and markets.", "te": "ద్రవ్యోల్బణం, డిజిటల్ ఆర్థిక వ్యవస్థ మరియు మార్కెట్ డేటా విశ్లేషణలకు ప్రసిద్ధి చెందిన పత్రిక." },
+      "portalUrl": "https://www.livemint.com"
+    },
+    {
+      "id": "NP-IN-HT",
+      "region": "all-india",
+      "name": { "en": "Hindustan Times", "te": "హిందుస్తాన్ టైమ్స్" },
+      "language": "English",
+      "editions": "Delhi, Mumbai & All India",
+      "focus": ["National Governance", "CUET / NTA", "Current Events"],
+      "description": { "en": "National news daily tracking parliamentary sessions, national exams, and major Supreme Court developments.", "te": "పార్లమెంట్ సమావేశాలు, జాతీయ పరీక్షలు మరియు ముఖ్య కోర్టు తీర్పులను కవర్ చేసే జాతీయ పత్రిక." },
+      "portalUrl": "https://www.hindustantimes.com"
+    },
+    {
+      "id": "NP-IN-BS",
+      "region": "all-india",
+      "name": { "en": "Business Standard", "te": "బిజినెస్ స్టాండర్డ్" },
+      "language": "English",
+      "editions": "All India Economy & Markets",
+      "focus": ["UPSC Economy", "IBPS / RBI", "Commerce"],
+      "description": { "en": "Focused coverage of monetary policy committees, trade balances, GST collections, and public sector reforms.", "te": "ద్రవ్య విధాన కమిటీ, GST వసూళ్లు మరియు ప్రభుత్వ రంగ సంస్కరణలపై సమగ్ర వార్తలు." },
+      "portalUrl": "https://www.business-standard.com"
+    }
+  ],
+  "articles": [
+    {
+      "id": "NEWS-01",
+      "date": "2026-12-05",
+      "category": "National News",
+      "icon": "🇮🇳",
+      "exams": [
+        "UPSC",
+        "SSC",
+        "APPSC",
+        "TSPSC"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Digital Public Infrastructure & Bilingual School Education Expansion",
+        "te": "నమూనా వార్త: డిజిటల్ ప్రజా మౌలిక సదుపాయాలు & ద్విభాషా పాఠశాల విద్య విస్తరణ"
+      },
+      "summary": {
+        "en": "Conceptual overview of how digital portals like DIKSHA and Syllabus repositories support foundational literacy and multilingual access across India.",
+        "te": "దీక్ష (DIKSHA) మరియు Syllabus డిజిటల్ వేదికలు ద్విభాషా విద్యా ప్రాప్యతను ఎలా మెరుగుపరుస్తాయో తెలియజేసే నమూనా అవలోకనం."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: Digital Public Infrastructure (DPI) in education connects open-access curriculum textbooks, QR-enabled chapter videos, and regional-language learning modules. For competitive exam aspirants (UPSC GS Paper II & III, APPSC/TSPSC), focus on governance delivery, digital inclusion, and constitutional goals under Article 21A (Right to Education).",
+        "te": "నమూనా డెమో వ్యాసం: విద్యలో డిజిటల్ మౌలిక సదుపాయాలు Syllabus పాఠ్యపుస్తకాలు మరియు ప్రాంతీయ భాషా అభ్యాసాన్ని అనుసంధానిస్తాయి. UPSC, APPSC/TSPSC పరీక్షలకు ఆర్టికల్ 21A మరియు డిజిటల్ సమ్మిళితత్వం కీలక అంశాలు."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-02",
+      "date": "2026-12-05",
+      "category": "International News",
+      "icon": "🌍",
+      "exams": [
+        "UPSC",
+        "Banking",
+        "SSC"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Global Renewable Energy & Multilateral Climate Finance Frameworks",
+        "te": "నమూనా వార్త: ప్రపంచ పునరుత్పాదక ఇంధనం & వాతావరణ ఆర్థిక సహకార చట్రాలు"
+      },
+      "summary": {
+        "en": "Exam-focused summary of international clean energy transitions, solar alliances, and sustainable development commitments.",
+        "te": "అంతర్జాతీయ సౌర కూటమి మరియు స్థిరమైన అభివృద్ధి లక్ష్యాలపై పోటీ పరీక్షల సారాంశం."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: International climate cooperation focuses on grid-scale solar, green hydrogen, and climate resilience financing for developing economies. Key exam concepts include NDCs (Nationally Determined Contributions), International Solar Alliance (ISA), and SDG 7 & SDG 13.",
+        "te": "నమూనా డెమో వ్యాసం: అంతర్జాతీయ సౌర కూటమి (ISA), గ్రీన్ హైడ్రోజన్ మరియు SDG 7 & 13 లక్ష్యాలు పోటీ పరీక్షలకు ముఖ్యమైనవి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-03",
+      "date": "2026-12-05",
+      "category": "Andhra Pradesh State News",
+      "icon": "🌾",
+      "exams": [
+        "APPSC",
+        "AP TET",
+        "AP Police"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Coastal Logistics, Irrigation Corridors & Agri-Value Chains in Andhra Pradesh",
+        "te": "నమూనా వార్త: ఆంధ్రప్రదేశ్‌లో తీరప్రాంత లాజిస్టిక్స్, సాగునీటి ప్రాజెక్టులు & వ్యవసాయ విలువ గొలుసులు"
+      },
+      "summary": {
+        "en": "APPSC-relevant conceptual note on port-led development, horticulture productivity, and micro-irrigation planning.",
+        "te": "ఓడరేవుల ఆధారిత అభివృద్ధి, ఉద్యానవన పంటలు మరియు సూక్ష్మ నీటిపారుదలపై APPSC సంబంధిత నమూనా నోట్."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: Andhra Pradesh's long coastline supports maritime trade, aquaculture, and food processing clusters. For APPSC Group 1 & 2, revise the Godavari and Krishna river basin geography, soil types, and state industrial corridors.",
+        "te": "నమూనా డెమో వ్యాసం: ఆంధ్రప్రదేశ్ తీరప్రాంతం సముద్ర వాణిజ్యం మరియు ఆహార శుద్ధి పరిశ్రమలకు అనుకూలం. APPSC కోసం గోదావరి-కృష్ణా నదీ పరీవాహక ప్రాంతాలను పునశ్చరణ చేయండి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-04",
+      "date": "2026-12-05",
+      "category": "Telangana State News",
+      "icon": "🏛️",
+      "exams": [
+        "TSPSC",
+        "TS Police",
+        "TG TET"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: IT & Life Sciences Innovation Clusters and Tank Irrigation Heritage in Telangana",
+        "te": "నమూనా వార్త: తెలంగాణలో IT, లైఫ్ సైన్సెస్ క్లస్టర్లు & చెరువుల సాగునీటి వారసత్వం"
+      },
+      "summary": {
+        "en": "TSPSC-oriented conceptual refresher covering Hyderabad's tech/pharma ecosystem and regional watershed restoration.",
+        "te": "హైదరాబాద్ టెక్-ఫార్మా రంగం మరియు చెరువుల పునరుద్ధరణపై TSPSC నమూనా అంశం."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: Telangana combines urban IT/biotech services growth with decentralized watershed and tank restoration in semi-arid Deccan districts. Revise Telangana's plateau physiography and state economy structure for TSPSC Groups.",
+        "te": "నమూనా డెమో వ్యాసం: దక్కన్ పీఠభూమి భౌగోళిక పరిస్థితులు, చెరువుల పునరుద్ధరణ మరియు ఐటీ/ఫార్మా రంగాల ప్రాధాన్యతను TSPSC కోసం చదవండి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-05",
+      "date": "2026-12-05",
+      "category": "Government Schemes & Policies",
+      "icon": "📜",
+      "exams": [
+        "UPSC",
+        "APPSC",
+        "TSPSC",
+        "Banking",
+        "SSC"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Financial Inclusion, DBT Architecture & Skill India Convergence",
+        "te": "నమూనా వార్త: ఆర్థిక సమ్మిళితత్వం, DBT విధానం & స్కిల్ ఇండియా సమన్వయం"
+      },
+      "summary": {
+        "en": "Core concepts behind Direct Benefit Transfer (JAM Trinity) and vocational apprenticeship programmes.",
+        "te": "డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ (JAM త్రయం) మరియు వృత్తి నైపుణ్య పథకాల ప్రాథమిక అవగాహన."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: Combining Jan Dhan accounts, Aadhaar authentication, and Mobile connectivity enables transparent Direct Benefit Transfers. Always verify exact scheme launch dates and ministry guidelines on official govt portals like myscheme.gov.in.",
+        "te": "నమూనా డెమో వ్యాసం: జన్ ధన్, ఆధార్, మొబైల్ (JAM) ద్వారా పారదర్శక DBT అమలు జరుగుతుంది. పథకాల తాజా వివరాలకు myscheme.gov.in ను పరిశీలించండి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-06",
+      "date": "2026-12-05",
+      "category": "Science & Technology",
+      "icon": "🔬",
+      "exams": [
+        "UPSC",
+        "SSC",
+        "RRB",
+        "NEET"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Space Launch Vehicles, Satellite Navigation & Semiconductor Foundations",
+        "te": "నమూనా వార్త: అంతరిక్ష వాహక నౌకలు, నావిగేషన్ ఉపగ్రహాలు & సెమీకండక్టర్లు"
+      },
+      "summary": {
+        "en": "Comparison of LEO vs GEO orbits, PSLV/GSLV/LVM3 launch concepts, and India's regional navigation system (NavIC).",
+        "te": "LEO vs GEO కక్ష్యలు, PSLV/GSLV రాకెట్లు మరియు NavIC వ్యవస్థపై విజ్ఞాన శాస్త్ర సారాంశం."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: Geostationary orbits (~35,786 km) match Earth's rotation for communications and weather satellites, whereas Low Earth Orbits (LEO) support high-resolution Earth observation. Link these concepts to Class 11 Physics Gravitation.",
+        "te": "నమూనా డెమో వ్యాసం: భూస్థిర కక్ష్య (35,786 కి.మీ) కమ్యూనికేషన్ ఉపగ్రహాలకు, LEO భూ పరిశీలన ఉపగ్రహాలకు ఉపయోగపడతాయి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-07",
+      "date": "2026-12-05",
+      "category": "Economy & Banking",
+      "icon": "🏦",
+      "exams": [
+        "Banking",
+        "UPSC",
+        "APPSC",
+        "TSPSC"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Monetary Policy Tools — Repo Rate, Reverse Repo, CRR & Inflation Targeting",
+        "te": "నమూనా వార్త: ద్రవ్య విధాన సాధనాలు — రెపో రేటు, CRR & ద్రవ్యోల్బణ నియంత్రణ"
+      },
+      "summary": {
+        "en": "How central bank liquidity tools balance price stability and credit growth (mapped to Class 12 Macroeconomics).",
+        "te": "ద్రవ్యోల్బణం మరియు రుణ వృద్ధిని సమతుల్యం చేయడానికి కేంద్ర బ్యాంకు ఉపయోగించే సాధనాలు."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: Cash Reserve Ratio (CRR) requires commercial banks to keep a fraction of deposits with the central bank, whereas Repo Rate is the short-term borrowing rate against eligible securities. Review Class 12 Syllabus Money & Banking.",
+        "te": "నమూనా డెమో వ్యాసం: CRR మరియు రెపో రేటు ద్వారా మార్కెట్‌లో ద్రవ్య లభ్యతను నియంత్రిస్తారు. 12వ తరగతి Syllabus ఆర్థికశాస్త్రం చదవండి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-08",
+      "date": "2026-12-05",
+      "category": "Sports",
+      "icon": "🏅",
+      "exams": [
+        "SSC",
+        "RRB",
+        "Banking",
+        "State Police"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Major National Sports Honours & Multi-Sport Championships Overview",
+        "te": "నమూనా వార్త: జాతీయ క్రీడా పురస్కారాలు & ప్రధాన క్రీడా పోటీల అవలోకనం"
+      },
+      "summary": {
+        "en": "Static GK refresher on Major Dhyan Chand Khel Ratna, Arjuna Award, and Olympic/Asian Games categories.",
+        "te": "మేజర్ ధ్యాన్ చంద్ ఖేల్ రత్న, అర్జున అవార్డు మరియు ఒలింపిక్ క్రీడా విభాగాల ప్రాథమిక సమాచారం."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: For SSC and Railway static GK, note the distinction between Major Dhyan Chand Khel Ratna (highest sporting honour), Arjuna Award (consistent performance), and Dronacharya Award (coaching excellence). Verify current year winners from PIB.",
+        "te": "నమూనా డెమో వ్యాసం: ఖేల్ రత్న, అర్జున మరియు ద్రోణాచార్య అవార్డుల మధ్య వ్యత్యాసాన్ని గుర్తుంచుకోండి. తాజా విజేతలను PIB లో తనిఖీ చేయండి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-09",
+      "date": "2026-12-05",
+      "category": "Awards & Appointments",
+      "icon": "🎖️",
+      "exams": [
+        "UPSC",
+        "SSC",
+        "Banking"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Constitutional & Statutory Bodies — Key Appointment Procedures",
+        "te": "నమూనా వార్త: రాజ్యాంగ & చట్టబద్ధ సంస్థలు — ముఖ్య నియామక ప్రక్రియలు"
+      },
+      "summary": {
+        "en": "How constitutional heads (CAG, CEC, UPSC Chair, Finance Commission) are appointed under the Constitution of India.",
+        "te": "CAG, ప్రధాన ఎన్నికల కమిషనర్, UPSC చైర్మన్ నియామక నిబంధనల అవలోకనం."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: Distinguish Constitutional bodies (Article 148 CAG, Article 280 Finance Commission, Article 324 Election Commission) from Statutory bodies created by Acts of Parliament. Verify current office-holders via official govt directories.",
+        "te": "నమూనా డెమో వ్యాసం: ఆర్టికల్ 148 (CAG), ఆర్టికల్ 280 (ఆర్థిక సంఘం), ఆర్టికల్ 324 (ఎన్నికల సంఘం) రాజ్యాంగ సంస్థలు."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-10",
+      "date": "2026-12-05",
+      "category": "Environment & Geography",
+      "icon": "🌿",
+      "exams": [
+        "UPSC",
+        "APPSC",
+        "TSPSC",
+        "CTET"
+      ],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Sample Brief: Wetlands Conservation (Ramsar Concept) & Biosphere Reserves in India",
+        "te": "నమూనా వార్త: చిత్తడి నేలల సంరక్షణ (రామ్‌సర్) & భారతదేశ జీవావరణ రిజర్వ్‌లు"
+      },
+      "summary": {
+        "en": "Ecological functions of wetlands, mangrove buffers, and UNESCO Man & Biosphere framework.",
+        "te": "చిత్తడి నేలలు, మడ అడవులు మరియు జీవావరణ రిజర్వ్‌ల ప్రాముఖ్యత."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Article: Wetlands act as natural flood buffers, groundwater recharge zones, and biodiversity habitats. Link to Class 7 & Class 11 Geography Environment units. Verify updated Ramsar site counts on moef.gov.in.",
+        "te": "నమూనా డెమో వ్యాసం: చిత్తడి నేలలు వరద నియంత్రణకు మరియు జీవవైవిధ్యానికి కీలకం. తాజా రామ్‌సర్ సైట్ల సంఖ్యను moef.gov.in లో చూడండి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-11",
+      "date": "2026-12-04",
+      "category": "Important Days & Events",
+      "icon": "📅",
+      "exams": [
+        "SSC",
+        "RRB",
+        "APPSC",
+        "TSPSC"
+      ],
+      "isTopHeadline": false,
+      "title": {
+        "en": "Sample Archive: Constitution Day, National Science Day & World Environment Day Themes",
+        "te": "నమూనా ఆర్కైవ్: రాజ్యాంగ దినోత్సవం, జాతీయ విజ్ఞాన దినోత్సవం & పర్యావరణ దినోత్సవం"
+      },
+      "summary": {
+        "en": "Static reference of recurring national & international observances frequently asked in objective exams.",
+        "te": "పోటీ పరీక్షలలో తరచుగా అడిగే ముఖ్యమైన జాతీయ, అంతర్జాతీయ దినోత్సవాలు."
+      },
+      "fullArticle": {
+        "en": "Sample Demo Archive: Nov 26 (Constitution Day — adoption of Constitution in 1949), Feb 28 (National Science Day — Raman Effect), June 5 (World Environment Day). Always verify the current year official UN/Govt theme.",
+        "te": "నమూనా డెమో ఆర్కైవ్: నవంబర్ 26 (రాజ్యాంగ దినోత్సవం), ఫిబ్రవరి 28 (జాతీయ విజ్ఞాన దినోత్సవం), జూన్ 5 (ప్రపంచ పర్యావరణ దినోత్సవం)."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-12",
+      "region": "andhra-pradesh",
+      "date": "2026-12-06",
+      "category": "Andhra Pradesh State News",
+      "icon": "🌊",
+      "exams": ["APPSC", "AP Police", "AP TET"],
+      "isTopHeadline": true,
+      "title": {
+        "en": "Andhra Pradesh Briefing: Maritime Ports (Visakhapatnam, Krishnapatnam) & Godavari-Krishna Interlinking",
+        "te": "ఆంధ్రప్రదేశ్ ప్రత్యేక వార్త: తీరప్రాంత ఓడరేవులు & గోదావరి-కృష్ణా నదుల అనుసంధానం"
+      },
+      "summary": {
+        "en": "Conceptual revision of AP's 974 km coastline, Sagarmala port clusters, and Polavaram/Pattiseema basin hydrology for APPSC Groups.",
+        "te": "974 కి.మీ ఆంధ్రప్రదేశ్ తీరరేఖ, సాగరమాల ఓడరేవులు మరియు పోలవరం/పట్టిసీమ ప్రాజెక్టుల ప్రాధాన్యత."
+      },
+      "fullArticle": {
+        "en": "Sample AP Edition Digest: Andhra Pradesh accounts for one of India's longest state coastlines (approx. 974 km across 9 coastal districts). Key APPSC Group I & II topics include Visakhapatnam Major Port, Krishnapatnam & Kakinada deep-water terminals, Vishakhapatnam-Chennai Industrial Corridor (VCIC), and Pattiseema/Polavaram Godavari-Krishna water transfer concepts.",
+        "te": "ఆంధ్రప్రదేశ్ సుమారు 974 కి.మీ సముద్ర తీరాన్ని కలిగి ఉంది. విశాఖపట్నం మేజర్ పోర్ట్, కృష్ణపట్నం, VCIC పారిశ్రామిక కారిడార్ మరియు పట్టిసీమ/పోలవరం నదుల అనుసంధానం APPSC గ్రూప్ 1 & 2 కు కీలకం."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-13",
+      "region": "andhra-pradesh",
+      "date": "2026-12-06",
+      "category": "Andhra Pradesh State News",
+      "icon": "🌱",
+      "exams": ["APPSC", "AP DSC / TET"],
+      "isTopHeadline": false,
+      "title": {
+        "en": "Andhra Pradesh Briefing: Eastern Ghats Biodiversity, Araku Coffee GI & Aquaculture Hub",
+        "te": "ఆంధ్రప్రదేశ్ ప్రత్యేక వార్త: తూర్పు కనుమల జీవవైవిధ్యం, అరకు కాఫీ GI & ఆక్వాకల్చర్"
+      },
+      "summary": {
+        "en": "High-yield AP Geography brief covering Araku Valley GI tag, Kolleru Lake Ramsar site, and AP's leading inland/marine fisheries output.",
+        "te": "అరకు కాఫీ భౌగోళిక గుర్తింపు (GI), కొల్లేరు సరస్సు రామ్‌సర్ సైట్ మరియు ఆంధ్రప్రదేశ్ మత్స్య సంపదపై అంశాలు."
+      },
+      "fullArticle": {
+        "en": "Sample AP Edition Digest: For AP Geography and Economy sections, note Kolleru Lake (freshwater Ramsar wetland between Krishna and Godavari deltas), Pulicat Lake (second largest brackish water lagoon), and Araku Valley Arabica Coffee (Geographical Indication tag).",
+        "te": "కృష్ణా-గోదావరి డెల్టాల మధ్య ఉన్న కొల్లేరు సరస్సు, పులికాట్ సరస్సు మరియు అరకు వ్యాలీ కాఫీ (GI ట్యాగ్) ఆంధ్రప్రదేశ్ భూగోళశాస్త్రం & ఆర్థిక వ్యవస్థలో ప్రధానమైనవి."
+      },
+      "isSampleDemo": true
+    },
+    {
+      "id": "NEWS-14",
+      "region": "all-india",
+      "date": "2026-12-06",
+      "category": "National News",
+      "icon": "🇮🇳",
+      "exams": ["UPSC", "SSC", "Banking", "APPSC", "TSPSC"],
+      "isTopHeadline": true,
+      "title": {
+        "en": "All India Briefing: Cooperative Federalism, Finance Commission & GST Council Consensus",
+        "te": "ఆల్ ఇండియా ప్రత్యేక వార్త: సహకార ఫెడరలిజం, ఆర్థిక సంఘం & GST కౌన్సిల్"
+      },
+      "summary": {
+        "en": "All India GS Polity & Economy overview connecting Article 280 devolution formulas, Article 279A GST Council, and NITI Aayog collaboration.",
+        "te": "ఆర్టికల్ 280 ఆర్థిక సంఘం, ఆర్టికల్ 279A GST కౌన్సిల్ మరియు నీతి ఆయోగ్ పాత్రపై ఆల్ ఇండియా పాలిటీ నోట్."
+      },
+      "fullArticle": {
+        "en": "Sample All India Digest: Cooperative federalism balances Union and State fiscal autonomy through Article 280 (Finance Commission vertical & horizontal tax devolution) and Article 279A (GST Council). Revise the 7th Schedule lists (Union, State, Concurrent) for UPSC Prelims and SSC CGL.",
+        "te": "భారత సమాఖ్య వ్యవస్థలో కేంద్ర-రాష్ట్ర ఆర్థిక సంబంధాలు ఆర్టికల్ 280 (ఆర్థిక సంఘం) మరియు ఆర్టికల్ 279A (GST కౌన్సిల్) ద్వారా నడుస్తాయి."
+      },
+      "isSampleDemo": true
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "CAQ-1",
+      "date": "2026-12-05",
+      "prompt": {
+        "en": "Which Article of the Constitution of India provides for the Comptroller and Auditor General (CAG) of India?",
+        "te": "భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ కంప్ట్రోలర్ అండ్ ఆడిటర్ జనరల్ (CAG) గురించి తెలుపుతుంది?"
+      },
+      "options": [
+        {
+          "en": "Article 148",
+          "te": "ఆర్టికల్ 148"
+        },
+        {
+          "en": "Article 280",
+          "te": "ఆర్టికల్ 280"
+        },
+        {
+          "en": "Article 324",
+          "te": "ఆర్టికల్ 324"
+        },
+        {
+          "en": "Article 356",
+          "te": "ఆర్టికల్ 356"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 148 establishes the independent office of the CAG; Article 280 is Finance Commission and Article 324 is Election Commission.",
+        "te": "ఆర్టికల్ 148 CAG ను, ఆర్టికల్ 280 ఆర్థిక సంఘాన్ని, ఆర్టికల్ 324 ఎన్నికల సంఘాన్ని సూచిస్తాయి."
+      }
+    },
+    {
+      "id": "CAQ-2",
+      "date": "2026-12-05",
+      "prompt": {
+        "en": "Which ratio represents the share of bank deposits that commercial banks must hold with the central bank in liquid cash?",
+        "te": "వాణిజ్య బ్యాంకులు తమ డిపాజిట్లలో కేంద్ర బ్యాంకు వద్ద నగదు రూపంలో ఉంచాల్సిన నిష్పత్తిని ఏమంటారు?"
+      },
+      "options": [
+        {
+          "en": "Repo Rate",
+          "te": "రెపో రేటు"
+        },
+        {
+          "en": "Cash Reserve Ratio (CRR)",
+          "te": "నగదు నిల్వ నిష్పత్తి (CRR)"
+        },
+        {
+          "en": "Fiscal Deficit",
+          "te": "ద్రవ్య లోటు"
+        },
+        {
+          "en": "Current Account Balance",
+          "te": "కరెంట్ ఖాతా నిల్వ"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "CRR (Cash Reserve Ratio) is the mandatory reserve fraction kept with the central bank.",
+        "te": "CRR అనేది వాణిజ్య బ్యాంకులు కేంద్ర బ్యాంకు వద్ద తప్పనిసరిగా ఉంచే నగదు నిష్పత్తి."
+      }
+    },
+    {
+      "id": "CAQ-3",
+      "date": "2026-12-05",
+      "prompt": {
+        "en": "At approximately what altitude above the Earth's equator do Geostationary satellites orbit?",
+        "te": "భూమధ్యరేఖకు సుమారు ఎంత ఎత్తులో భూస్థిర ఉపగ్రహాలు పరిభ్రమిస్తాయి?"
+      },
+      "options": [
+        {
+          "en": "400 km",
+          "te": "400 కి.మీ"
+        },
+        {
+          "en": "2,000 km",
+          "te": "2,000 కి.మీ"
+        },
+        {
+          "en": "35,786 km",
+          "te": "35,786 కి.మీ"
+        },
+        {
+          "en": "384,000 km",
+          "te": "384,000 కి.మీ"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Geostationary orbit lies at roughly 35,786 km, matching Earth's 24-hour rotational period.",
+        "te": "భూస్థిర కక్ష్య సుమారు 35,786 కి.మీ ఎత్తులో ఉంటుంది."
+      }
+    },
+    {
+      "id": "CAQ-4",
+      "date": "2026-12-06",
+      "prompt": {
+        "en": "Under which Article did the 86th Amendment add the Fundamental Right to Elementary Education?",
+        "te": "86వ రాజ్యాంగ సవరణ ద్వారా ప్రాథమిక విద్యా హక్కు ఏ ఆర్టికల్‌లో చేర్చబడింది?"
+      },
+      "options": [
+        {
+          "en": "Article 21A",
+          "te": "ఆర్టికల్ 21A"
+        },
+        {
+          "en": "Article 32",
+          "te": "ఆర్టికల్ 32"
+        },
+        {
+          "en": "Article 50",
+          "te": "ఆర్టికల్ 50"
+        },
+        {
+          "en": "Article 123",
+          "te": "ఆర్టికల్ 123"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 21A guarantees free and compulsory education for children aged 6–14.",
+        "te": "ఆర్టికల్ 21A ద్వారా 6–14 ఏళ్ల పిల్లలకు ఉచిత నిర్బంధ విద్య లభిస్తుంది."
+      }
+    },
+    {
+      "id": "CAQ-5",
+      "date": "2026-12-06",
+      "prompt": {
+        "en": "Which Indian river hosts both the Polavaram and Kaleshwaram irrigation projects?",
+        "te": "పోలవరం మరియు కాళేశ్వరం ప్రాజెక్టులు ఏ నదిపై ఉన్నాయి?"
+      },
+      "options": [
+        {
+          "en": "Godavari",
+          "te": "గోదావరి"
+        },
+        {
+          "en": "Krishna",
+          "te": "కృష్ణా"
+        },
+        {
+          "en": "Pennar",
+          "te": "పెన్నా"
+        },
+        {
+          "en": "Tungabhadra",
+          "te": "తుంగభద్ర"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Both multi-purpose projects draw from the Godavari river basin.",
+        "te": "ఈ రెండు ప్రాజెక్టులు గోదావరి నదీ పరీవాహక ప్రాంతంలో ఉన్నాయి."
+      }
+    },
+    {
+      "id": "CAQ-6",
+      "date": "2026-12-06",
+      "prompt": {
+        "en": "What does 'GNP = GDP + NFIA' measure in National Income accounting?",
+        "te": "జాతీయ ఆదాయ లెక్కింపులో 'GNP = GDP + NFIA' దేనిని చూపుతుంది?"
+      },
+      "options": [
+        {
+          "en": "Gross National Product including net factor income from abroad",
+          "te": "విదేశాల నుండి నికర కారక ఆదాయంతో స్థూల జాతీయోత్పత్తి"
+        },
+        {
+          "en": "Wholesale Price Index",
+          "te": "టోకు ధరల సూచీ"
+        },
+        {
+          "en": "Repo Rate change",
+          "te": "రెపో రేటు మార్పు"
+        },
+        {
+          "en": "Current Account Deficit only",
+          "te": "కరెంట్ ఖాతా లోటు"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "GNP adds net factor income earned by residents abroad to domestic GDP.",
+        "te": "GDP కు NFIA కలిపితే GNP వస్తుంది."
+      }
+    },
+    {
+      "id": "CAQ-7",
+      "date": "2026-12-06",
+      "prompt": {
+        "en": "Which organisation replaced India's Planning Commission in 2015?",
+        "te": "2015లో ప్రణాళికా సంఘం స్థానంలో ఏర్పడిన సంస్థ ఏది?"
+      },
+      "options": [
+        {
+          "en": "NITI Aayog",
+          "te": "నీతి ఆయోగ్"
+        },
+        {
+          "en": "SEBI",
+          "te": "సెబీ"
+        },
+        {
+          "en": "CAG",
+          "te": "CAG"
+        },
+        {
+          "en": "TRAI",
+          "te": "ట్రాయ్"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "NITI Aayog serves as the policy think tank promoting cooperative federalism.",
+        "te": "నీతి ఆయోగ్ ప్రణాళికా సంఘం స్థానంలో ఏర్పడింది."
+      }
+    }
+  ]
+}

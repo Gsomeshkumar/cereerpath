@@ -1,0 +1,393 @@
+[
+  {
+    "id": "gr-nouns",
+    "title": {
+      "en": "Nouns",
+      "te": "నామవాచకాలు"
+    },
+    "rule": {
+      "en": "Names a person, place, thing, quality, or idea (Common, Proper, Collective, Abstract).",
+      "te": "వ్యక్తులు, ప్రదేశాలు, వస్తువులు లేదా భావాల పేర్లను నామవాచకం అంటారు."
+    },
+    "example": "Honesty (abstract) is valued in Hyderabad (proper) among students (common).",
+    "mcq": {
+      "question": "Identify the abstract noun: 'Courage helps learners overcome hesitation.'",
+      "options": [
+        "Courages",
+        "Helps",
+        "Courage",
+        "Learners"
+      ],
+      "correctAnswer": "Courage",
+      "explanation": "Courage names an intangible quality/virtue."
+    }
+  },
+  {
+    "id": "gr-pronouns",
+    "title": {
+      "en": "Pronouns",
+      "te": "సర్వనామాలు"
+    },
+    "rule": {
+      "en": "Replaces a noun to avoid repetition (I, me, he, she, they, who, which, myself).",
+      "te": "నామవాచకానికి బదులుగా ఉపయోగించే పదాన్ని సర్వనామం అంటారు."
+    },
+    "example": "Between you and me (object pronoun), she won the medal.",
+    "mcq": {
+      "question": "Choose correct pronoun: 'Between you and ______, this solution works best.'",
+      "options": [
+        "I",
+        "me",
+        "myself",
+        "mine"
+      ],
+      "correctAnswer": "me",
+      "explanation": "After a preposition like 'between', use object pronoun 'me' (not 'I')."
+    }
+  },
+  {
+    "id": "gr-verbs",
+    "title": {
+      "en": "Verbs",
+      "te": "క్రియలు"
+    },
+    "rule": {
+      "en": "Expresses action or state of being; forms the core predicate of every clause.",
+      "te": "పనిని లేదా స్థితిని తెలియజేసే పదాన్ని క్రియ అంటారు."
+    },
+    "example": "She explains (action) concepts clearly and feels (linking) confident.",
+    "mcq": {
+      "question": "Select the main verb: 'They have completed the group discussion.'",
+      "options": [
+        "have",
+        "completed",
+        "discussion",
+        "group"
+      ],
+      "correctAnswer": "completed",
+      "explanation": "'have' is auxiliary; 'completed' carries the core action."
+    }
+  },
+  {
+    "id": "gr-adj",
+    "title": {
+      "en": "Adjectives",
+      "te": "విశేషణాలు"
+    },
+    "rule": {
+      "en": "Describes or modifies a noun or pronoun (size, quality, number).",
+      "te": "నామవాచకం యొక్క గుణం లేదా పరిమాణాన్ని తెలిపే పదం విశేషణం."
+    },
+    "example": "An articulate speaker delivered a concise presentation.",
+    "mcq": {
+      "question": "Find the adjective: 'Consistent practice creates remarkable fluency.'",
+      "options": [
+        "practice",
+        "creates",
+        "remarkable",
+        "fluency"
+      ],
+      "correctAnswer": "remarkable",
+      "explanation": "'remarkable' (along with Consistent) modifies a noun."
+    }
+  },
+  {
+    "id": "gr-adv",
+    "title": {
+      "en": "Adverbs",
+      "te": "క్రియా విశేషణాలు"
+    },
+    "rule": {
+      "en": "Modifies a verb, adjective, or another adverb, telling how, when, where, or how often.",
+      "te": "క్రియ జరిగే విధానం, సమయం లేదా ప్రదేశాన్ని తెలిపే పదం."
+    },
+    "example": "He answered the panel calmly and accurately.",
+    "mcq": {
+      "question": "Choose the adverb form: 'She presented her project very ______.'",
+      "options": [
+        "confident",
+        "confidently",
+        "confidence",
+        "confide"
+      ],
+      "correctAnswer": "confidently",
+      "explanation": "An adverb modifies the verb 'presented'."
+    }
+  },
+  {
+    "id": "gr-prep",
+    "title": {
+      "en": "Prepositions",
+      "te": "విభక్తి ప్రత్యయాలు"
+    },
+    "rule": {
+      "en": "Shows relationship in time, place, or direction (at, on, in, since, for, between, among).",
+      "te": "సమయం, స్థానం లేదా దిశను సూచించే పదాలు (at, on, in, since, for)."
+    },
+    "example": "Meet me at 10 AM on Monday in Room 4. Studying since morning (point) / for 2 hours (duration).",
+    "mcq": {
+      "question": "Fill blank: 'He has been preparing ______ 6:00 AM.'",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "correctAnswer": "since",
+      "explanation": "'Since' is used for a specific starting point in time; 'for' is for duration."
+    }
+  },
+  {
+    "id": "gr-conj",
+    "title": {
+      "en": "Conjunctions",
+      "te": "సముచ్చయాలు"
+    },
+    "rule": {
+      "en": "Joins words, phrases, or clauses (and, but, or, although, because, yet, neither...nor).",
+      "te": "పదాలు లేదా వాక్యాలను కలిపే పదాలు (and, but, because, although)."
+    },
+    "example": "Although it rained heavily, all candidates attended the seminar.",
+    "mcq": {
+      "question": "Pick the right conjunction: '______ she was nervous, she spoke clearly.'",
+      "options": [
+        "Although",
+        "Because",
+        "Since",
+        "Therefore"
+      ],
+      "correctAnswer": "Although",
+      "explanation": "'Although' introduces contrast cleanly (never use 'but' right after 'although')."
+    }
+  },
+  {
+    "id": "gr-interj",
+    "title": {
+      "en": "Interjections",
+      "te": "ఆశ్చర్యార్థకాలు"
+    },
+    "rule": {
+      "en": "Short exclamations expressing sudden emotion (Wow!, Bravo!, Alas!, Oh!).",
+      "te": "ఆకస్మిక భావాలను వ్యక్తం చేసే పదాలు (Bravo!, Wow!)."
+    },
+    "example": "Bravo! That was a well-structured opening statement.",
+    "mcq": {
+      "question": "Which word is an interjection? 'Bravo! You solved all questions accurately.'",
+      "options": [
+        "You",
+        "Bravo!",
+        "Solved",
+        "Accurately"
+      ],
+      "correctAnswer": "Bravo!",
+      "explanation": "Interjections express sudden praise or emotion and stand grammatically apart."
+    }
+  },
+  {
+    "id": "gr-tenses",
+    "title": {
+      "en": "Tenses",
+      "te": "కాలాలు (12 Forms)"
+    },
+    "rule": {
+      "en": "Expresses time (Present, Past, Future) and aspect (Simple, Continuous, Perfect, Perfect Continuous).",
+      "te": "క్రియ జరిగిన సమయాన్ని మరియు స్థితిని తెలియజేసే 12 రూపాలు."
+    },
+    "example": "Simple Present: daily habits ('I read daily'). Present Perfect: completed with present relevance ('I have submitted').",
+    "mcq": {
+      "question": "Choose correct tense: 'By next June, I ______ my graduation.'",
+      "options": [
+        "completed",
+        "am completing",
+        "will have completed",
+        "had complete"
+      ],
+      "correctAnswer": "will have completed",
+      "explanation": "Future Perfect ('will have + V3') marks completion before a future deadline."
+    }
+  },
+  {
+    "id": "gr-voice",
+    "title": {
+      "en": "Active & Passive Voice",
+      "te": "కర్తరి & కర్మణి వాక్యాలు"
+    },
+    "rule": {
+      "en": "Active highlights the doer (Subject acts); Passive highlights the receiver (Subject receives action).",
+      "te": "కర్తకు ప్రాధాన్యంActive; కర్మకు ప్రాధాన్యం Passive Voice."
+    },
+    "example": "Active: The student wrote an essay. → Passive: An essay was written by the student.",
+    "mcq": {
+      "question": "Convert to Passive: 'She prepares the presentation.'",
+      "options": [
+        "The presentation was prepared by her.",
+        "The presentation is prepared by her.",
+        "The presentation has prepared by her.",
+        "She is preparing the presentation."
+      ],
+      "correctAnswer": "The presentation is prepared by her.",
+      "explanation": "Simple present active changes to 'is/am/are + past participle'."
+    }
+  },
+  {
+    "id": "gr-speech",
+    "title": {
+      "en": "Direct & Indirect Speech",
+      "te": "ప్రత్యక్ష & పరోక్ష కథనం"
+    },
+    "rule": {
+      "en": "Direct quotes exact words in quotation marks; Indirect reports the meaning with tense/pronoun shifts.",
+      "te": "ఒకరి మాటలను యథాతథంగా చెప్పడం Direct; మార్పులతో వివరించడం Indirect."
+    },
+    "example": "Direct: He said, 'I am ready.' → Indirect: He said that he was ready.",
+    "mcq": {
+      "question": "Convert to Indirect: 'Riya said, \"I will practise tomorrow.\"'",
+      "options": [
+        "Riya said she will practise tomorrow.",
+        "Riya said that she would practise the next day.",
+        "Riya says she would practise today.",
+        "Riya asked if she would practise."
+      ],
+      "correctAnswer": "Riya said that she would practise the next day.",
+      "explanation": "'will' shifts to 'would', 'I' to 'she', and 'tomorrow' to 'the next day'."
+    }
+  },
+  {
+    "id": "gr-sva",
+    "title": {
+      "en": "Subject-Verb Agreement",
+      "te": "కర్త-క్రియ ఏకీభవనం"
+    },
+    "rule": {
+      "en": "Singular subjects take singular verbs; plural subjects take plural verbs. 'Neither/Each/Everyone' take singular verbs.",
+      "te": "ఏకవచన కర్తకు ఏకవచన క్రియ, బహువచన కర్తకు బహువచన క్రియ వాడాలి."
+    },
+    "example": "Each of the students has (singular) submitted the assignment.",
+    "mcq": {
+      "question": "Choose correct verb: 'Neither the teacher nor the students ______ absent.'",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "has"
+      ],
+      "correctAnswer": "were",
+      "explanation": "With 'neither...nor', the verb agrees with the nearer subject ('students' -> plural 'were')."
+    }
+  },
+  {
+    "id": "gr-articles",
+    "title": {
+      "en": "Articles (A, An, The)",
+      "te": "ఆర్టికల్స్ (A, An, The)"
+    },
+    "rule": {
+      "en": "'A' before consonant sound, 'An' before vowel sound (e.g., an hour, a university), 'The' for specific/unique nouns.",
+      "te": "అచ్చు శబ్దానికి ముందు 'an', హల్లు శబ్దానికి ముందు 'a', ప్రత్యేకమైన దానికి 'the' వాడతారు."
+    },
+    "example": "An MLA met a university student at the library.",
+    "mcq": {
+      "question": "Select correct article: 'He is ______ honest candidate.'",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "correctAnswer": "An",
+      "explanation": "'Honest' begins with a silent 'h' and vowel sound 'o', so use 'An'."
+    }
+  },
+  {
+    "id": "gr-modals",
+    "title": {
+      "en": "Modal Verbs",
+      "te": "మోడల్ సహాయక క్రియలు"
+    },
+    "rule": {
+      "en": "Auxiliary verbs expressing ability, permission, advice, or necessity (can, could, may, might, must, should).",
+      "te": "సామర్థ్యం, అనుమతి లేదా బాధ్యతను తెలిపే క్రియలు (can, may, should, must)."
+    },
+    "example": "May I enter? (polite permission) | You should revise daily (advice).",
+    "mcq": {
+      "question": "Best polite modal for interview permission: '______ I sit down, please?'",
+      "options": [
+        "Must",
+        "May",
+        "Should",
+        "Will"
+      ],
+      "correctAnswer": "May",
+      "explanation": "'May I...' is standard polite formal English for permission."
+    }
+  },
+  {
+    "id": "gr-cond",
+    "title": {
+      "en": "Conditionals (Zero, 1st, 2nd, 3rd)",
+      "te": "నియత వాక్యాలు (If-clauses)"
+    },
+    "rule": {
+      "en": "Zero: general truth; First: likely future ('If you study, you will pass'); Second: hypothetical ('If I were...'); Third: past regret.",
+      "te": "నిజమయ్యే షరతులు (If + V1, will + V1) మరియు ఊహాజనిత షరతులు (If + V2, would + V1)."
+    },
+    "example": "If you practise daily, your fluency will improve.",
+    "mcq": {
+      "question": "Complete 1st Conditional: 'If he prepares well, he ______ confident in the interview.'",
+      "options": [
+        "felt",
+        "will feel",
+        "would have felt",
+        "feeling"
+      ],
+      "correctAnswer": "will feel",
+      "explanation": "1st conditional pairs Simple Present in the if-clause with 'will + base verb' in main clause."
+    }
+  },
+  {
+    "id": "gr-struct",
+    "title": {
+      "en": "Sentence Structure",
+      "te": "వాక్య నిర్మాణ రకాలు"
+    },
+    "rule": {
+      "en": "Simple (1 independent clause), Compound (2 independent + FANBOYS), Complex (independent + dependent clause).",
+      "te": "సరళ, సంయుక్త మరియు సంక్లిష్ట వాక్య నిర్మాణాలు."
+    },
+    "example": "Simple: I studied hard. Compound: I studied hard, so I succeeded.",
+    "mcq": {
+      "question": "Which sentence is Complex?",
+      "options": [
+        "The session began on time.",
+        "The bell rang and the session began.",
+        "When the bell rang, the session began.",
+        "Listen carefully and take notes."
+      ],
+      "correctAnswer": "When the bell rang, the session began.",
+      "explanation": "A dependent clause ('When the bell rang') joined to an independent clause makes a complex sentence."
+    }
+  },
+  {
+    "id": "gr-punct",
+    "title": {
+      "en": "Punctuation",
+      "te": "విరామ చిహ్నాలు"
+    },
+    "rule": {
+      "en": "Full stop (.), comma (,), apostrophe ('), colon (:), semicolon (;), and question mark (?) clarify written meaning.",
+      "te": "వాక్య స్పష్టతకు విరామ చిహ్నాల (కామా, పుల్‌స్టాప్, అపోస్ట్రోఫీ) సరైన వాడకం."
+    },
+    "example": "Let's (Let us) practise; it's (it is) essential vs its (possessive) impact.",
+    "mcq": {
+      "question": "Choose the correctly punctuated contraction: '______ important to proofread your email.'",
+      "options": [
+        "Its",
+        "It's",
+        "Its'",
+        "I'ts"
+      ],
+      "correctAnswer": "It's",
+      "explanation": "'It's' = It is; 'Its' shows possession without an apostrophe."
+    }
+  }
+]

@@ -1,0 +1,162 @@
+/* CareerPath AI - Competitive Exams & Mock Test Engine Styles */
+
+.exam-category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 16px;
+}
+
+.exam-card {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--cp-shadow-xs);
+}
+
+.exam-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Mock Test Layout */
+.test-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 20px;
+  align-items: start;
+}
+
+.test-topbar {
+  background: var(--cp-white);
+  color: var(--cp-text-900);
+  border: 1px solid var(--cp-border);
+  box-shadow: var(--cp-shadow-xs);
+  border-radius: var(--cp-radius-md);
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.timer-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--cp-gold-100);
+  border: 1px solid var(--cp-gold-500);
+  color: #855E12;
+  padding: 7px 14px;
+  border-radius: var(--cp-radius-full);
+  font-family: var(--cp-font-mono);
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.timer-pill.urgent {
+  background: var(--cp-danger);
+  color: var(--cp-white);
+  border-color: var(--cp-danger);
+}
+
+/* Question Palette */
+.palette-card {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 16px;
+  position: sticky;
+  top: calc(var(--cp-topbar-height) + 18px);
+}
+
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.palette-btn {
+  height: 38px;
+  border-radius: var(--cp-radius-xs);
+  border: 1px solid var(--cp-border-strong);
+  background: var(--cp-white);
+  color: var(--cp-navy-800);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.palette-btn.current {
+  box-shadow: 0 0 0 2px var(--cp-navy-800);
+}
+
+.palette-btn.answered {
+  background: var(--cp-success);
+  border-color: var(--cp-success);
+  color: var(--cp-white);
+}
+
+.palette-btn.marked {
+  background: var(--cp-purple-600);
+  border-color: var(--cp-purple-600);
+  color: var(--cp-white);
+}
+
+.palette-btn.answered-marked {
+  background: var(--cp-gold-500);
+  border-color: var(--cp-gold-500);
+  color: var(--cp-navy-900);
+}
+
+.palette-legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  font-size: 0.76rem;
+  color: var(--cp-text-500);
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 5px;
+}
+
+/* Roadmap Timeline */
+.roadmap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.roadmap-step {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: var(--cp-bg);
+  border-radius: var(--cp-radius-sm);
+  padding: 12px 14px;
+}
+
+.roadmap-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #172033;
+  color: var(--cp-gold-400);
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}

@@ -1,0 +1,462 @@
+[
+  {
+    "id": "ssub-1-5-core",
+    "level": "school",
+    "classId": "scls-5",
+    "boardId": "brd-cbse",
+    "name": "Primary Core (Mathematics, EVS, English, Hindi/Telugu)",
+    "semesterId": "sem-y1",
+    "practiceTag": "General Knowledge",
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "ssub-6-math",
+    "level": "school",
+    "classId": "scls-6",
+    "boardId": "brd-cbse",
+    "name": "Class 6 Mathematics (Ganita Prakash / AP & TS SCERT)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Mathematics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-6-sci",
+    "level": "school",
+    "classId": "scls-6",
+    "boardId": "brd-cbse",
+    "name": "Class 6 Science (Curiosity / State Board)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-8-sci",
+    "level": "school",
+    "classId": "scls-8",
+    "boardId": "brd-cbse",
+    "name": "Class 8 Science (Force, Friction, Combustion & Light)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-9-soc",
+    "level": "school",
+    "classId": "scls-9",
+    "boardId": "brd-cbse",
+    "name": "Class 9 Social Science (Geography, Polity, History, Eco)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Social Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-10-math",
+    "level": "school",
+    "classId": "scls-10",
+    "boardId": "brd-cbse",
+    "name": "Class 10 Mathematics (Quadratic, Trigonometry, Statistics)",
+    "semesterId": "sem-y2",
+    "practiceTag": "Mathematics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-10-sci",
+    "level": "school",
+    "classId": "scls-10",
+    "boardId": "brd-apscert",
+    "name": "Class 10 Science (Electricity, Optics, Acids-Bases, Life Processes)",
+    "semesterId": "sem-y2",
+    "practiceTag": "Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-11-phy",
+    "level": "school",
+    "classId": "scls-11",
+    "boardId": "brd-cbse",
+    "name": "Class 11 Physics (Laws of Motion, Thermodynamics)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Physics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-12-bio",
+    "level": "school",
+    "classId": "scls-12",
+    "boardId": "brd-cbse",
+    "name": "Class 12 Biology (Genetics, Molecular Inheritance, Biotechnology)",
+    "semesterId": "sem-y2",
+    "practiceTag": "Biology",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-int-math",
+    "level": "intermediate",
+    "courseId": "crs-inter-mpc",
+    "boardId": "brd-bieap",
+    "name": "Intermediate Mathematics I-A / I-B / II-A / II-B (MPC)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Mathematics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-int-phy",
+    "level": "intermediate",
+    "courseId": "crs-inter-mpc",
+    "boardId": "brd-bieap",
+    "name": "Intermediate Physics & Practicals (MPC / BiPC)",
+    "semesterId": "sem-y2",
+    "practiceTag": "Physics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-int-bio",
+    "level": "intermediate",
+    "courseId": "crs-inter-bipc",
+    "boardId": "brd-bieap",
+    "name": "Intermediate Botany & Zoology + Dissection/Slide Practicals",
+    "semesterId": "sem-y2",
+    "practiceTag": "Biology",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-int-acc",
+    "level": "intermediate",
+    "courseId": "crs-inter-mec",
+    "boardId": "brd-bieap",
+    "name": "Intermediate Accountancy & Commerce (MEC / CEC)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Accountancy",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-int-his",
+    "level": "intermediate",
+    "courseId": "crs-inter-hec",
+    "boardId": "brd-bieap",
+    "name": "Intermediate History, Economics & Civics (HEC)",
+    "semesterId": "sem-y2",
+    "practiceTag": "History",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-dip-c",
+    "level": "diploma",
+    "courseId": "crs-dip-cse",
+    "boardId": "brd-sbtet",
+    "name": "Programming in C, Data Structures & RDBMS (Sem 2–3)",
+    "semesterId": "sem-3",
+    "practiceTag": "Computer Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-dip-thermo",
+    "level": "diploma",
+    "courseId": "crs-dip-mech",
+    "boardId": "brd-sbtet",
+    "name": "Thermal Engineering & Manufacturing Technology",
+    "semesterId": "sem-4",
+    "practiceTag": "Physics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-dip-survey",
+    "level": "diploma",
+    "courseId": "crs-dip-civil",
+    "boardId": "brd-sbtet",
+    "name": "Surveying, Strength of Materials & Concrete Tech",
+    "semesterId": "sem-3",
+    "practiceTag": "Physics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-dip-machines",
+    "level": "diploma",
+    "courseId": "crs-dip-eee",
+    "boardId": "brd-sbtet",
+    "name": "DC/AC Machines & Power Systems",
+    "semesterId": "sem-4",
+    "practiceTag": "Physics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-dip-dld",
+    "level": "diploma",
+    "courseId": "crs-dip-ece",
+    "boardId": "brd-sbtet",
+    "name": "Digital Electronics & Microcontrollers",
+    "semesterId": "sem-3",
+    "practiceTag": "Physics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-iti-elec",
+    "level": "diploma",
+    "courseId": "crs-iti-trades",
+    "boardId": "brd-sbtet",
+    "name": "ITI Electrician / COPA Trade Theory & Workshop Practicals",
+    "semesterId": "sem-1",
+    "practiceTag": "Computer Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-deg-calc",
+    "level": "degree",
+    "courseId": "crs-deg-bsc-math",
+    "boardId": "brd-ugc",
+    "name": "Differential Equations, Real Analysis & Linear Algebra",
+    "semesterId": "sem-2",
+    "practiceTag": "Mathematics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-deg-bcom-acc",
+    "level": "degree",
+    "courseId": "crs-deg-bcom",
+    "boardId": "brd-ugc",
+    "name": "Financial Accounting, Corporate Accounting & Income Tax",
+    "semesterId": "sem-3",
+    "practiceTag": "Accountancy",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-deg-bca-web",
+    "level": "degree",
+    "courseId": "crs-deg-bca",
+    "boardId": "brd-ugc",
+    "name": "Data Structures, DBMS, OS & Web Technologies (BCA / B.Sc CS)",
+    "semesterId": "sem-4",
+    "practiceTag": "Computer Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-deg-pol",
+    "level": "degree",
+    "courseId": "crs-deg-ba-pol",
+    "boardId": "brd-ugc",
+    "name": "Indian Government, Constitutional Law & Public Admin",
+    "semesterId": "sem-2",
+    "practiceTag": "Political Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pro-dsa",
+    "level": "professional",
+    "courseId": "crs-pro-btech",
+    "boardId": "brd-ugc",
+    "name": "B.Tech Core: Data Structures, Algorithms, OS & Networks",
+    "semesterId": "sem-4",
+    "practiceTag": "Computer Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pro-anat",
+    "level": "professional",
+    "courseId": "crs-pro-mbbs",
+    "boardId": "brd-ugc",
+    "name": "MBBS Phase I: Human Anatomy, Physiology & Biochemistry",
+    "semesterId": "sem-1",
+    "practiceTag": "Biology",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pro-pharma",
+    "level": "professional",
+    "courseId": "crs-pro-bpharm",
+    "boardId": "brd-ugc",
+    "name": "Pharmacology, Medicinal Chemistry & Pharmaceutics",
+    "semesterId": "sem-4",
+    "practiceTag": "Chemistry",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pro-law",
+    "level": "professional",
+    "courseId": "crs-pro-llb",
+    "boardId": "brd-ugc",
+    "name": "Constitutional Law, Contract Act & Jurisprudence (LLB)",
+    "semesterId": "sem-2",
+    "practiceTag": "Political Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pg-mca-ai",
+    "level": "postgraduate",
+    "courseId": "crs-pg-mca",
+    "boardId": "brd-ugc",
+    "name": "Advanced Algorithms, Machine Learning & Cloud Computing",
+    "semesterId": "sem-2",
+    "practiceTag": "Computer Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pg-mba-fin",
+    "level": "postgraduate",
+    "courseId": "crs-pg-mba",
+    "boardId": "brd-ugc",
+    "name": "Corporate Finance, Managerial Economics & Strategic Mgmt",
+    "semesterId": "sem-2",
+    "practiceTag": "Business Studies",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pg-msc-phy",
+    "level": "postgraduate",
+    "courseId": "crs-pg-msc",
+    "boardId": "brd-ugc",
+    "name": "Quantum Mechanics & Statistical Physics (M.Sc)",
+    "semesterId": "sem-1",
+    "practiceTag": "Physics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-res-meth",
+    "level": "research",
+    "courseId": "crs-res-phd-core",
+    "boardId": "brd-ugc",
+    "name": "Research Methodology & Quantitative/Qualitative Design",
+    "semesterId": "sem-res",
+    "practiceTag": "Mathematics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-res-rpe",
+    "level": "research",
+    "courseId": "crs-res-phd-core",
+    "boardId": "brd-ugc",
+    "name": "Research & Publication Ethics (UGC Mandatory RPE Course)",
+    "semesterId": "sem-res",
+    "practiceTag": "English",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-res-lit",
+    "level": "research",
+    "courseId": "crs-res-phd-core",
+    "boardId": "brd-ugc",
+    "name": "Systematic Literature Review, Academic Writing & Thesis Prep",
+    "semesterId": "sem-res",
+    "practiceTag": "English",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-7-math",
+    "level": "school",
+    "classId": "scls-7",
+    "boardId": "brd-cbse",
+    "name": "Class 7 Mathematics & Geometry",
+    "semesterId": "sem-y1",
+    "practiceTag": "Mathematics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-9-sci",
+    "level": "school",
+    "classId": "scls-9",
+    "boardId": "brd-cbse",
+    "name": "Class 9 Science (Motion, Gravitation & Cell Biology)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-11-chem",
+    "level": "school",
+    "classId": "scls-11",
+    "boardId": "brd-cbse",
+    "name": "Class 11 Chemistry (Atomic Structure & Mole Concept)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Chemistry",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-12-eco",
+    "level": "school",
+    "classId": "scls-12",
+    "boardId": "brd-cbse",
+    "name": "Class 12 Macroeconomics & RBI Monetary Policy",
+    "semesterId": "sem-y2",
+    "practiceTag": "Economics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-int-chem",
+    "level": "intermediate",
+    "classId": "crs-inter-mpc",
+    "boardId": "brd-bieap",
+    "name": "Intermediate Chemistry (Physical, Inorganic & Organic)",
+    "semesterId": "sem-y1",
+    "practiceTag": "Chemistry",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-int-eco",
+    "level": "intermediate",
+    "classId": "crs-inter-cec",
+    "boardId": "brd-tsbie",
+    "name": "Intermediate Economics, Civics & Monetary Systems",
+    "semesterId": "sem-y2",
+    "practiceTag": "Economics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-dip-web",
+    "level": "diploma",
+    "classId": "crs-dip-ai",
+    "boardId": "brd-sbtet",
+    "name": "Python Scripting, Linux CLI & Web Basics",
+    "semesterId": "sem-s3",
+    "practiceTag": "Computer Science",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-deg-agri",
+    "level": "degree",
+    "classId": "crs-deg-agri",
+    "boardId": "brd-ugc",
+    "name": "Agronomy, Soil Chemistry & Crop Genetics",
+    "semesterId": "sem-s2",
+    "practiceTag": "Biology",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pro-ai",
+    "level": "professional",
+    "classId": "crs-pro-btech-ai",
+    "boardId": "brd-aicte",
+    "name": "Probability, Linear Algebra & Machine Learning Core",
+    "semesterId": "sem-s4",
+    "practiceTag": "Mathematics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pro-bed",
+    "level": "professional",
+    "classId": "crs-pro-deled",
+    "boardId": "brd-ugc",
+    "name": "Child Development, Inclusive Education & Pedagogy",
+    "semesterId": "sem-s1",
+    "practiceTag": "Teaching",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-pg-vlsi",
+    "level": "postgraduate",
+    "classId": "crs-pg-mtech-ai",
+    "boardId": "brd-aicte",
+    "name": "CMOS VLSI Design, Semiconductors & Digital Systems",
+    "semesterId": "sem-s1",
+    "practiceTag": "Physics",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ssub-res-ipr",
+    "level": "research",
+    "classId": "crs-phd",
+    "boardId": "brd-ugc",
+    "name": "Research Grants, IPR Patents & Data Reproducibility",
+    "semesterId": "sem-s2",
+    "practiceTag": "Research",
+    "verificationStatus": "verified"
+  }
+]

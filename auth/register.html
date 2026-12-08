@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Create Account — Build Your Dream Career</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/validation.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+</head>
+<body>
+  <div class="auth-shell">
+    <div class="auth-ambient" aria-hidden="true">
+      <div class="auth-float-icon i1">🎓</div>
+      <div class="auth-float-icon i2 is-gold">🏆</div>
+      <div class="auth-float-icon i3">📖</div>
+      <div class="auth-float-icon i4 is-gold">💡</div>
+      <div class="auth-float-icon i5">🚀</div>
+      <div class="auth-float-icon i6">📊</div>
+    </div>
+
+    <main class="auth-split">
+      <!-- Left Branding & Illustration Panel -->
+      <section class="auth-hero-panel">
+        <div class="auth-brand-row">
+          <a class="auth-brand-link" href="login.html">
+            <span class="auth-brand-mark" aria-hidden="true">📖</span>
+            <span>
+              <span class="auth-brand-name">CareerPath AI</span>
+              <span class="auth-brand-sub">Build Your Dream Career.</span>
+            </span>
+          </a>
+          <div class="auth-lang-pill" role="group" aria-label="Language">
+            <button type="button" class="auth-lang-btn" data-lang="en">EN</button>
+            <button type="button" class="auth-lang-btn" data-lang="te">తెలుగు</button>
+          </div>
+        </div>
+
+        <span class="auth-eyebrow">✨ Student Onboarding &amp; Profile Setup</span>
+        <h1 class="auth-hero-title">Discover Your Future. <span>Build Your Career.</span></h1>
+        <p class="auth-hero-copy">
+          Register your demo profile once to personalize your study planner, bilingual syllabus tracking, mock test history, and personalized career pathways from School through PhD &amp; Career readiness.
+        </p>
+
+        <div class="auth-illustration-card">
+          <img src="../assets/images/hero-student.svg" alt="CareerPath AI student onboarding illustration" width="150" height="133">
+          <div>
+            <strong style="display:block;font-size:1rem;color:#FBE49D;margin-bottom:6px;">Included With Your Profile</strong>
+            <div class="auth-pillars">
+              <div class="auth-pillar-chip">✅ Progress &amp; Analytics</div>
+              <div class="auth-pillar-chip">📅 Smart Study Planner</div>
+              <div class="auth-pillar-chip">🗺️ Career Comparisons</div>
+              <div class="auth-pillar-chip">🌐 Bilingual EN &amp; తెలుగు</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-security-note">
+          <strong>Frontend Prototype Security Notice:</strong> Never enter real-world passwords or sensitive identity credentials. Demo profiles persist locally in your browser via LocalStorage; production deployments require backend authentication, cryptographic password hashing, and database storage.
+        </div>
+      </section>
+
+      <!-- Right Glassmorphism Registration Card -->
+      <section class="auth-card-wrap">
+        <div class="auth-glass-card wide">
+          <div class="auth-mode-tabs" role="tablist" aria-label="Authentication Mode">
+            <a class="auth-mode-tab" href="login.html" role="tab" aria-selected="false">🔑 Login</a>
+            <a class="auth-mode-tab active" href="register.html" role="tab" aria-selected="true">✨ Create Account</a>
+          </div>
+
+          <div class="auth-card-head">
+            <h2>Create Student Account</h2>
+            <p>Fill out your student details to register a local CareerPath AI demo account.</p>
+          </div>
+
+          <div id="rg-alert" class="auth-alert" role="alert"></div>
+
+          <form id="register-form" class="auth-form-grid" novalidate>
+            <div class="auth-field">
+              <label class="auth-label" for="rg-fullName">Full Name *</label>
+              <input id="rg-fullName" type="text" class="auth-input" required placeholder="e.g. Kavya Sharma">
+              <span class="auth-field-err" id="err-rg-fullName"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-email">Email Address *</label>
+              <input id="rg-email" type="email" class="auth-input" required placeholder="student@example.com">
+              <span class="auth-field-err" id="err-rg-email"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-mobile">Mobile Number *</label>
+              <input id="rg-mobile" type="tel" class="auth-input" required placeholder="10-digit mobile number">
+              <span class="auth-field-err" id="err-rg-mobile"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-dob">Date of Birth *</label>
+              <input id="rg-dob" type="date" class="auth-input" required>
+              <span class="auth-field-err" id="err-rg-dob"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-gender">Gender (Optional)</label>
+              <select id="rg-gender" class="auth-input">
+                <option value="">Prefer not to say</option>
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="auth-field-err" id="err-rg-gender"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-preferredLanguage">Preferred Language *</label>
+              <select id="rg-preferredLanguage" class="auth-input">
+                <option value="en">English</option>
+                <option value="te">తెలుగు (Telugu)</option>
+              </select>
+              <span class="auth-field-err" id="err-rg-preferredLanguage"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-state">State *</label>
+              <input id="rg-state" type="text" class="auth-input" required placeholder="e.g. Andhra Pradesh" value="Andhra Pradesh">
+              <span class="auth-field-err" id="err-rg-state"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-district">District *</label>
+              <input id="rg-district" type="text" class="auth-input" required placeholder="e.g. Visakhapatnam">
+              <span class="auth-field-err" id="err-rg-district"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-educationLevel">Education Level *</label>
+              <select id="rg-educationLevel" class="auth-input" required>
+                <option value="">Select Education Level</option>
+                <option value="School Student">School Student</option>
+                <option value="Intermediate Student">Intermediate Student</option>
+                <option value="Diploma Student">Diploma Student</option>
+                <option value="ITI Student">ITI Student</option>
+                <option value="Degree Student">Degree Student</option>
+                <option value="Postgraduate Student">Postgraduate Student</option>
+                <option value="PhD / Research Student">PhD / Research Student</option>
+                <option value="Competitive Exam Aspirant">Competitive Exam Aspirant</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="auth-field-err" id="err-rg-educationLevel"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-currentClass">Current Class / Qualification *</label>
+              <input id="rg-currentClass" type="text" class="auth-input" required placeholder="e.g. Class 10 / B.Tech CSE 2nd Yr">
+              <span class="auth-field-err" id="err-rg-currentClass"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-password">Create Password (Demo) *</label>
+              <div class="auth-input-wrap">
+                <input id="rg-password" type="password" class="auth-input has-toggle" required minlength="6" placeholder="Min 6 chars (demo only)">
+                <button type="button" class="auth-pw-toggle" id="rg-pw-toggle">Show</button>
+              </div>
+              <div class="auth-strength-wrap">
+                <div class="auth-strength-bar"><div class="auth-strength-fill" id="rg-strength-fill"></div></div>
+                <div class="auth-strength-text" id="rg-strength-text">Password strength: —</div>
+              </div>
+              <span class="auth-field-err" id="err-rg-password"></span>
+            </div>
+
+            <div class="auth-field">
+              <label class="auth-label" for="rg-confirmPassword">Confirm Password *</label>
+              <div class="auth-input-wrap">
+                <input id="rg-confirmPassword" type="password" class="auth-input has-toggle" required minlength="6" placeholder="Re-enter demo password">
+                <button type="button" class="auth-pw-toggle" id="rg-cpw-toggle">Show</button>
+              </div>
+              <span class="auth-field-err" id="err-rg-confirmPassword"></span>
+            </div>
+
+            <div class="auth-field full">
+              <label class="auth-check-label" for="rg-acceptTerms">
+                <input id="rg-acceptTerms" type="checkbox">
+                <span>I understand this is a browser-local demo prototype and accept the Demo Terms &amp; LocalStorage Notice.</span>
+              </label>
+              <span class="auth-field-err" id="err-rg-acceptTerms"></span>
+            </div>
+
+            <div class="auth-field full">
+              <button type="submit" class="auth-btn-primary">Create CareerPath AI Account →</button>
+            </div>
+          </form>
+
+          <div class="auth-footer-switch">
+            Already registered? <a class="auth-text-link" href="login.html">Login to Your Account →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      var alertEl = document.getElementById('rg-alert');
+      var pwInp = document.getElementById('rg-password');
+      var cpwInp = document.getElementById('rg-confirmPassword');
+      var strFill = document.getElementById('rg-strength-fill');
+      var strText = document.getElementById('rg-strength-text');
+
+      var FIELDS = ['fullName', 'email', 'mobile', 'dob', 'state', 'district', 'educationLevel', 'currentClass', 'password', 'confirmPassword', 'acceptTerms'];
+
+      function syncLangButtons() {
+        var cur = CP.lang ? CP.lang.getLanguage() : 'en';
+        document.querySelectorAll('.auth-lang-btn').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-lang') === cur);
+        });
+      }
+      document.querySelectorAll('.auth-lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (CP.lang) CP.lang.setLanguage(btn.getAttribute('data-lang'));
+          syncLangButtons();
+        });
+      });
+      syncLangButtons();
+
+      function showAlert(msg, kind) {
+        alertEl.textContent = msg;
+        alertEl.className = 'auth-alert show ' + (kind || 'error');
+      }
+
+      function clearAllErrors() {
+        FIELDS.forEach(function (f) {
+          var inp = document.getElementById('rg-' + f);
+          var err = document.getElementById('err-rg-' + f);
+          if (err) err.textContent = '';
+          if (inp) inp.classList.remove('is-invalid');
+        });
+      }
+
+      function bindPwToggle(btnId, inp) {
+        var btn = document.getElementById(btnId);
+        btn.addEventListener('click', function () {
+          var hidden = inp.type === 'password';
+          inp.type = hidden ? 'text' : 'password';
+          btn.textContent = hidden ? 'Hide' : 'Show';
+        });
+      }
+      bindPwToggle('rg-pw-toggle', pwInp);
+      bindPwToggle('rg-cpw-toggle', cpwInp);
+
+      function updateStrength() {
+        var info = CP.validation.passwordStrength(pwInp.value);
+        strFill.style.width = info.pct + '%';
+        strFill.style.backgroundColor = info.color;
+        strText.textContent = 'Password strength: ' + info.label;
+        strText.style.color = info.score ? info.color : '#64748B';
+      }
+      pwInp.addEventListener('input', updateStrength);
+
+      cpwInp.addEventListener('input', function () {
+        var err = document.getElementById('err-rg-confirmPassword');
+        if (cpwInp.value && cpwInp.value !== pwInp.value) {
+          err.textContent = 'Passwords do not match.';
+          cpwInp.classList.add('is-invalid');
+        } else {
+          err.textContent = '';
+          cpwInp.classList.remove('is-invalid');
+        }
+      });
+
+      document.getElementById('register-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        clearAllErrors();
+        alertEl.className = 'auth-alert';
+
+        var payload = {
+          fullName: document.getElementById('rg-fullName').value,
+          email: document.getElementById('rg-email').value,
+          mobile: document.getElementById('rg-mobile').value,
+          dob: document.getElementById('rg-dob').value,
+          gender: document.getElementById('rg-gender').value,
+          state: document.getElementById('rg-state').value,
+          district: document.getElementById('rg-district').value,
+          educationLevel: document.getElementById('rg-educationLevel').value,
+          currentClass: document.getElementById('rg-currentClass').value,
+          preferredLanguage: document.getElementById('rg-preferredLanguage').value,
+          password: pwInp.value,
+          confirmPassword: cpwInp.value,
+          acceptTerms: document.getElementById('rg-acceptTerms').checked
+        };
+
+        var existingUsers = CP.storage.getItem(CP.storage.KEYS.USERS, []);
+        var check = CP.validation.validateRegistration(payload, existingUsers);
+        if (!check.ok) {
+          Object.keys(check.errors).forEach(function (f) {
+            var inp = document.getElementById('rg-' + f);
+            var err = document.getElementById('err-rg-' + f);
+            if (err) err.textContent = check.errors[f];
+            if (inp) inp.classList.add('is-invalid');
+          });
+          showAlert('Please review the highlighted validation errors before submitting.', 'error');
+          return;
+        }
+
+        var res = CP.auth.registerDemoUser(payload, { autoSignIn: false });
+        if (!res.ok) {
+          showAlert(res.error, 'error');
+          return;
+        }
+
+        showAlert('Registration successful! Redirecting you to the Login page...', 'success');
+        setTimeout(function () {
+          CP.router.navigate('auth/login.html', {
+            registered: '1',
+            email: res.user.email
+          });
+        }, 850);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Competitive Examination Syllabus Centre</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/syllabus.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/syllabus/syllabusManager.js"></script>
+  <script defer src="../js/syllabus/examSyllabusManager.js"></script>
+  <script defer src="../js/syllabus/syllabusBookmarks.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Competitive Examination Syllabus Centre (8 Categories)</h1>
+              <p class="page-subtitle">Government (UPSC, APPSC, TSPSC, SSC), Banking, Railways, Defence, Teaching (CTET/TET/UGC NET), Medical (NEET), Engineering (JEE/EAPCET/CUET/CLAT), GATE &amp; CAT.</p>
+            </div>
+          </div>
+          <section class="nc-filter-panel">
+            <div id="ce-cats" class="nc-subject-chips" style="flex:2;"></div>
+            <input id="ce-q" type="search" class="form-control" placeholder="Search exam or syllabus topic...">
+          </section>
+          <div id="ce-grid" class="grid-2"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.syllabus.ready(function () {
+        var SY = CP.syllabus;
+        var activeCat = 'All';
+
+        function render() {
+          document.getElementById('ce-cats').innerHTML = SY.exams.CATEGORIES.map(function (c) {
+            return '<button type="button" class="sy-pill' + (activeCat === c ? ' active' : '') + ' ce-cat" data-c="' + SY.esc(c) + '">' + SY.esc(c) + '</button>';
+          }).join('');
+
+          var list = SY.exams.filter({ category: activeCat, q: document.getElementById('ce-q').value });
+          document.getElementById('ce-grid').innerHTML = list.map(function (ex) {
+            var saved = SY.bookmarks.isSaved(ex.id);
+            return (
+              '<article class="card">' +
+              '  <div class="card-header"><span class="badge badge-purple">' + SY.esc(ex.category) + '</span><span class="badge ' + (ex.verificationStatus === 'verified' ? 'nc-badge-official' : 'nc-badge-pending') + '">' + SY.esc(ex.authority) + '</span></div>' +
+              '  <h2 class="card-title">' + SY.esc(ex.name) + '</h2>' +
+              '  <p class="card-muted" style="font-size:0.82rem;margin:6px 0;"><strong>Official Pattern Reference:</strong> ' + SY.esc(ex.pattern) + '</p>' +
+              '  <strong style="font-size:0.8rem;">Core Syllabus Units:</strong>' +
+              '  <ul style="padding-left:18px;margin:4px 0 12px;font-size:0.84rem;">' + ex.units.map(function (u) { return '<li>' + SY.esc(u) + '</li>'; }).join('') + '</ul>' +
+              '  <div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+              '    <a class="btn btn-sm btn-secondary" href="../pages/question-bank.html?q=' + encodeURIComponent(ex.practiceSubject || '') + '">Practice Qs →</a>' +
+              '    <a class="btn btn-sm btn-outline" href="../nextgen/testing-centre.html">Mock Test</a>' +
+              '    <a class="btn btn-sm btn-outline" href="' + SY.esc(ex.url) + '" target="_blank" rel="noopener noreferrer">Official Portal ↗</a>' +
+              '    <button type="button" class="btn btn-sm btn-outline ce-bm" data-id="' + SY.esc(ex.id) + '">' + (saved ? '★ Saved' : '☆ Save') + '</button>' +
+              '  </div>' +
+              '</article>'
+            );
+          }).join('');
+
+          document.querySelectorAll('.ce-cat').forEach(function (b) {
+            b.addEventListener('click', function () { activeCat = b.getAttribute('data-c'); render(); });
+          });
+          document.querySelectorAll('.ce-bm').forEach(function (b) {
+            b.addEventListener('click', function () {
+              var ex = SY.exams.getById(b.getAttribute('data-id'));
+              if (!ex) return;
+              SY.bookmarks.toggle({ id: ex.id, kind: 'Exam Syllabus', title: ex.name, sub: ex.authority, href: 'competitive-exams.html' });
+              render();
+            });
+          });
+        }
+        document.getElementById('ce-q').addEventListener('input', render);
+        render();
+      });
+    });
+  </script>
+</body>
+</html>

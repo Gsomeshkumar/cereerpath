@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Universal Syllabus Search &amp; Alphabetical Explorer</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/syllabus.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/syllabus/syllabusManager.js"></script>
+  <script defer src="../js/syllabus/boardManager.js"></script>
+  <script defer src="../js/syllabus/courseManager.js"></script>
+  <script defer src="../js/syllabus/subjectManager.js"></script>
+  <script defer src="../js/syllabus/chapterManager.js"></script>
+  <script defer src="../js/syllabus/topicManager.js"></script>
+  <script defer src="../js/syllabus/examSyllabusManager.js"></script>
+  <script defer src="../js/syllabus/syllabusSearch.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <section class="card">
+            <h1 class="page-title">Universal Syllabus Explorer &amp; Alphabetical Index</h1>
+            <div class="nc-filter-panel" style="border:none;padding:8px 0;box-shadow:none;">
+              <select id="ss-lvl" class="form-control">
+                <option value="all">All Levels</option>
+                <option value="school">School (1–12)</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="diploma">Diploma &amp; ITI</option>
+                <option value="degree">Degree (UG)</option>
+                <option value="professional">Professional &amp; Engg</option>
+                <option value="postgraduate">Postgraduate</option>
+                <option value="research">PhD &amp; Research</option>
+              </select>
+              <select id="ss-brd" class="form-control"><option value="all">All Boards / Authorities</option></select>
+              <select id="ss-sem" class="form-control"><option value="all">All Semesters / Years</option></select>
+              <input id="ss-q" type="search" class="form-control" placeholder="Search subject, course, chapter, topic or exam...">
+            </div>
+            <div id="ss-alpha" class="sy-alpha-bar"></div>
+          </section>
+          <div id="ss-out" style="display:flex;flex-direction:column;gap:16px;"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.syllabus.ready(function () {
+        var SY = CP.syllabus;
+
+        var selBrd = document.getElementById('ss-brd');
+        var selSem = document.getElementById('ss-sem');
+        SY.boards.getAll().forEach(function (b) { var o = document.createElement('option'); o.value = b.id; o.textContent = b.name; selBrd.appendChild(o); });
+        SY.courses.getSemesters().forEach(function (s) { var o = document.createElement('option'); o.value = s.id; o.textContent = s.name; selSem.appendChild(o); });
+
+        var qInp = document.getElementById('ss-q');
+        qInp.value = CP.router.getParam('q', '');
+        var activeLetter = 'All';
+        var LETTERS = ['All'].concat('ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''));
+
+        function render() {
+          document.getElementById('ss-alpha').innerHTML = LETTERS.map(function (l) {
+            return '<button type="button" class="sy-alpha-btn' + (activeLetter === l ? ' active' : '') + '" data-lt="' + l + '">' + l + '</button>';
+          }).join('');
+
+          var res = SY.search.query({
+            q: qInp.value,
+            level: document.getElementById('ss-lvl').value,
+            boardId: selBrd.value,
+            semesterId: selSem.value,
+            letter: activeLetter
+          });
+
+          document.getElementById('ss-out').innerHTML =
+            '<section class="card"><h2 class="card-title">Courses (' + res.courses.length + ')</h2><div class="grid-3" style="margin-top:8px;">' +
+            res.courses.slice(0, 12).map(function (c) { return '<a class="nc-topic-box" href="syllabus-details.html?courseId=' + SY.esc(c.id) + '"><strong>' + SY.esc(c.name) + '</strong><div class="card-muted" style="font-size:0.76rem;">' + SY.esc(c.level) + ' • ' + SY.esc(c.duration) + '</div></a>'; }).join('') +
+            '</div></section>' +
+            '<section class="card"><h2 class="card-title">Subjects (' + res.subjects.length + ') &amp; Topics (' + res.topics.length + ')</h2><div class="grid-2" style="margin-top:8px;">' +
+            res.subjects.slice(0, 12).map(function (s) { return '<a class="nc-topic-box" href="syllabus-details.html?subjectId=' + SY.esc(s.id) + '"><strong>' + SY.esc(s.name) + '</strong><div class="card-muted" style="font-size:0.76rem;">' + SY.esc(s.level) + ' • ' + SY.esc(s.verificationStatus) + '</div></a>'; }).join('') +
+            res.topics.slice(0, 8).map(function (t) { return '<a class="nc-topic-box" href="syllabus-details.html?subjectId=' + SY.esc(t.subjectId) + '"><strong>Topic: ' + SY.esc(t.title) + '</strong><div class="card-muted" style="font-size:0.76rem;">' + SY.esc(t.concepts) + '</div></a>'; }).join('') +
+            '</div></section>' +
+            '<section class="card"><h2 class="card-title">Competitive Exams (' + res.exams.length + ')</h2><div class="grid-3" style="margin-top:8px;">' +
+            res.exams.map(function (e) { return '<a class="nc-topic-box" href="competitive-exams.html"><strong>' + SY.esc(e.name) + '</strong><div class="card-muted" style="font-size:0.76rem;">' + SY.esc(e.category) + ' • ' + SY.esc(e.authority) + '</div></a>'; }).join('') +
+            '</div></section>';
+
+          document.querySelectorAll('[data-lt]').forEach(function (b) {
+            b.addEventListener('click', function () { activeLetter = b.getAttribute('data-lt'); render(); });
+          });
+        }
+        ['ss-lvl', 'ss-brd', 'ss-sem'].forEach(function (id) { document.getElementById(id).addEventListener('change', render); });
+        qInp.addEventListener('input', render);
+        render();
+      });
+    });
+  </script>
+</body>
+</html>

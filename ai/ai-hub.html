@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | AI Command &amp; Settings Hub</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/ai-suite.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/ai-core.js"></script>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <aside id="cp-sidebar"></aside>
+    <header id="cp-topbar"></header>
+    <main id="main-content" class="app-main">
+      <div class="page-container fade-up" style="display:flex;flex-direction:column;gap:18px;">
+
+        <section class="ai-hero-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;">
+            <div>
+              <span class="ai-status-pill" id="ai-hub-badge">Demo Engine Ready</span>
+              <h1 style="margin:10px 0 6px;color:#fff;">CareerPath AI — Intelligent Learning Ecosystem</h1>
+              <p style="margin:0;opacity:0.9;max-width:680px;">Connect a secure server-side AI endpoint or explore seamlessly in transparent Demo Mode with bilingual study guides, question generation, resume crafting, and real analytics.</p>
+            </div>
+            <a class="btn btn-gold" href="study-assistant.html">Open AI Study Chat →</a>
+          </div>
+        </section>
+
+        <!-- Backend Connection Contract (Zero Frontend API Keys) -->
+        <section class="card">
+          <h2 class="card-title">🔐 AI Service Connection Settings</h2>
+          <p class="card-muted" style="font-size:0.86rem;">Security Rule: API keys are <strong>never</strong> stored in frontend JavaScript or LocalStorage. To enable live AI generation, point this frontend to your own backend API proxy endpoint (e.g., <code>/api/ai/chat</code> or <code>https://your-backend.example/ai</code>).</p>
+          <form id="ai-cfg-form" class="form-grid" style="margin-top:12px;">
+            <div class="form-group">
+              <label class="form-label" for="ai-mode-sel">Execution Mode</label>
+              <select id="ai-mode-sel" class="form-control">
+                <option value="demo">Demo Mode (Local Knowledge &amp; Rules)</option>
+                <option value="backend">Secure Backend API Endpoint</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ai-ep-inp">Backend Proxy Endpoint URL (Optional)</label>
+              <input id="ai-ep-inp" type="url" class="form-control" placeholder="https://your-server.example/api/ai">
+            </div>
+            <div class="form-group full" style="flex-direction:row;gap:10px;">
+              <button type="submit" class="btn btn-primary">Save AI Settings</button>
+              <button type="button" id="ai-reset-cfg" class="btn btn-outline">Reset to Demo Mode</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- All 11 AI Tools Navigation Grid -->
+        <section class="card">
+          <h2 class="card-title" style="margin-bottom:12px;">🧭 Complete AI Navigation Suite</h2>
+          <div class="grid-3">
+            <a class="nc-topic-box" href="study-assistant.html"><strong>🤖 AI Study Assistant</strong><div class="card-muted" style="font-size:0.82rem;">Bilingual EN/తెలుగు explanations, chapter summaries &amp; chat history.</div></a>
+            <a class="nc-topic-box" href="study-assistant.html?mode=syllabus"><strong>📑 AI Syllabus Learning Assistant</strong><div class="card-muted" style="font-size:0.82rem;">Verified syllabus units, key concepts, summaries &amp; revision notes.</div></a>
+            <a class="nc-topic-box" href="career-advisor.html"><strong>🧭 AI Career Advisor</strong><div class="card-muted" style="font-size:0.82rem;">Qualification, skills, goals &amp; personalized pathways.</div></a>
+            <a class="nc-topic-box" href="career-advisor.html?tab=whatnext"><strong>🪜 AI What Next? Guidance</strong><div class="card-muted" style="font-size:0.82rem;">Step-by-step SSC → Inter/Diploma/ITI → Degree → PG → PhD comparisons.</div></a>
+            <a class="nc-topic-box" href="question-generator.html"><strong>📝 AI Question Generator</strong><div class="card-muted" style="font-size:0.82rem;">MCQs, short-answer &amp; long-answer practice generators.</div></a>
+            <a class="nc-topic-box" href="../pages/mock-test.html"><strong>📊 AI Mock Test Analyzer</strong><div class="card-muted" style="font-size:0.82rem;">Timed mocks, weak-area detection &amp; topic performance reports.</div></a>
+            <a class="nc-topic-box" href="../communication/communication-home.html"><strong>🎙️ AI Communication Trainer</strong><div class="card-muted" style="font-size:0.82rem;">English/Telugu learning, grammar hints &amp; speech feedback.</div></a>
+            <a class="nc-topic-box" href="../pages/mock-interview.html"><strong>💼 AI Mock Interview</strong><div class="card-muted" style="font-size:0.82rem;">HR, Technical, Fresher, Govt Job &amp; College Admission categories.</div></a>
+            <a class="nc-topic-box" href="resume-builder.html"><strong>📄 AI Resume Builder</strong><div class="card-muted" style="font-size:0.82rem;">AI-assisted summary writer, live A4 preview &amp; PDF print export.</div></a>
+            <a class="nc-topic-box" href="../pages/study-planner.html"><strong>📅 AI Study Planner</strong><div class="card-muted" style="font-size:0.82rem;">Exam-date weekly timetable builder &amp; weak-topic focus.</div></a>
+            <a class="nc-topic-box" href="../pages/doubt-solver.html"><strong>💡 AI Doubt Solver</strong><div class="card-muted" style="font-size:0.82rem;">Step-by-step doubts, text paste, doc excerpt &amp; follow-ups.</div></a>
+          </div>
+        </section>
+
+      </div>
+    </main>
+    <footer id="cp-footer"></footer>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.ui.ready(function () {
+        var modeSel = document.getElementById('ai-mode-sel');
+        var epInp = document.getElementById('ai-ep-inp');
+        var badge = document.getElementById('ai-hub-badge');
+
+        function sync() {
+          var c = CP.ai.getConfig();
+          modeSel.value = c.mode;
+          epInp.value = c.backendEndpoint || '';
+          badge.innerHTML = c.mode === 'backend' && c.backendEndpoint
+            ? '<span class="ai-status-dot live"></span>Backend AI Configured: ' + CP.storage.escapeHtml(c.backendEndpoint)
+            : '<span class="ai-status-dot"></span>Demo Mode Active (No External API Key Needed)';
+        }
+
+        sync();
+        document.getElementById('ai-cfg-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          CP.ai.saveConfig({ mode: modeSel.value, backendEndpoint: epInp.value });
+          sync();
+          CP.ui.toast('AI service settings updated.', 'success');
+        });
+        document.getElementById('ai-reset-cfg').addEventListener('click', function () {
+          CP.ai.saveConfig({ mode: 'demo', backendEndpoint: '' });
+          sync();
+          CP.ui.toast('Reset to Demo Mode.', 'info');
+        });
+      });
+    });
+  </script>
+</body>
+</html>

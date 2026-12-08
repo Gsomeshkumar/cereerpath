@@ -1,0 +1,92 @@
+[
+  {
+    "id": "dc-1",
+    "title": {
+      "en": "Speak for 1 Minute",
+      "te": "1 నిమిషం మాట్లాడండి"
+    },
+    "desc": "Pick any daily topic (e.g., My Ideal Career) and speak continuously for 60 seconds using the Practice Timer.",
+    "mins": 2,
+    "page": "public-speaking.html"
+  },
+  {
+    "id": "dc-2",
+    "title": {
+      "en": "Introduce Yourself",
+      "te": "మిమ్మల్ని మీరు పరిచయం చేసుకోండి"
+    },
+    "desc": "Deliver a 45-second Present-Past-Future introduction clearly and record or review it.",
+    "mins": 3,
+    "page": "spoken-english.html"
+  },
+  {
+    "id": "dc-3",
+    "title": {
+      "en": "Learn 10 New Words",
+      "te": "10 కొత్త పదాలు నేర్చుకోండి"
+    },
+    "desc": "Review today's vocabulary flashcards and write 2 original sentences.",
+    "mins": 5,
+    "page": "vocabulary.html"
+  },
+  {
+    "id": "dc-4",
+    "title": {
+      "en": "Read One Paragraph",
+      "te": "ఒక పేరాగ్రాఫ్ చదవండి"
+    },
+    "desc": "Complete a timed reading passage and answer its comprehension question.",
+    "mins": 4,
+    "page": "reading-practice.html"
+  },
+  {
+    "id": "dc-5",
+    "title": {
+      "en": "Write One Short Essay / Email",
+      "te": "ఒక చిన్న వ్యాసం లేదా ఈమెయిల్ రాయండి"
+    },
+    "desc": "Draft a structured 80-word paragraph or formal email in the Writing Lab.",
+    "mins": 7,
+    "page": "writing-practice.html"
+  },
+  {
+    "id": "dc-6",
+    "title": {
+      "en": "Listen to an English Conversation",
+      "te": "ఆంగ్ల సంభాషణ వినండి"
+    },
+    "desc": "Play one TTS dialogue lesson and complete the listening check question.",
+    "mins": 3,
+    "page": "listening-practice.html"
+  },
+  {
+    "id": "dc-7",
+    "title": {
+      "en": "Explain One Topic Clearly",
+      "te": "ఒక అంశాన్ని స్పష్టంగా వివరించండి"
+    },
+    "desc": "Explain an Syllabus or Career topic in simple English without jargon.",
+    "mins": 3,
+    "page": "english-learning.html"
+  },
+  {
+    "id": "dc-8",
+    "title": {
+      "en": "Practice One Interview Question",
+      "te": "ఒక ఇంటర్వ్యూ ప్రశ్న సాధన చేయండి"
+    },
+    "desc": "Answer one HR or Behavioral question using the STAR framework.",
+    "mins": 4,
+    "page": "interview-communication.html"
+  },
+  {
+    "id": "dc-9",
+    "title": {
+      "en": "Participate in a GD Exercise",
+      "te": "GD సాధనలో పాల్గొనండి"
+    },
+    "desc": "Practise one polite agreement and one structured conclusion phrase for a GD topic.",
+    "mins": 5,
+    "page": "group-discussion.html"
+  }
+]

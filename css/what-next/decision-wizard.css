@@ -1,0 +1,75 @@
+/* What Next? - Multi-Step Decision Wizard & Explainable Recommendations */
+.wn-wizard-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.wn-step-pill {
+  padding: 8px 10px;
+  border-radius: var(--cp-radius-sm);
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--cp-text-500);
+}
+
+.wn-step-pill.active {
+  background: var(--cp-purple-600);
+  border-color: var(--cp-purple-600);
+  color: #FFFFFF;
+}
+
+.wn-step-pill.done {
+  background: var(--cp-success-bg);
+  border-color: var(--cp-success-border);
+  color: #065F46;
+}
+
+.wn-rec-card {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-left: 5px solid var(--cp-purple-600);
+  border-radius: var(--cp-radius-md);
+  padding: 18px;
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.wn-match-score {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--cp-radius-full);
+  background: var(--cp-gold-100);
+  color: #92400E;
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.wn-skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wn-skill-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--cp-radius-full);
+  border: 1px solid var(--cp-border-strong);
+  background: var(--cp-surface-alt);
+  font-size: 0.83rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .wn-wizard-stepper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

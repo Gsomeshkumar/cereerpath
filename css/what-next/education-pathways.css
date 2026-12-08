@@ -1,0 +1,100 @@
+/* What Next? - Education Qualification Cards & Branching Flowcharts */
+.wn-flowchart {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 18px;
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+}
+
+.wn-flow-root {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: center;
+  background: var(--cp-purple-600);
+  color: #FFFFFF;
+  padding: 12px 22px;
+  border-radius: var(--cp-radius-full);
+  font-weight: 700;
+  box-shadow: var(--cp-shadow-md);
+}
+
+.wn-flow-connector {
+  width: 2px;
+  height: 18px;
+  background: var(--cp-purple-500);
+  margin: -10px auto;
+}
+
+.wn-flow-branches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.wn-flow-node {
+  background: var(--cp-white);
+  border: 1.5px solid var(--cp-border-strong);
+  border-top: 4px solid var(--cp-gold-500);
+  border-radius: var(--cp-radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  transition: transform var(--cp-transition), box-shadow var(--cp-transition), border-color var(--cp-transition);
+}
+
+.wn-flow-node:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--cp-shadow-md);
+  border-color: var(--cp-purple-600);
+}
+
+.wn-qual-group {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 18px;
+}
+
+.wn-qual-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.wn-qual-btn {
+  padding: 8px 14px;
+  border-radius: var(--cp-radius-sm);
+  border: 1px solid var(--cp-border-strong);
+  background: var(--cp-surface-alt);
+  color: var(--cp-text-900);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--cp-transition);
+}
+
+.wn-qual-btn:hover,
+.wn-qual-btn.active {
+  background: var(--cp-purple-600);
+  color: #FFFFFF;
+  border-color: var(--cp-purple-600);
+}
+
+.wn-expand-body {
+  display: none;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--cp-border-strong);
+  font-size: 0.86rem;
+}
+
+.wn-expandable.open .wn-expand-body {
+  display: block;
+}

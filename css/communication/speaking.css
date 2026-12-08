@@ -1,0 +1,69 @@
+/* Speaking, Listening, Voice Tools & Practice Timer Styles */
+.cm-audio-bar {
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cm-dialogue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cm-dialogue-line {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cm-dialogue-line.is-b {
+  border-left: 4px solid #3B82F6;
+}
+
+.cm-dialogue-line.is-a {
+  border-left: 4px solid var(--cp-purple-600);
+}
+
+.cm-voice-studio {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-top: 4px solid #3B82F6;
+  border-radius: var(--cp-radius-lg);
+  padding: 18px 20px;
+  box-shadow: var(--cp-shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cm-timer-clock {
+  font-family: var(--cp-font-mono);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--cp-purple-600);
+  line-height: 1.1;
+}
+
+.cm-rec-item {
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}

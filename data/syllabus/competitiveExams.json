@@ -1,0 +1,419 @@
+[
+  {
+    "id": "ce-upsc",
+    "category": "Government",
+    "name": "UPSC Civil Services (CSE)",
+    "authority": "UPSC (upsc.gov.in)",
+    "pattern": "Prelims (GS I + CSAT II qualifying) + Mains (Essay + 4 GS + 2 Optional) + Interview",
+    "units": [
+      "Indian Polity & Constitution",
+      "Modern History & Art/Culture",
+      "Indian & World Geography",
+      "Indian Economy",
+      "Environment & Science Tech",
+      "Ethics (GS-IV)"
+    ],
+    "practiceSubject": "Political Science",
+    "url": "https://upsc.gov.in/examinations",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-appsc",
+    "category": "Government",
+    "name": "APPSC (Group 1 & Group 2)",
+    "authority": "APPSC",
+    "pattern": "Screening Prelims + Mains Written + Verification (as per latest APPSC notification)",
+    "units": [
+      "Indian & AP History",
+      "AP Economy & Bifurcation Issues",
+      "Indian Constitution",
+      "Science, Technology & Environment",
+      "Data Interpretation & Reasoning"
+    ],
+    "practiceSubject": "Social Science",
+    "url": "https://psc.ap.gov.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-tspsc",
+    "category": "Government",
+    "name": "TSPSC / TGPSC (Group 1, 2, 3 & 4)",
+    "authority": "TGPSC",
+    "pattern": "Objective Prelims + Written Mains (Group 1) / Multi-Paper Objective (Groups 2–4)",
+    "units": [
+      "Telangana Movement & State Formation",
+      "Indian Polity & Economy",
+      "Regional Geography & Culture",
+      "General Science & Current Affairs"
+    ],
+    "practiceSubject": "History",
+    "url": "https://www.tspsc.gov.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-statepsc",
+    "category": "Government",
+    "name": "Other State Public Service Commissions",
+    "authority": "Respective State PSC",
+    "pattern": "Varies by state PSC gazette (verify official portal)",
+    "units": [
+      "General Studies",
+      "State-Specific History & Economy",
+      "CSAT Aptitude"
+    ],
+    "practiceSubject": "Political Science",
+    "url": "https://upsc.gov.in/",
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "ce-ssc-cgl",
+    "category": "Government",
+    "name": "SSC CGL / CHSL / MTS / GD",
+    "authority": "Staff Selection Commission (ssc.gov.in)",
+    "pattern": "Tier-I & Tier-II CBT (Maths, Reasoning, English, General Awareness, Computer)",
+    "units": [
+      "Quantitative Aptitude (Arithmetic + Adv Maths)",
+      "General Intelligence & Reasoning",
+      "English Comprehension",
+      "General Awareness (6–10 తరగతులు GS)",
+      "Computer Knowledge"
+    ],
+    "practiceSubject": "Mathematics",
+    "url": "https://ssc.gov.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-ibps-po",
+    "category": "Banking",
+    "name": "IBPS PO / Clerk",
+    "authority": "IBPS (ibps.in)",
+    "pattern": "Prelims + Mains + PO Interview / Language Proficiency",
+    "units": [
+      "Quantitative Aptitude & Data Interpretation",
+      "Reasoning Ability & Puzzles",
+      "English Language",
+      "Banking & Financial Awareness",
+      "Computer Aptitude"
+    ],
+    "practiceSubject": "Economics",
+    "url": "https://www.ibps.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-sbi-rbi",
+    "category": "Banking",
+    "name": "SBI PO / SBI Clerk / RBI Grade B",
+    "authority": "SBI / RBI",
+    "pattern": "Phase I Prelims + Phase II Mains (ESI & FM for RBI) + Interview",
+    "units": [
+      "Monetary Policy & Financial Markets",
+      "Economic & Social Issues",
+      "Quantitative & DI",
+      "Verbal & Descriptive Essay"
+    ],
+    "practiceSubject": "Economics",
+    "url": "https://opportunities.rbi.org.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-rrb",
+    "category": "Railways",
+    "name": "RRB NTPC / Group D / ALP",
+    "authority": "Railway Recruitment Boards",
+    "pattern": "CBT-1 + CBT-2 (+ CBAT for ALP / Typing where applicable)",
+    "units": [
+      "General Science (General Physics, Chem, Bio 6–10)",
+      "Mathematics",
+      "General Intelligence & Reasoning",
+      "General Awareness & Current Affairs",
+      "Basic Science & Engineering (ALP)"
+    ],
+    "practiceSubject": "Science",
+    "url": "https://www.rrbcdg.gov.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-def",
+    "category": "Defence",
+    "name": "NDA / CDS / AFCAT / Agniveer",
+    "authority": "UPSC / IAF / Indian Armed Forces",
+    "pattern": "Written Objective Exam + SSB Interview & Medical",
+    "units": [
+      "Mathematics (Class 11–12 Level for NDA / 10th Arithmetic for CDS OTA)",
+      "General Ability Test (English + Physics/Chem/Bio/GS)",
+      "Military Aptitude (AFCAT)"
+    ],
+    "practiceSubject": "Mathematics",
+    "url": "https://upsc.gov.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-tet",
+    "category": "Teaching",
+    "name": "CTET / AP TET / TS TET",
+    "authority": "CBSE / State School Education Dept",
+    "pattern": "Paper I (Classes 1–5) & Paper II (Classes 6–8) — Child Dev, Languages, Math/Sci or Soc",
+    "units": [
+      "Child Development & Pedagogy",
+      "Language I & Language II",
+      "Core Mathematics & Environmental/Science",
+      "Social Studies Pedagogy"
+    ],
+    "practiceSubject": "Social Science",
+    "url": "https://ctet.nic.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-ugcnet",
+    "category": "Teaching",
+    "name": "UGC NET (JRF & Assistant Professor)",
+    "authority": "NTA (ugcnet.nta.ac.in)",
+    "pattern": "Paper 1 (Teaching & Research Aptitude, 50 Qs) + Paper 2 (Subject Specific, 100 Qs)",
+    "units": [
+      "Teaching & Research Aptitude",
+      "Reading Comprehension & DI",
+      "ICT & Higher Education Governance",
+      "83+ Postgrad Subject Specialisations"
+    ],
+    "practiceSubject": "English",
+    "url": "https://ugcnet.nta.ac.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-neet",
+    "category": "Medical",
+    "name": "NEET UG / NEET PG / INI-CET",
+    "authority": "NTA / NBEMS / AIIMS",
+    "pattern": "NEET UG: 180 compulsory Physics, Chemistry, Botany & Zoology MCQs (Class 11–12 Core)",
+    "units": [
+      "Class 11–12 Core Physics",
+      "Class 11–12 Core Chemistry (Physical, Organic, Inorganic)",
+      "Class 11–12 Core Biology (97/38 rationalised topics check NMC)",
+      "Clinical Pre/Para Subjects (for NEET PG / INI-CET)"
+    ],
+    "practiceSubject": "Biology",
+    "url": "https://neet.nta.nic.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-jee",
+    "category": "Engineering & Entrance",
+    "name": "JEE Main & JEE Advanced / EAPCET",
+    "authority": "NTA / IITs / State APSCHE/TSCHE",
+    "pattern": "Physics, Chemistry, Mathematics CBT (MCQs + Numerical Value)",
+    "units": [
+      "Algebra, Calculus, Coordinate Geometry & Vectors",
+      "Mechanics, Electrodynamics, Optics & Modern Physics",
+      "Physical, Inorganic & Organic Chemistry"
+    ],
+    "practiceSubject": "Physics",
+    "url": "https://jeemain.nta.nic.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-cuet",
+    "category": "Engineering & Entrance",
+    "name": "CUET UG / CLAT / NIFT",
+    "authority": "NTA / Consortium of NLUs / NIFT",
+    "pattern": "CUET: Language + Core Domain Subjects + General Test; CLAT: Reading-based Legal/Logical",
+    "units": [
+      "Syllabus Class 12 Domain Subjects (CUET)",
+      "Legal & Logical Reasoning (CLAT)",
+      "GAT & CAT Creative Ability (NIFT)"
+    ],
+    "practiceSubject": "English",
+    "url": "https://cuet.nta.nic.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-gate-cat",
+    "category": "Other Examinations",
+    "name": "GATE / CAT / MAT / CSIR NET",
+    "authority": "IITs/IISc / IIMs / AIMA / NTA",
+    "pattern": "GATE: Engineering Maths + Core Subject + GA; CAT: VARC, DILR, QA; CSIR NET: Physical/Chem/Life/Math Sci",
+    "units": [
+      "Engineering & Quantitative Aptitude",
+      "Data Interpretation & Logical Reasoning",
+      "Verbal Ability & Reading Comprehension",
+      "Core Branch / CSIR Research Topics"
+    ],
+    "practiceSubject": "Computer Science",
+    "url": "https://gate2025.iitr.ac.in/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-eapcet",
+    "category": "Engineering / Medical",
+    "name": "AP & TS EAPCET (EAMCET)",
+    "authority": "APSCHE / TGCHE",
+    "pattern": "160 MCQs (MPC: Maths 80 + Phy 40 + Chem 40 | BiPC: Bio 80 + Phy 40 + Chem 40), No Negative Marking",
+    "units": [
+      "Intermediate Maths I & II",
+      "Physics Mechanics & Optics",
+      "Chemistry Organic & Physical",
+      "Botany & Zoology"
+    ],
+    "practiceSubject": "Mathematics",
+    "url": "https://cets.apsche.ap.gov.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-ap-dsc",
+    "category": "Teaching",
+    "name": "AP DSC / Mega DSC (SGT & SA)",
+    "authority": "AP School Education",
+    "pattern": "SGT / School Assistant Computer Based Test + TET Weightage",
+    "units": [
+      "Class 1–10 SCERT Subjects",
+      "Perspectives in Education",
+      "Classroom Psychology",
+      "GK & Current Affairs"
+    ],
+    "practiceSubject": "Telugu",
+    "url": "https://apdsc.apcfss.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-ts-gurukulam",
+    "category": "Teaching",
+    "name": "TS Gurukulam (TREIRB) & TG DSC",
+    "authority": "TREIRB Telangana",
+    "pattern": "Paper I General Studies + Paper II Pedagogy + Paper III Subject Content",
+    "units": [
+      "Telangana History & Geography",
+      "Pedagogy & Methodology",
+      "Core Domain Mastery",
+      "English & Telugu"
+    ],
+    "practiceSubject": "Social Science",
+    "url": "https://treirb.telangana.gov.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-sachivalayam",
+    "category": "Government",
+    "name": "AP Grama / Ward Sachivalayam",
+    "authority": "AP Panchyat Raj & RD",
+    "pattern": "150 Questions (Part A General Studies + Part B Post Specific)",
+    "units": [
+      "73rd & 74th Constitutional Amendments",
+      "Rural Development",
+      "Mental Ability",
+      "General Science"
+    ],
+    "practiceSubject": "Political Science",
+    "url": "https://gramasachivalayam.ap.gov.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-clat-lawcet",
+    "category": "Law",
+    "name": "CLAT & AP/TS LAWCET",
+    "authority": "Consortium of NLUs / APSCHE",
+    "pattern": "CLAT: 120 Passage Questions | LAWCET: 120 Questions (GK, Legal Aptitude & Current Affairs)",
+    "units": [
+      "Constitutional Law & Writs",
+      "Legal Reasoning",
+      "Current Affairs",
+      "English Comprehension"
+    ],
+    "practiceSubject": "Political Science",
+    "url": "https://consortiumofnlus.ac.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-capf-isro",
+    "category": "Defence & PSU",
+    "name": "UPSC CAPF (AC) & ISRO / DRDO Tech",
+    "authority": "UPSC / ISRO / DRDO",
+    "pattern": "CAPF Paper I GS + Paper II Essay | ISRO/DRDO Objective Technical + Aptitude",
+    "units": [
+      "General Science & Physics",
+      "Indian Polity & Internal Security",
+      "Engineering Maths & Aptitude",
+      "Descriptive Precis"
+    ],
+    "practiceSubject": "Physics",
+    "url": "https://upsc.gov.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-navodaya",
+    "category": "School Residential",
+    "name": "Jawahar Navodaya Vidyalaya (JNVST)",
+    "authority": "Navodaya Vidyalaya Samiti",
+    "pattern": "80 Objective MCQs (MAT 40 + Arithmetic 20 + Language 20), 100 Marks",
+    "units": [
+      "Odd-Man-Out & Pattern Puzzles",
+      "Fractions, Percentage & Area",
+      "Reading Comprehension"
+    ],
+    "practiceSubject": "Mathematics",
+    "url": "https://navodaya.gov.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-sainik",
+    "category": "Defence School",
+    "name": "Sainik School Entrance (AISSEE Class 6 & 9)",
+    "authority": "NTA (AISSEE)",
+    "pattern": "Class 6: 125 Qs (300 Marks) | Class 9: 150 Qs (400 Marks)",
+    "units": [
+      "Class 5–8 Mathematics",
+      "Intelligence & Analogies",
+      "General Knowledge & Defence",
+      "English / Telugu"
+    ],
+    "practiceSubject": "Mathematics",
+    "url": "https://exams.nta.ac.in/AISSEE/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-emrs",
+    "category": "Residential School",
+    "name": "EMRS Admission & NESTS EMRS Recruitment",
+    "authority": "NESTS Tribal Affairs / State Societies",
+    "pattern": "Entrance Test (Class 6/9) | ESSE TGT/PGT/Warden CBT",
+    "units": [
+      "Mental Ability",
+      "NCERT Science & Social",
+      "Pedagogy & NEP 2020",
+      "Tribal Heritage & Languages"
+    ],
+    "practiceSubject": "Science",
+    "url": "https://emrs.tribal.gov.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-aprjc",
+    "category": "Junior College CET",
+    "name": "APRJC CET (AP Residential Jr Colleges)",
+    "authority": "APREIS",
+    "pattern": "150 MCQs (50 English + 50 Core-I + 50 Core-II for MPC / BiPC / MEC)",
+    "units": [
+      "Class 10 Mathematics",
+      "Class 10 Physical Science",
+      "Class 10 Biology & Social",
+      "English Grammar"
+    ],
+    "practiceSubject": "Science",
+    "url": "https://aprs.apcfss.in",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ce-aprdc",
+    "category": "Degree College CET",
+    "name": "APRDC CET (AP Residential Degree Colleges)",
+    "authority": "APREIS",
+    "pattern": "150 MCQs across Inter MPC / BiPC / CEC Streams + English",
+    "units": [
+      "Intermediate Maths / Biology",
+      "Physics & Chemistry",
+      "History, Economics & Polity",
+      "English Vocabulary & Prepositions"
+    ],
+    "practiceSubject": "Economics",
+    "url": "https://aprs.apcfss.in",
+    "verificationStatus": "verified"
+  }
+]

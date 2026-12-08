@@ -1,0 +1,194 @@
+[
+  {
+    "id": "sch-10-sci-elec",
+    "subjectId": "ssub-10-sci",
+    "unitNumber": 11,
+    "title": "Electricity, Ohm's Law & Circuit Heating",
+    "objectives": "Compute equivalent resistance in series/parallel & electrical power.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-10-math-quad",
+    "subjectId": "ssub-10-math",
+    "unitNumber": 4,
+    "title": "Quadratic Equations & Nature of Roots",
+    "objectives": "Apply discriminant D = b^2 - 4ac to classify roots.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-12-bio-mol",
+    "subjectId": "ssub-12-bio",
+    "unitNumber": 5,
+    "title": "Molecular Basis of Inheritance & DNA",
+    "objectives": "Explain DNA replication, transcription & lac operon regulation.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-dip-dbms",
+    "subjectId": "ssub-dip-c",
+    "unitNumber": 3,
+    "title": "Relational Databases & Normalisation (1NF–3NF)",
+    "objectives": "Design primary/foreign key schemas and write SQL GROUP BY queries.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-pro-dsa",
+    "subjectId": "ssub-pro-dsa",
+    "unitNumber": 2,
+    "title": "Trees, Graphs & Asymptotic Complexity",
+    "objectives": "Analyse BFS, DFS, Dijkstra shortest path and Big-O time bounds.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-deg-acc",
+    "subjectId": "ssub-deg-bcom-acc",
+    "unitNumber": 1,
+    "title": "Partnership & Company Final Accounts",
+    "objectives": "Prepare P&L Appropriation, Balance Sheet & Cash Flow.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-res-ethics",
+    "subjectId": "ssub-res-rpe",
+    "unitNumber": 1,
+    "title": "Philosophy, Scientific Integrity & Plagiarism Rules",
+    "objectives": "Apply UGC ethical guidelines, citation hygiene, and predatory journal screening.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-pg-pending",
+    "subjectId": "ssub-pg-msc-phy",
+    "unitNumber": 2,
+    "title": "Perturbation Theory & Scattering (University Electives)",
+    "objectives": "Varies by university BoS — mark checked against your university syllabus PDF.",
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "sch-6-sci-food",
+    "subjectId": "ssub-6-sci",
+    "unitNumber": 2,
+    "title": "Components of Food & Balanced Nutrition",
+    "objectives": "Identify starch/protein tests and vitamin deficiency disorders.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-8-sci-force",
+    "subjectId": "ssub-8-sci",
+    "unitNumber": 11,
+    "title": "Force, Pressure & Atmospheric Thrust",
+    "objectives": "Apply P = F/A in fluid and mechanical situations.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-9-soc-india",
+    "subjectId": "ssub-9-soc",
+    "unitNumber": 1,
+    "title": "India: Location, Standard Meridian & Drainage",
+    "objectives": "Analyze 82°30'E IST and Tropic of Cancer states.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-11-phy-motion",
+    "subjectId": "ssub-11-phy",
+    "unitNumber": 4,
+    "title": "Laws of Motion & Projectile Trajectory",
+    "objectives": "Derive projectile range max at 45° and Newton's 2nd law impulse.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-11-chem-atom",
+    "subjectId": "ssub-11-chem",
+    "unitNumber": 2,
+    "title": "Quantum Numbers & Shell Capacities (2n²)",
+    "objectives": "Determine subshell geometries and hybridization.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-12-eco-rbi",
+    "subjectId": "ssub-12-eco",
+    "unitNumber": 3,
+    "title": "Money, Banking & RBI Monetary Policy Instruments",
+    "objectives": "Evaluate CRR, OMO, GDP vs GNP, and Primary Deficit.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-int-math-calc",
+    "subjectId": "ssub-int-math",
+    "unitNumber": 5,
+    "title": "Matrices, Determinants & Differential Calculus",
+    "objectives": "Solve singular matrices and chain-rule derivatives.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-int-bio-phys",
+    "subjectId": "ssub-int-bio",
+    "unitNumber": 3,
+    "title": "Vascular Transport (Xylem/Phloem) & Renal Nephron",
+    "objectives": "Compare plant transport and mammalian double circulation.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-deg-bcom-tax",
+    "subjectId": "ssub-deg-bcom-acc",
+    "unitNumber": 2,
+    "title": "Corporate Balance Sheets, GST & Income Tax Slabs",
+    "objectives": "Prepare Schedule III statements and compute taxable income.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-deg-bca-dbms",
+    "subjectId": "ssub-deg-bca-web",
+    "unitNumber": 3,
+    "title": "Relational Algebra, Normalization & Frontend DOM",
+    "objectives": "Design 3NF schemas and responsive browser apps.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-pro-ai-ml",
+    "subjectId": "ssub-pro-ai",
+    "unitNumber": 2,
+    "title": "Supervised Learning, Gradient Descent & Evaluation",
+    "objectives": "Optimize loss functions and inspect precision/recall metrics.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-pro-law-const",
+    "subjectId": "ssub-pro-law",
+    "unitNumber": 1,
+    "title": "Fundamental Rights (Art. 14–32), Writs & Privacy",
+    "objectives": "Analyze Article 32 remedies and landmark SC jurisprudence.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-pro-bed-ped",
+    "subjectId": "ssub-pro-bed",
+    "unitNumber": 1,
+    "title": "Constructivist Pedagogy & Bilingual Assessment",
+    "objectives": "Design inclusive classroom lessons in English and Telugu.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-pg-vlsi-cmos",
+    "subjectId": "ssub-pg-vlsi",
+    "unitNumber": 1,
+    "title": "MOSFET Switching, Doping & Zener Regulation",
+    "objectives": "Differentiate pentavalent n-type vs trivalent p-type doping.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-pg-mba-fin",
+    "subjectId": "ssub-pg-mba-fin",
+    "unitNumber": 2,
+    "title": "Capital Budgeting, NPV & Fiscal Indicators",
+    "objectives": "Evaluate investment returns and macroeconomic indicators.",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sch-res-ipr",
+    "subjectId": "ssub-res-ipr",
+    "unitNumber": 2,
+    "title": "Patent Filing, Peer Review & Open Data Licensing",
+    "objectives": "Prepare reproducible datasets and ethical disclosures.",
+    "verificationStatus": "verified"
+  }
+]

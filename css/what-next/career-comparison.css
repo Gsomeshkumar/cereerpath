@@ -1,0 +1,18 @@
+/* What Next? - Up-to-4 Career Path Comparison Matrix */
+.wn-compare-slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.wn-compare-table th:first-child,
+.wn-compare-table td:first-child {
+  font-weight: 700;
+  color: var(--cp-navy-800);
+  min-width: 170px;
+  background: var(--cp-surface-alt);
+}
+
+.wn-compare-table td {
+  min-width: 210px;
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "res-pg-phd",
+    "stage": "After PG → PhD",
+    "title": { "en": "Doctoral Research (PhD / Integrated Research)", "te": "డాక్టోరల్ పరిశోధన (PhD)" },
+    "disciplines": ["Sciences & Engineering (CSIR-NET / GATE)", "Humanities & Commerce (UGC-NET)", "Interdisciplinary & Policy Research"],
+    "opportunities": "JRF Fellowship, Teaching Assistantship, Lab Research, International PhD",
+    "officialUrl": "https://www.ugc.gov.in"
+  },
+  {
+    "id": "res-phd-postdoc",
+    "stage": "After PhD → Postdoctoral / Academic / R&D",
+    "title": { "en": "Postdoctoral Research, University Faculty & Industry R&D", "te": "పోస్ట్ డాక్టోరల్, ఫ్యాకల్టీ & ఇండస్ట్రీ R&D" },
+    "disciplines": ["Postdoctoral Fellowship (SERB/NPDF/International)", "Research Associate / Research Scientist", "University Faculty", "Industry R&D & Scientific Consulting", "Deep-Tech Entrepreneurship"],
+    "opportunities": "Academic Tenure Track, National Labs, Patent & R&D Teams",
+    "officialUrl": "https://anrfonline.in"
+  },
+  {
+    "id": "res-postdoc-lead",
+    "stage": "After Postdoctoral Research → Leadership",
+    "title": { "en": "Senior Scientist, Principal Investigator, Professor & Research Director", "te": "సీనియర్ సైంటిస్ట్, ప్రిన్సిపల్ ఇన్వెస్టిగేటర్ & ప్రొఫెసర్" },
+    "disciplines": ["Principal Investigator (PI)", "Professor & Academic Leadership", "Research Director", "Industry R&D Leadership", "Scientific Innovation"],
+    "opportunities": "Leading Independent Labs, Multi-Institutional Grants, R&D Strategy",
+    "officialUrl": "https://dst.gov.in"
+  }
+]

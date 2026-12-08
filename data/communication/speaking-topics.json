@@ -1,0 +1,153 @@
+[
+  {
+    "id": "ps-stage",
+    "title": {
+      "en": "Stage Speaking",
+      "te": "వేదికపై ప్రసంగం"
+    },
+    "durationSec": 60,
+    "prompt": "Stand tall, scan left-center-right audience zones, and open with confidence.",
+    "outline": [
+      "Hook sentence",
+      "Main idea",
+      "Memorable closing"
+    ],
+    "topicIdea": "Why Curiosity Matters More Than Marks"
+  },
+  {
+    "id": "ps-prep",
+    "title": {
+      "en": "Speech Preparation",
+      "te": "ప్రసంగ తయారీ"
+    },
+    "durationSec": 120,
+    "prompt": "Research your audience, pick 3 memorable pillars, and rehearse transitions aloud.",
+    "outline": [
+      "Define audience",
+      "Draft 3 bullet pillars",
+      "Time rehearsal"
+    ],
+    "topicIdea": "My Blueprint for Student Time Management"
+  },
+  {
+    "id": "ps-pres",
+    "title": {
+      "en": "Presentation Skills",
+      "te": "ప్రెజెంటేషన్ నైపుణ్యాలు"
+    },
+    "durationSec": 120,
+    "prompt": "Speak to the audience—not the slide. State one clear takeaway per chart.",
+    "outline": [
+      "Context",
+      "Data highlight",
+      "Recommendation"
+    ],
+    "topicIdea": "Presenting a Science or Software Mini-Project"
+  },
+  {
+    "id": "ps-conf",
+    "title": {
+      "en": "Confidence Building",
+      "te": "ఆత్మవిశ్వాసం పెంచుకోవడం"
+    },
+    "durationSec": 60,
+    "prompt": "Slow your pace by 10% and breathe from your diaphragm before starting.",
+    "outline": [
+      "Slow breath",
+      "Strong greeting",
+      "Steady eye contact"
+    ],
+    "topicIdea": "One Challenge I Overcame Through Persistence"
+  },
+  {
+    "id": "ps-voice",
+    "title": {
+      "en": "Voice Modulation",
+      "te": "స్వర మాధుర్యం & హెచ్చుతగ్గులు"
+    },
+    "durationSec": 60,
+    "prompt": "Vary volume, pitch, and pauses—stress operative verbs rather than reading monotone.",
+    "outline": [
+      "Pause before key fact",
+      "Vary pitch on questions",
+      "Lower tone for emphasis"
+    ],
+    "topicIdea": "Speaking the Same Paragraph with Energy vs Calm"
+  },
+  {
+    "id": "ps-body",
+    "title": {
+      "en": "Body Language",
+      "te": "శరీర భాష (Body Language)"
+    },
+    "durationSec": 60,
+    "prompt": "Keep hands open above waist level, avoid pacing rapidly, and maintain warm posture.",
+    "outline": [
+      "Open palm gestures",
+      "Grounded stance",
+      "Warm facial expression"
+    ],
+    "topicIdea": "Demonstrating Open Posture During a 1-Minute Pitch"
+  },
+  {
+    "id": "ps-story",
+    "title": {
+      "en": "Storytelling",
+      "te": "కథ చెప్పే కళ"
+    },
+    "durationSec": 120,
+    "prompt": "Use Setting → Conflict → Turning Point → Takeaway so listeners remember your message.",
+    "outline": [
+      "Scene & character",
+      "Challenge faced",
+      "Lesson learned"
+    ],
+    "topicIdea": "A Book or Mentor That Changed My Perspective"
+  },
+  {
+    "id": "ps-imp",
+    "title": {
+      "en": "Impromptu Speaking (PREP)",
+      "te": "ఆశు ప్రసంగం (PREP పద్ధతి)"
+    },
+    "durationSec": 60,
+    "prompt": "Use PREP: Point → Reason → Example → Point when asked an unexpected topic.",
+    "outline": [
+      "Point",
+      "Reason",
+      "Example",
+      "Restate Point"
+    ],
+    "topicIdea": "Should Exams Test Practical Projects Alongside MCQs?"
+  },
+  {
+    "id": "ps-deb",
+    "title": {
+      "en": "Debate Practice",
+      "te": "వాదప్రతివాద సాధన"
+    },
+    "durationSec": 90,
+    "prompt": "Rebut claims with evidence rather than personal remarks.",
+    "outline": [
+      "State stance",
+      "Support with 2 facts",
+      "Address counter-argument"
+    ],
+    "topicIdea": "Remote Work vs In-Office Collaboration for Freshers"
+  },
+  {
+    "id": "ps-eng",
+    "title": {
+      "en": "Audience Engagement",
+      "te": "ప్రేక్షకులను ఆకట్టుకోవడం"
+    },
+    "durationSec": 90,
+    "prompt": "Ask a quick show-of-hands question or relatable everyday scenario within 20 seconds.",
+    "outline": [
+      "Relatable question",
+      "Acknowledge response",
+      "Connect to core theme"
+    ],
+    "topicIdea": "How Daily Habits Shape Long-Term Careers"
+  }
+]

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | AI Resume Builder</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/ai-suite.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/ai-core.js"></script>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <aside id="cp-sidebar"></aside>
+    <header id="cp-topbar"></header>
+    <main id="main-content" class="app-main">
+      <div class="page-container fade-up" style="display:flex;flex-direction:column;gap:16px;">
+
+        <section class="ai-hero-card no-print">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
+            <div>
+              <span class="ai-status-pill">📄 AI Resume Builder</span>
+              <h1 style="margin:8px 0 4px;color:#fff;">Student Resume Builder &amp; PDF Exporter</h1>
+              <p style="margin:0;opacity:0.9;">Draft an ATS-friendly student resume with AI-assisted summary phrasing derived strictly from the skills &amp; education you enter — zero fabricated credentials.</p>
+            </div>
+            <button type="button" id="rb-print-btn" class="btn btn-gold">🖨️ Download as PDF</button>
+          </div>
+        </section>
+
+        <div class="grid-2" style="align-items:start;">
+          <!-- Left Student Input Form -->
+          <section class="card no-print">
+            <h2 class="card-title">Your Details (Honest Input Only)</h2>
+            <form id="rb-form" class="form-grid" style="margin-top:10px;">
+              <div class="form-group"><label class="form-label" for="rb-name">Full Name</label><input id="rb-name" class="form-control" required placeholder="e.g. Kavya Sharma"></div>
+              <div class="form-group"><label class="form-label" for="rb-email">Email</label><input id="rb-email" type="email" class="form-control" required></div>
+              <div class="form-group"><label class="form-label" for="rb-phone">Mobile</label><input id="rb-phone" class="form-control"></div>
+              <div class="form-group"><label class="form-label" for="rb-loc">City / State</label><input id="rb-loc" class="form-control"></div>
+              <div class="form-group full"><label class="form-label" for="rb-edu">Education Details</label><textarea id="rb-edu" rows="2" class="form-control" placeholder="e.g. B.Tech Computer Science — JNTU (2023–2027), CGPA 8.4"></textarea></div>
+              <div class="form-group full"><label class="form-label" for="rb-skills">Verified Skills (comma-separated)</label><input id="rb-skills" class="form-control" placeholder="e.g. Python, HTML5, CSS3, SQL, Communication"></div>
+              <div class="form-group full"><label class="form-label" for="rb-proj">Projects</label><textarea id="rb-proj" rows="2" class="form-control" placeholder="e.g. Student Study Tracker Web App — Built quiz & analytics frontend"></textarea></div>
+              <div class="form-group full"><label class="form-label" for="rb-cert">Certifications &amp; Awards</label><input id="rb-cert" class="form-control" placeholder="e.g. Python Basics Certificate, Smart Hackathon Finalist"></div>
+              <div class="form-group full">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                  <label class="form-label" for="rb-obj" style="margin:0;">Career Objective / Summary</label>
+                  <button type="button" id="rb-ai-sum" class="btn btn-sm btn-secondary">✨ AI Draft Summary</button>
+                </div>
+                <textarea id="rb-obj" rows="3" class="form-control" placeholder="Write or draft your summary based strictly on your real skills & goals..."></textarea>
+              </div>
+              <div class="form-group full" style="flex-direction:row;gap:10px;">
+                <button type="submit" class="btn btn-primary">Save Draft &amp; Update Preview</button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Right Clean White A4 Preview Sheet -->
+          <section class="ai-resume-sheet" id="rb-preview"></section>
+        </div>
+
+      </div>
+    </main>
+    <footer id="cp-footer"></footer>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.ui.ready(function () {
+        var RB_KEY = 'cp_ai_resume_v1';
+        var esc = CP.storage.escapeHtml;
+        var user = CP.auth && CP.auth.getCurrentUser ? CP.auth.getCurrentUser() : null;
+        var saved = CP.storage.getItem(RB_KEY, null);
+
+        var fields = ['name', 'email', 'phone', 'loc', 'edu', 'skills', 'proj', 'cert', 'obj'];
+        function loadInitial() {
+          var d = saved || {
+            name: (user && user.fullName) || '',
+            email: (user && user.email) || '',
+            phone: (user && user.mobile) || '',
+            loc: user ? [user.district, user.state].filter(Boolean).join(', ') : '',
+            edu: user ? (user.currentClass || user.educationLevel || '') : '',
+            skills: (user && user.interests && user.interests.join(', ')) || '',
+            proj: '',
+            cert: '',
+            obj: ''
+          };
+          fields.forEach(function (f) {
+            var el = document.getElementById('rb-' + f);
+            if (el) el.value = d[f] || '';
+          });
+        }
+
+        function collect() {
+          var d = {};
+          fields.forEach(function (f) {
+            d[f] = document.getElementById('rb-' + f).value.trim();
+          });
+          return d;
+        }
+
+        function renderPreview() {
+          var d = collect();
+          var skillsArr = d.skills ? d.skills.split(',').map(function (s) { return s.trim(); }).filter(Boolean) : [];
+          document.getElementById('rb-preview').innerHTML =
+            '<h2>' + esc(d.name || 'Your Full Name') + '</h2>' +
+            '<div style="color:#475569;font-size:0.84rem;margin-top:4px;">' +
+            [d.email, d.phone, d.loc].filter(Boolean).map(esc).join(' • ') +
+            '</div>' +
+            '<div class="ai-resume-sec-title">Career Objective</div>' +
+            '<p style="margin:4px 0;">' + esc(d.obj || 'Enter a career objective or click "AI Draft Summary" to format one using your entered education and skills.') + '</p>' +
+            '<div class="ai-resume-sec-title">Education</div>' +
+            '<p style="margin:4px 0;white-space:pre-line;">' + esc(d.edu || 'Add your school, intermediate, diploma, degree, or PG details on the left.') + '</p>' +
+            '<div class="ai-resume-sec-title">Skills</div>' +
+            (skillsArr.length
+              ? '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;">' + skillsArr.map(function (s) { return '<span class="badge badge-purple">' + esc(s) + '</span>'; }).join('') + '</div>'
+              : '<p class="card-muted" style="margin:4px 0;">No skills listed yet.</p>') +
+            '<div class="ai-resume-sec-title">Projects</div>' +
+            '<p style="margin:4px 0;white-space:pre-line;">' + esc(d.proj || 'Add academic or personal projects you built.') + '</p>' +
+            '<div class="ai-resume-sec-title">Certifications &amp; Highlights</div>' +
+            '<p style="margin:4px 0;white-space:pre-line;">' + esc(d.cert || 'Optional: Add verified coursework or competition certificates.') + '</p>';
+        }
+
+        document.getElementById('rb-ai-sum').addEventListener('click', function () {
+          var d = collect();
+          if (!d.edu && !d.skills) {
+            CP.ui.toast('Enter your real education or skills first so the summary never invents credentials.', 'warning');
+            return;
+          }
+          var eduTxt = d.edu || 'student';
+          var skTxt = d.skills || 'analytical thinking and structured communication';
+          document.getElementById('rb-obj').value =
+            'Focused candidate pursuing ' + eduTxt + ' with hands-on skills in ' + skTxt + ', seeking opportunities to apply practical problem-solving and continuous learning.';
+          renderPreview();
+          CP.ui.toast('Drafted summary strictly from your entered qualifications & skills.', 'success');
+        });
+
+        fields.forEach(function (f) {
+          document.getElementById('rb-' + f).addEventListener('input', renderPreview);
+        });
+
+        document.getElementById('rb-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          CP.storage.setItem(RB_KEY, collect());
+          renderPreview();
+          CP.ui.toast('Resume draft saved locally!', 'success');
+        });
+
+        document.getElementById('rb-print-btn').addEventListener('click', function () {
+          window.print();
+        });
+
+        loadInitial();
+        renderPreview();
+      });
+    });
+  </script>
+</body>
+</html>

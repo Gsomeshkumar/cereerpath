@@ -1,0 +1,578 @@
+[
+  {
+    "id": "crs-inter-mpc",
+    "level": "intermediate",
+    "name": "MPC (Mathematics, Physics, Chemistry)",
+    "boardId": "brd-bieap",
+    "duration": "2 Years (1st & 2nd Year)",
+    "practicals": "Physics Lab, Chemistry Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-cbse"
+  },
+  {
+    "id": "crs-inter-bipc",
+    "level": "intermediate",
+    "name": "BiPC (Biology, Physics, Chemistry)",
+    "boardId": "brd-bieap",
+    "duration": "2 Years",
+    "practicals": "Botany, Zoology, Physics & Chemistry Labs",
+    "verificationStatus": "verified",
+    "sourceId": "ss-cbse"
+  },
+  {
+    "id": "crs-inter-mec",
+    "level": "intermediate",
+    "name": "MEC (Mathematics, Economics, Commerce)",
+    "boardId": "brd-bieap",
+    "duration": "2 Years",
+    "practicals": "Accounting Ledger & Statistics",
+    "verificationStatus": "verified",
+    "sourceId": "ss-cbse"
+  },
+  {
+    "id": "crs-inter-cec",
+    "level": "intermediate",
+    "name": "CEC (Civics, Economics, Commerce)",
+    "boardId": "brd-bieap",
+    "duration": "2 Years",
+    "practicals": "Commerce Case Projects",
+    "verificationStatus": "verified",
+    "sourceId": "ss-cbse"
+  },
+  {
+    "id": "crs-inter-hec",
+    "level": "intermediate",
+    "name": "HEC (History, Economics, Civics)",
+    "boardId": "brd-bieap",
+    "duration": "2 Years",
+    "practicals": "Source & Map Interpretation",
+    "verificationStatus": "verified",
+    "sourceId": "ss-cbse"
+  },
+  {
+    "id": "crs-inter-voc",
+    "level": "intermediate",
+    "name": "Vocational Intermediate (MLT / Accounting / CS / Agriculture)",
+    "boardId": "brd-bieap",
+    "duration": "2 Years",
+    "practicals": "On-Job Training & Trade Practicals",
+    "verificationStatus": "pending",
+    "sourceId": "ss-apscert"
+  },
+  {
+    "id": "crs-dip-cse",
+    "level": "diploma",
+    "name": "Diploma in Computer Engineering (DCME / CSE)",
+    "boardId": "brd-sbtet",
+    "duration": "3 Years (6 Semesters)",
+    "practicals": "C/Python/Web Labs, DBMS Lab, Networking",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-dip-mech",
+    "level": "diploma",
+    "name": "Diploma in Mechanical Engineering (DME)",
+    "boardId": "brd-sbtet",
+    "duration": "3 Years (6 Semesters)",
+    "practicals": "Workshop, CAD/CAM, Thermal & Fluid Labs",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-dip-civil",
+    "level": "diploma",
+    "name": "Diploma in Civil Engineering (DCE)",
+    "boardId": "brd-sbtet",
+    "duration": "3 Years (6 Semesters)",
+    "practicals": "Surveying, Concrete Testing, AutoCAD",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-dip-eee",
+    "level": "diploma",
+    "name": "Diploma in Electrical & Electronics (DEEE)",
+    "boardId": "brd-sbtet",
+    "duration": "3 Years (6 Semesters)",
+    "practicals": "Machines Lab, Power Systems, Wiring",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-dip-ece",
+    "level": "diploma",
+    "name": "Diploma in Electronics & Communication (DECE)",
+    "boardId": "brd-sbtet",
+    "duration": "3 Years (6 Semesters)",
+    "practicals": "Digital Electronics, Microcontrollers, PCB",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-iti-trades",
+    "level": "diploma",
+    "name": "ITI Trades & Vocational (Electrician, Fitter, COPA, Welder)",
+    "boardId": "brd-sbtet",
+    "duration": "1–2 Years (NSQF)",
+    "practicals": "70% Workshop Practicals + Employability Skills",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bsc-math",
+    "level": "degree",
+    "stream": "Science",
+    "name": "B.Sc Mathematics",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years (6–8 Semesters)",
+    "practicals": "Computational Math / Python Numerical Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bsc-phy",
+    "level": "degree",
+    "stream": "Science",
+    "name": "B.Sc Physics",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Mechanics, Optics, Electronics Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bsc-chem",
+    "level": "degree",
+    "stream": "Science",
+    "name": "B.Sc Chemistry",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Titration, Qualitative & Organic Synthesis Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bsc-bio",
+    "level": "degree",
+    "stream": "Science",
+    "name": "B.Sc Biology / Botany / Zoology",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Microscopy, Histology, Genetics Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bsc-cs",
+    "level": "degree",
+    "stream": "Technology",
+    "name": "B.Sc Computer Science",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Data Structures, DBMS, OS & Web Labs",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bsc-stat",
+    "level": "degree",
+    "stream": "Science",
+    "name": "B.Sc Statistics",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "R / Python Statistical Computing",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bsc-bioT",
+    "level": "degree",
+    "stream": "Science",
+    "name": "B.Sc Biotechnology",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "PCR, Microbiology & Bioinformatics Lab",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bcom",
+    "level": "degree",
+    "stream": "Commerce",
+    "name": "B.Com (Accounting, Finance, Business Studies & Economics)",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Tally / Financial Modelling / GST Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-ba-his",
+    "level": "degree",
+    "stream": "Arts & Humanities",
+    "name": "BA History",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Archival Research & Map Reading",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-ba-pol",
+    "level": "degree",
+    "stream": "Arts & Humanities",
+    "name": "BA Political Science",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Constitutional & Policy Case Studies",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-ba-geo",
+    "level": "degree",
+    "stream": "Arts & Humanities",
+    "name": "BA Geography",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "GIS, Cartography & Surveying",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-ba-soc",
+    "level": "degree",
+    "stream": "Arts & Humanities",
+    "name": "BA Sociology",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Social Field Survey",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-ba-psy",
+    "level": "degree",
+    "stream": "Arts & Humanities",
+    "name": "BA Psychology",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Psychometric Testing Lab",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-ba-eco",
+    "level": "degree",
+    "stream": "Arts & Humanities",
+    "name": "BA Economics",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Econometrics & Data Analysis",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-ba-eng",
+    "level": "degree",
+    "stream": "Arts & Humanities",
+    "name": "BA English Literature",
+    "boardId": "brd-ugc",
+    "duration": "3/4 Years",
+    "practicals": "Literary Criticism & Academic Writing",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-bca",
+    "level": "degree",
+    "stream": "Technology",
+    "name": "BCA (Bachelor of Computer Applications)",
+    "boardId": "brd-ugc",
+    "duration": "3 Years (6 Semesters)",
+    "practicals": "Full-Stack Web, Java/Python, SQL, Cloud Project",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-btech",
+    "level": "professional",
+    "name": "B.Tech / B.E. (CSE, ECE, EEE, Mechanical, Civil, AI/DS)",
+    "boardId": "brd-ugc",
+    "duration": "4 Years (8 Semesters)",
+    "practicals": "Engineering Workshops, Core Labs & Capstone",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-mbbs",
+    "level": "professional",
+    "name": "MBBS (NMC Competency-Based Medical Education)",
+    "boardId": "brd-ugc",
+    "duration": "4.5 Years + 1 Year Internship",
+    "practicals": "Anatomy Dissection, Clinical Ward Postings",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-bds",
+    "level": "professional",
+    "name": "BDS (Bachelor of Dental Surgery)",
+    "boardId": "brd-ugc",
+    "duration": "4 Years + 1 Year Internship",
+    "practicals": "Pre-clinical Prosthodontics & Dental Clinics",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-bpharm",
+    "level": "professional",
+    "name": "B.Pharm & Pharm.D (PCI Syllabus)",
+    "boardId": "brd-ugc",
+    "duration": "4 / 6 Years",
+    "practicals": "Pharmaceutics, Pharmacology & Clinical Rounds",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-bed",
+    "level": "professional",
+    "name": "B.Ed (NCTE Teacher Education)",
+    "boardId": "brd-ugc",
+    "duration": "2 Years (4 Semesters)",
+    "practicals": "School Internship & Micro-Teaching",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-llb",
+    "level": "professional",
+    "name": "LLB / BA LLB (BCI Legal Education)",
+    "boardId": "brd-ugc",
+    "duration": "3 / 5 Years",
+    "practicals": "Moot Court & Legal Aid Clinic",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-nurs",
+    "level": "professional",
+    "name": "B.Sc Nursing (INC Syllabus)",
+    "boardId": "brd-ugc",
+    "duration": "4 Years (8 Semesters)",
+    "practicals": "Clinical Hospital & Community Health Duty",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-agri",
+    "level": "professional",
+    "name": "B.Sc (Hons) Agriculture & BVSc (Veterinary)",
+    "boardId": "brd-ugc",
+    "duration": "4 / 5.5 Years",
+    "practicals": "RAWE Field Training & Animal Clinics",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-arch",
+    "level": "professional",
+    "name": "B.Arch (COA Architecture)",
+    "boardId": "brd-ugc",
+    "duration": "5 Years (10 Semesters)",
+    "practicals": "Architectural Design Studio & Internship",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pg-msc",
+    "level": "postgraduate",
+    "name": "M.Sc (Physics, Chemistry, Mathematics, Biology, CS)",
+    "boardId": "brd-ugc",
+    "duration": "2 Years (4 Semesters)",
+    "practicals": "Advanced Labs & M.Sc Dissertation",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pg-ma",
+    "level": "postgraduate",
+    "name": "M.A. (History, Economics, Political Science, English)",
+    "boardId": "brd-ugc",
+    "duration": "2 Years",
+    "practicals": "Seminar Papers & Dissertation",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pg-mcom",
+    "level": "postgraduate",
+    "name": "M.Com (Accounting, Corporate Finance, Taxation)",
+    "boardId": "brd-ugc",
+    "duration": "2 Years",
+    "practicals": "Financial Statement & Tax Project",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pg-mca",
+    "level": "postgraduate",
+    "name": "MCA (Master of Computer Applications)",
+    "boardId": "brd-ugc",
+    "duration": "2 Years (4 Semesters)",
+    "practicals": "AI/ML, Full-Stack & Cloud Industry Project",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pg-mba",
+    "level": "postgraduate",
+    "name": "MBA (Finance, Marketing, HR, Business Analytics)",
+    "boardId": "brd-ugc",
+    "duration": "2 Years (4 Semesters)",
+    "practicals": "Summer Internship & Case Analysis",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pg-mtech",
+    "level": "postgraduate",
+    "name": "M.Tech / M.E. / MS (Research Engineering)",
+    "boardId": "brd-ugc",
+    "duration": "2 Years",
+    "practicals": "Research Seminar & Thesis",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pg-med",
+    "level": "postgraduate",
+    "name": "MD / MS (Medical) / M.Pharm / M.Ed / LLM",
+    "boardId": "brd-ugc",
+    "duration": "2–3 Years",
+    "practicals": "Clinical Residency / Thesis",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-res-phd-core",
+    "level": "research",
+    "name": "PhD Core Coursework (UGC PhD Regulations — University-Specific)",
+    "boardId": "brd-ugc",
+    "duration": "Min 3–6 Years",
+    "practicals": "Coursework + Synopsis + Publications + Thesis Viva",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-res-mphil",
+    "level": "research",
+    "name": "M.Phil (Where Retained / Legacy Bridge Modules)",
+    "boardId": "brd-ugc",
+    "duration": "1–2 Years (Note: Discontinued under NEP 2020 except specific contexts)",
+    "practicals": "Research Dissertation",
+    "verificationStatus": "pending",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-res-postdoc",
+    "level": "research",
+    "name": "Postdoctoral Research Pathways (PDF / Research Associate)",
+    "boardId": "brd-ugc",
+    "duration": "1–3 Years Fellowship",
+    "practicals": "Independent Grant Proposal, Peer-Reviewed Journals & Lab Leadership",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-dip-ai",
+    "level": "diploma",
+    "name": "Diploma in Computer Engineering & Cloud / AI",
+    "boardId": "brd-sbtet",
+    "duration": "3 Years (6 Semesters)",
+    "practicals": "Python, Linux, Networking & Database Labs",
+    "verificationStatus": "verified",
+    "sourceId": "ss-aicte"
+  },
+  {
+    "id": "crs-iti-fitter",
+    "level": "diploma",
+    "name": "ITI Fitter, Welder & Mechanical Trade",
+    "boardId": "brd-sbtet",
+    "duration": "2 Years (NCVT)",
+    "practicals": "Workshop Fitting, Metrology & CAD Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-aicte"
+  },
+  {
+    "id": "crs-deg-agri",
+    "level": "degree",
+    "name": "B.Sc (Hons) Agriculture & Horticulture",
+    "boardId": "brd-ugc",
+    "duration": "4 Years (8 Semesters)",
+    "practicals": "Agronomy, Soil Science & Plant Pathology Labs",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-deg-data",
+    "level": "degree",
+    "name": "B.Sc Data Science, Statistics & Computer Applications",
+    "boardId": "brd-ugc",
+    "duration": "3–4 Years (NEP CBCS)",
+    "practicals": "Python, R/SQL Analytics & Statistics Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pro-btech-ai",
+    "level": "professional",
+    "name": "B.Tech Artificial Intelligence, ML & Data Engineering",
+    "boardId": "brd-aicte",
+    "duration": "4 Years (8 Semesters)",
+    "practicals": "Deep Learning, DBMS, OS & Cloud Deployment Labs",
+    "verificationStatus": "verified",
+    "sourceId": "ss-aicte"
+  },
+  {
+    "id": "crs-pro-btech-ece",
+    "level": "professional",
+    "name": "B.Tech Electronics, Embedded Systems & VLSI Design",
+    "boardId": "brd-aicte",
+    "duration": "4 Years (8 Semesters)",
+    "practicals": "Verilog HDL, Microcontrollers & Signal Processing",
+    "verificationStatus": "verified",
+    "sourceId": "ss-aicte"
+  },
+  {
+    "id": "crs-pro-deled",
+    "level": "professional",
+    "name": "D.El.Ed / B.Ed Teacher Education & Pedagogy",
+    "boardId": "brd-ugc",
+    "duration": "2 Years (4 Semesters)",
+    "practicals": "School Internship, Micro-Teaching & ICT Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-ugc"
+  },
+  {
+    "id": "crs-pg-mtech-ai",
+    "level": "postgraduate",
+    "name": "M.Tech Artificial Intelligence, VLSI & Structural Engg",
+    "boardId": "brd-aicte",
+    "duration": "2 Years (GATE Entry)",
+    "practicals": "GPU Labs, VLSI Cadence & Thesis Dissertation",
+    "verificationStatus": "verified",
+    "sourceId": "ss-aicte"
+  },
+  {
+    "id": "crs-pg-mph",
+    "level": "postgraduate",
+    "name": "MPH / M.Sc Biotechnology & Clinical Research",
+    "boardId": "brd-nmc-bci",
+    "duration": "2 Years (4 Semesters)",
+    "practicals": "Epidemiology, Biostatistics & Molecular Lab",
+    "verificationStatus": "verified",
+    "sourceId": "ss-nmc"
+  }
+]

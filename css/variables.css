@@ -1,0 +1,104 @@
+/* CareerPath AI - Global Design Tokens & Variables (Light Grey + White Education Theme) */
+:root {
+  /* Core Theme Palette */
+  --cp-bg: #F7F8FC;
+  --cp-white: #FFFFFF;
+  --cp-sidebar-bg: #F8FAFC;
+  --cp-header-bg: #FFFFFF;
+  --cp-surface-alt: #F8FAFC;
+  --cp-border: #E2E8F0;
+  --cp-border-strong: #CBD5E1;
+
+  --cp-text-900: #172033;
+  --cp-text-700: #334155;
+  --cp-text-500: #64748B;
+  --cp-text-400: #94A3B8;
+
+  /* Brand & Accent Colors */
+  --cp-navy-900: #0F172A;
+  --cp-navy-800: #172033;
+  --cp-navy-700: #24324D;
+  --cp-navy-600: #334155;
+
+  --cp-purple-700: #5528D6;
+  --cp-purple-600: #6D3DF5;
+  --cp-purple-500: #855CF8;
+  --cp-purple-100: #EDE9FE;
+  --cp-purple-50: #F5F3FF;
+
+  --cp-gold-600: #B48A34;
+  --cp-gold-500: #D6AD55;
+  --cp-gold-400: #D6AD55;
+  --cp-gold-100: #FEF7E6;
+  --cp-gold-50: #FFFBEB;
+
+  /* Semantic Colors */
+  --cp-success: #10B981;
+  --cp-success-bg: #ECFDF5;
+  --cp-success-border: #A7F3D0;
+
+  --cp-warning: #D97706;
+  --cp-warning-bg: #FFFBEB;
+  --cp-warning-border: #FDE68A;
+
+  --cp-danger: #EF4444;
+  --cp-danger-bg: #FEF2F2;
+  --cp-danger-border: #FECACA;
+
+  --cp-info: #3B82F6;
+  --cp-info-bg: #EFF6FF;
+  --cp-info-border: #BFDBFE;
+
+  /* Typography */
+  --cp-font-sans: "Inter", "Noto Sans Telugu", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --cp-font-display: "Poppins", "Inter", "Noto Sans Telugu", system-ui, sans-serif;
+  --cp-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout Dimensions */
+  --cp-sidebar-width: 240px;
+  --cp-topbar-height: 68px;
+  --cp-rightpanel-width: 310px;
+  --cp-container-max: 1400px;
+
+  /* Radii */
+  --cp-radius-xs: 8px;
+  --cp-radius-sm: 10px;
+  --cp-radius-md: 16px;
+  --cp-radius-lg: 20px;
+  --cp-radius-xl: 24px;
+  --cp-radius-full: 9999px;
+
+  /* Soft Shadows */
+  --cp-shadow-xs: 0 1px 3px rgba(23, 32, 51, 0.04);
+  --cp-shadow-sm: 0 4px 12px rgba(23, 32, 51, 0.05);
+  --cp-shadow-md: 0 8px 22px rgba(23, 32, 51, 0.07);
+  --cp-shadow-lg: 0 14px 32px rgba(23, 32, 51, 0.09);
+
+  /* Z-index */
+  --cp-z-base: 1;
+  --cp-z-sticky: 20;
+  --cp-z-sidebar: 40;
+  --cp-z-topbar: 50;
+  --cp-z-backdrop: 80;
+  --cp-z-drawer: 90;
+  --cp-z-modal: 100;
+  --cp-z-toast: 120;
+
+  /* Transitions */
+  --cp-transition: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  --cp-bg: #0F172A;
+  --cp-white: #1E293B;
+  --cp-sidebar-bg: #162033;
+  --cp-header-bg: #1E293B;
+  --cp-surface-alt: #243247;
+  --cp-border: #334155;
+  --cp-border-strong: #475569;
+  --cp-text-900: #F1F5F9;
+  --cp-text-700: #CBD5E1;
+  --cp-text-500: #94A3B8;
+  --cp-text-400: #64748B;
+  --cp-navy-800: #F1F5F9;
+}

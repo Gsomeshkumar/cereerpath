@@ -1,0 +1,188 @@
+/* CareerPath AI - Daily Newspaper, Job Notifications & Competitive Exams Syllabus Styles */
+
+/* Newspaper Masthead & Headline Ticker */
+.news-masthead {
+  background: var(--cp-white);
+  color: var(--cp-text-900);
+  border: 1px solid var(--cp-border);
+  border-top: 4px solid var(--cp-purple-600);
+  border-radius: var(--cp-radius-xl);
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  box-shadow: var(--cp-shadow-md);
+}
+
+.news-masthead h1 {
+  color: var(--cp-text-900);
+  margin-bottom: 4px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 16px;
+}
+
+.news-card {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: var(--cp-shadow-xs);
+  transition: transform var(--cp-transition), box-shadow var(--cp-transition);
+}
+
+.news-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--cp-shadow-md);
+}
+
+.headline-ticker {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-left: 5px solid var(--cp-gold-500);
+  border-radius: var(--cp-radius-md);
+  padding: 16px 18px;
+}
+
+.headline-list {
+  margin: 10px 0 0;
+  padding-left: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 6px 20px;
+  font-size: 0.88rem;
+}
+
+/* Job Notifications */
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.job-card {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--cp-shadow-xs);
+  transition: transform var(--cp-transition), box-shadow var(--cp-transition);
+}
+
+.job-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--cp-shadow-md);
+}
+
+.status-open { background: var(--cp-success-bg); color: #065F46; border: 1px solid var(--cp-success-border); }
+.status-upcoming { background: var(--cp-info-bg); color: #1E40AF; border: 1px solid var(--cp-info-border); }
+.status-closed { background: var(--cp-danger-bg); color: #991B1B; border: 1px solid var(--cp-danger-border); }
+
+.job-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 12px;
+  font-size: 0.82rem;
+  color: var(--cp-text-700);
+  background: var(--cp-surface-alt);
+  padding: 10px 12px;
+  border-radius: var(--cp-radius-sm);
+}
+
+/* Syllabus Accordions */
+.syllabus-exam-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.syllabus-accordion {
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  background: var(--cp-white);
+  overflow: hidden;
+}
+
+.syllabus-acc-head {
+  width: 100%;
+  border: none;
+  background: var(--cp-surface-alt);
+  color: var(--cp-navy-800);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+
+.syllabus-acc-body {
+  display: none;
+  padding: 14px 16px;
+}
+
+.syllabus-accordion.open .syllabus-acc-body {
+  display: block;
+}
+
+.syllabus-topic-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--cp-border);
+  font-size: 0.88rem;
+}
+
+.syllabus-topic-row:last-child {
+  border-bottom: none;
+}
+
+[data-theme="dark"] .news-card,
+[data-theme="dark"] .headline-ticker,
+[data-theme="dark"] .job-card,
+[data-theme="dark"] .syllabus-accordion {
+  background-color: var(--cp-white);
+  border-color: var(--cp-border);
+}
+
+[data-theme="dark"] .job-meta-grid,
+[data-theme="dark"] .syllabus-acc-head {
+  background-color: var(--cp-surface-alt);
+  color: var(--cp-text-900);
+}
+
+@media print {
+  .app-topbar,
+  .app-sidebar,
+  .app-footer,
+  .filter-bar,
+  .tabs,
+  .no-print {
+    display: none !important;
+  }
+  .app-shell {
+    display: block !important;
+  }
+  .app-main {
+    padding: 0 !important;
+  }
+  .syllabus-acc-body {
+    display: block !important;
+  }
+}

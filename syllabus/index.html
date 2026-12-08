@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | All India Syllabus &amp; Classes 1–12 Textbook Library</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/syllabus.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/syllabus/syllabusManager.js"></script>
+  <script defer src="../js/syllabus/boardManager.js"></script>
+  <script defer src="../js/syllabus/courseManager.js"></script>
+  <script defer src="../js/syllabus/subjectManager.js"></script>
+  <script defer src="../js/syllabus/chapterManager.js"></script>
+  <script defer src="../js/syllabus/topicManager.js"></script>
+  <script defer src="../js/syllabus/examSyllabusManager.js"></script>
+  <script defer src="../js/syllabus/syllabusProgress.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+
+          <section class="nc-hero">
+            <div style="flex:1;min-width:260px;">
+              <span class="hero-eyebrow">📑 All India Complete Syllabus &amp; Textbook Library</span>
+              <h1>Every Board, Class 1–12 Book, Degree &amp; Exam Syllabus</h1>
+              <p class="card-muted" style="margin:4px 0 12px;">Explore School Education (Classes 1–12), Intermediate, Diploma/ITI, Degree, Professional, PG, PhD Research, and Competitive Exams linked directly to Practice, Planner, Bookmarks &amp; AI Study Assistant.</p>
+              <form id="sy-quick-search" class="hero-search-wrap" style="max-width:600px;">
+                <span aria-hidden="true">🔍</span>
+                <input id="sy-qs-inp" type="search" placeholder="Search Class 10 Maths, B.Tech DSA, MBBS, UPSC, APPSC, PhD Ethics...">
+                <button type="submit" class="btn btn-secondary" style="border-radius:999px;">Search →</button>
+              </form>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-gold" href="competitive-exams.html">⭐ Competitive Exam Syllabi</a>
+              <a class="btn btn-outline" href="syllabus-progress.html">📊 Progress Dashboard</a>
+            </div>
+          </section>
+
+          <section id="sy-hub-kpis" class="nc-stat-row"></section>
+          <section id="sy-hub-cats" class="grid-4"></section>
+
+          <!-- Complete School Education Syllabus Browser (Classes 1-10) -->
+          <section id="sy-school-syllabus" class="card" style="margin-bottom:18px;">
+            <div class="section-head" style="flex-wrap:wrap;gap:10px;">
+              <div>
+                <h2 class="card-title" style="font-size:1.3rem;">🏫 School Education Syllabus (Classes 1–10)</h2>
+                <p class="card-muted" style="margin:2px 0 0;font-size:0.86rem;">Complete class-wise, subject-wise, and chapter-wise syllabus units across CBSE, NCERT, AP SCERT, TS SCERT &amp; ICSE.</p>
+              </div>
+              <a class="btn btn-sm btn-outline" href="#sy-books-section">📚 Jump to Classes 1–10 Textbooks ↓</a>
+            </div>
+            <div style="margin:10px 0 6px;font-size:0.78rem;font-weight:700;color:var(--cp-text-500);text-transform:uppercase;">Select Class (1–10)</div>
+            <div id="sy-sc-class-pills" class="nc-subject-chips" style="margin-bottom:10px;"></div>
+            <div style="margin:0 0 6px;font-size:0.78rem;font-weight:700;color:var(--cp-text-500);text-transform:uppercase;">Subjects in Selected Class</div>
+            <div id="sy-sc-sub-pills" class="nc-subject-chips" style="margin-bottom:14px;"></div>
+            <div id="sy-sc-units-grid" class="grid-2"></div>
+          </section>
+
+          <!-- Integrated Classes 1-10 Textbooks & Syllabus Books Library -->
+          <section id="sy-books-section" class="sy-library-surface">
+            <div class="section-head">
+              <div>
+                <h2 class="card-title" style="font-size:1.35rem;">📚 Classes 1–10 Textbooks &amp; Syllabus Books</h2>
+                <p class="card-muted" style="margin:2px 0 0;font-size:0.88rem;">Browse subject books for Classes 1 to 10 across different Indian education boards.</p>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a class="btn btn-sm btn-outline" href="../pages/question-bank.html">❓ Question Bank</a>
+                <a class="btn btn-sm btn-outline" href="../pages/study-planner.html">📅 Study Planner</a>
+                <a class="btn btn-sm btn-outline" href="../ai/study-assistant.html">🤖 AI Study Assistant</a>
+              </div>
+            </div>
+
+            <!-- Search & Filters -->
+            <div class="sy-filter-panel">
+              <div class="form-group">
+                <label class="form-label" for="sy-bk-search">Search Book, Subject or Chapter</label>
+                <input id="sy-bk-search" type="search" class="form-control" placeholder="e.g. Ganita Prakash, Ohm, Electricity, DNA...">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="sy-bk-board">Education Board</label>
+                <select id="sy-bk-board" class="form-control">
+                  <option value="all">All Education Boards</option>
+                  <option value="CBSE">CBSE</option>
+                  <option value="NCERT">NCERT</option>
+                  <option value="Andhra Pradesh SCERT">Andhra Pradesh SCERT</option>
+                  <option value="Telangana SCERT">Telangana SCERT</option>
+                  <option value="ICSE">ICSE</option>
+                  <option value="Other State Boards">Other State Boards</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="sy-bk-lang">Medium / Language</label>
+                <select id="sy-bk-lang" class="form-control">
+                  <option value="all">All Languages</option>
+                  <option value="English">English</option>
+                  <option value="Telugu">Telugu</option>
+                  <option value="Hindi">Hindi</option>
+                  <option value="Bilingual">Bilingual</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="sy-bk-year">Academic Year</label>
+                <select id="sy-bk-year" class="form-control">
+                  <option value="all">All Academic Years</option>
+                  <option value="2025-26">2025-26</option>
+                  <option value="2024-25">2024-25</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Interactive Class Pills -->
+            <div style="margin-bottom:8px;font-size:0.78rem;font-weight:700;color:var(--cp-text-500);text-transform:uppercase;">Select Class (1–10)</div>
+            <div id="sy-bk-class-pills" class="nc-subject-chips" style="margin-bottom:12px;"></div>
+
+            <!-- Dynamic Applicable Subjects Pills -->
+            <div style="margin-bottom:8px;font-size:0.78rem;font-weight:700;color:var(--cp-text-500);text-transform:uppercase;">Applicable Subjects</div>
+            <div id="sy-bk-sub-pills" class="nc-subject-chips" style="margin-bottom:16px;"></div>
+
+            <!-- Textbook Cards Grid -->
+            <div id="sy-bk-grid" class="nc-books-grid"></div>
+          </section>
+
+          <section class="card">
+            <h2 class="card-title">Official Authorities &amp; Verification Registry</h2>
+            <p class="card-muted" style="font-size:0.82rem;">CareerPath AI never fabricates textbook titles, chapters, PDFs, or exam dates. Unverified items remain marked Pending and link directly to official portals.</p>
+            <div id="sy-sources-grid" class="grid-4" style="margin-top:10px;"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.syllabus.ready(function () {
+        var SY = CP.syllabus;
+
+        var books1To12 = [];
+        var bkClass = 'all';
+        var bkBoard = 'all';
+        var bkLang = 'all';
+        var bkYear = 'all';
+        var bkSub = 'all';
+        var bkQuery = '';
+        var scClassId = 'class-10';
+        var scSubId = '';
+
+        var CLASS_1_10_SUBJECTS = ['Mathematics', 'Science', 'English', 'Telugu', 'Hindi', 'Social Studies', 'Environmental Studies', 'Computer Science'];
+        var CLASS_11_12_SUBJECTS = ['Mathematics', 'Physics', 'Chemistry', 'Biology', 'Botany', 'Zoology', 'Accountancy', 'Economics', 'Commerce', 'Business Studies', 'History', 'Geography', 'Political Science', 'English', 'Computer Science'];
+
+        function updateHubHeader() {
+          var an = SY.progress.getAnalytics();
+          document.getElementById('sy-hub-kpis').innerHTML = [
+            { val: SY.boards.getAll().length + ' Boards', lbl: 'CBSE, NCERT, AP/TS SCERT, ICSE & UGC' },
+            { val: 'Classes 1–12 (' + books1To12.length + ' Books)', lbl: 'Integrated Textbook Library' },
+            { val: SY.courses.getAll().length + ' Courses + ' + SY.exams.getAll().length + ' Exams', lbl: 'Higher Ed & Competitive Track' },
+            { val: an.completedCount + ' Done (' + an.overallPct + '%)', lbl: 'Tracked Syllabus Topics' }
+          ].map(function (k) {
+            return '<div class="nc-stat-card"><strong>' + SY.esc(k.val) + '</strong><span>' + SY.esc(k.lbl) + '</span></div>';
+          }).join('');
+        }
+
+        var CATS = [
+          { href: '#sy-school-syllabus', icon: '🏫', title: 'School Education (Classes 1–10)', desc: 'CBSE, NCERT, AP SCERT, TS SCERT & ICSE Syllabus & Textbooks' },
+          { href: 'intermediate.html', icon: '📘', title: 'Intermediate Education', desc: 'MPC, BiPC, MEC, CEC, HEC & Vocational' },
+          { href: 'diploma.html', icon: '🔧', title: 'Diploma & ITI Syllabus', desc: 'CSE, Mech, Civil, EEE, ECE & ITI Trades' },
+          { href: 'degree.html', icon: '🎓', title: 'Degree Programmes', desc: 'B.Sc, B.Com, BA, BCA & Specialisations' },
+          { href: 'professional.html', icon: '🩺', title: 'Professional & Engineering', desc: 'B.Tech, BE, MBBS, BDS, B.Pharm, LLB, B.Ed, Nursing' },
+          { href: 'postgraduate.html', icon: '📜', title: 'Postgraduate Education', desc: 'MA, M.Sc, M.Com, MCA, MBA, M.Tech, MD, LLM' },
+          { href: 'research.html', icon: '🔬', title: 'PhD & Higher Research', desc: 'Methodology, RPE Ethics, Literature Review & Postdoc' },
+          { href: 'competitive-exams.html', icon: '⭐', title: 'Competitive Examinations', desc: 'Govt, Banking, RRB, Defence, Teaching, NEET, JEE, GATE' }
+        ];
+        document.getElementById('sy-hub-cats').innerHTML = CATS.map(function (c) {
+          return '<a class="card card-hover" href="' + c.href + '" style="color:inherit;"><div style="font-size:1.5rem;">' + c.icon + '</div><h3 class="card-title" style="margin-top:6px;">' + SY.esc(c.title) + '</h3><p class="card-muted" style="font-size:0.82rem;margin:4px 0 0;">' + SY.esc(c.desc) + '</p></a>';
+        }).join('');
+
+        document.getElementById('sy-sources-grid').innerHTML = SY.boards.getSources().map(function (s) {
+          return '<div class="nc-topic-box"><strong>' + SY.esc(s.authority) + '</strong><div class="card-muted" style="font-size:0.76rem;margin:4px 0;">' + SY.esc(s.title) + ' (' + SY.esc(s.year) + ')</div><a href="' + SY.esc(s.url) + '" target="_blank" rel="noopener noreferrer" style="font-size:0.78rem;">Official Portal ↗</a></div>';
+        }).join('');
+
+        document.getElementById('sy-quick-search').addEventListener('submit', function (e) {
+          e.preventDefault();
+          var q = document.getElementById('sy-qs-inp').value.trim();
+          global.location.href = 'syllabus-search.html' + (q ? '?q=' + encodeURIComponent(q) : '');
+        });
+
+        function matchesBaseFilters(b) {
+          if (Number(b.classNum) > 10) return false;
+          if (bkClass !== 'all' && String(b.classNum) !== bkClass) return false;
+          if (bkBoard !== 'all' && b.board !== bkBoard && (b.boards || []).indexOf(bkBoard) === -1) return false;
+          if (bkLang !== 'all' && String(b.medium || '').toLowerCase().indexOf(bkLang.toLowerCase()) === -1) return false;
+          if (bkYear !== 'all' && b.academicYear !== bkYear) return false;
+          return true;
+        }
+
+        function renderBooks1To12() {
+          var classPillsEl = document.getElementById('sy-bk-class-pills');
+          var subPillsEl = document.getElementById('sy-bk-sub-pills');
+          var gridEl = document.getElementById('sy-bk-grid');
+          if (!classPillsEl || !subPillsEl || !gridEl) return;
+
+          // Class filter buttons (All 1-10 + Class 1..10)
+          var cHtml = '<button type="button" class="sy-pill' + (bkClass === 'all' ? ' active' : '') + '" data-bkc="all">All Classes (1–10)</button>';
+          for (var cl = 1; cl <= 10; cl++) {
+            cHtml += '<button type="button" class="sy-pill' + (bkClass === String(cl) ? ' active' : '') + '" data-bkc="' + cl + '">Class ' + cl + '</button>';
+          }
+          classPillsEl.innerHTML = cHtml;
+
+          // Dynamically show ONLY subjects applicable to selected class & board
+          var basePool = books1To12.filter(matchesBaseFilters);
+          var availableSubs = [];
+          var allowedPool = bkClass === 'all'
+            ? CLASS_1_10_SUBJECTS.concat(CLASS_11_12_SUBJECTS)
+            : (Number(bkClass) >= 11 ? CLASS_11_12_SUBJECTS : CLASS_1_10_SUBJECTS);
+          allowedPool.forEach(function (subName) {
+            if (basePool.some(function (b) { return b.subject === subName; }) && availableSubs.indexOf(subName) === -1) {
+              availableSubs.push(subName);
+            }
+          });
+          if (bkSub !== 'all' && availableSubs.indexOf(bkSub) === -1) bkSub = 'all';
+
+          subPillsEl.innerHTML =
+            '<button type="button" class="sy-pill' + (bkSub === 'all' ? ' active' : '') + '" data-bks="all">All Applicable Subjects</button>' +
+            availableSubs.map(function (s) {
+              return '<button type="button" class="sy-pill' + (bkSub === s ? ' active' : '') + '" data-bks="' + SY.esc(s) + '">' + SY.esc(s) + '</button>';
+            }).join('');
+
+          var filtered = basePool.filter(function (b) {
+            if (bkSub !== 'all' && b.subject !== bkSub) return false;
+            if (bkQuery) {
+              var chTxt = (b.chapters || []).map(function (c) { return c.title + ' ' + (c.topics || []).join(' '); }).join(' ');
+              var hay = (b.title + ' ' + b.subject + ' ' + b.board + ' class ' + b.classNum + ' ' + chTxt).toLowerCase();
+              if (hay.indexOf(bkQuery.toLowerCase()) === -1) return false;
+            }
+            return true;
+          });
+
+          gridEl.innerHTML = filtered.length
+            ? filtered.map(function (b) {
+                var c1 = (b.colors && b.colors[0]) || '#6D3DF5';
+                var c2 = (b.colors && b.colors[1]) || '#172033';
+                var saved = SY.bookmarks.isSaved(b.id);
+                var pdfBtn = b.authorizedPdfUrl
+                  ? '<a class="btn btn-sm btn-outline" href="' + SY.esc(b.authorizedPdfUrl) + '" target="_blank" rel="noopener noreferrer">Download PDF ↗</a>'
+                  : '<a class="btn btn-sm btn-outline" href="' + SY.esc(b.officialPortalUrl) + '" target="_blank" rel="noopener noreferrer" title="Authorized PDF available on Official Board Portal">Official Portal ↗</a>';
+                return (
+                  '<article class="nc-book-card">' +
+                  '  <div class="nc-book-top">' +
+                  '    <div class="nc-book-cover" style="background:linear-gradient(145deg,' + c1 + ',' + c2 + ');">' +
+                  '      <span class="nc-book-cover-tag">CLASS ' + b.classNum + '</span>' +
+                  '      <span class="nc-book-cover-sym">' + SY.esc(b.icon || '📘') + '</span>' +
+                  '      <span class="nc-book-cover-tag">' + SY.esc(b.board.slice(0, 9).toUpperCase()) + '</span>' +
+                  '    </div>' +
+                  '    <div>' +
+                  '      <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:4px;">' +
+                  '        <span class="badge badge-purple">Class ' + b.classNum + ' • ' + SY.esc(b.board) + '</span>' +
+                  '        <span class="badge badge-info">' + SY.esc(b.subject) + '</span>' +
+                  '      </div>' +
+                  '      <h3 class="card-title" style="font-size:0.95rem;">' + SY.esc(b.title) + '</h3>' +
+                  '      <div class="card-muted" style="font-size:0.78rem;margin-top:4px;">' + SY.esc(b.medium) + ' • Ed. ' + SY.esc(b.academicYear) + ' • ' + SY.esc(b.chapterCount) + '</div>' +
+                  '    </div>' +
+                  '  </div>' +
+                  '  <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;">' +
+                  '    <a class="btn btn-sm btn-secondary" href="book-viewer.html?bookId=' + encodeURIComponent(b.id) + '">📖 View Book →</a>' +
+                  pdfBtn +
+                  '    <a class="btn btn-sm btn-outline" href="../pages/question-bank.html?q=' + encodeURIComponent(b.subject) + '">❓ Qs</a>' +
+                  '    <button type="button" class="btn btn-sm btn-outline sy-bk-bm" data-bid="' + SY.esc(b.id) + '">' + (saved ? '★' : '☆') + '</button>' +
+                  '  </div>' +
+                  '</article>'
+                );
+              }).join('')
+            : '<div class="empty-state" style="grid-column:1/-1;"><h3>No Official Textbooks Match This Filter</h3><p>For Class/Board pairs not yet mapped, verified books are Coming Soon or available on Official Board Portals.</p></div>';
+
+          classPillsEl.querySelectorAll('[data-bkc]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              bkClass = btn.getAttribute('data-bkc');
+              renderBooks1To12();
+            });
+          });
+          subPillsEl.querySelectorAll('[data-bks]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              bkSub = btn.getAttribute('data-bks');
+              renderBooks1To12();
+            });
+          });
+          gridEl.querySelectorAll('.sy-bk-bm').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var id = btn.getAttribute('data-bid');
+              var b = books1To12.find(function (x) { return x.id === id; });
+              if (!b) return;
+              SY.bookmarks.toggle({ id: b.id, kind: 'Class ' + b.classNum + ' Book', title: b.title, sub: b.board + ' • ' + b.subject, href: 'book-viewer.html?bookId=' + encodeURIComponent(b.id) });
+              renderBooks1To12();
+            });
+          });
+        }
+
+        document.getElementById('sy-bk-search').addEventListener('input', function (e) { bkQuery = e.target.value; renderBooks1To12(); });
+        document.getElementById('sy-bk-board').addEventListener('change', function (e) { bkBoard = e.target.value; renderBooks1To12(); });
+        document.getElementById('sy-bk-lang').addEventListener('change', function (e) { bkLang = e.target.value; renderBooks1To12(); });
+        document.getElementById('sy-bk-year').addEventListener('change', function (e) { bkYear = e.target.value; renderBooks1To12(); });
+
+        function renderSchoolSyllabus() {
+          var clsPills = document.getElementById('sy-sc-class-pills');
+          var subPills = document.getElementById('sy-sc-sub-pills');
+          var unitsGrid = document.getElementById('sy-sc-units-grid');
+          if (!clsPills || !subPills || !unitsGrid || !CP.data) return;
+
+          var pick = CP.lang && CP.lang.pick ? CP.lang.pick : function (x) { return (typeof x === 'string' ? x : (x && x.en) || ''); };
+          var classes = CP.data.getClasses().filter(function (c) { return (Number(c.number) || 99) <= 10; });
+          if (classes.length && !classes.some(function (c) { return c.id === scClassId; })) {
+            scClassId = classes[0].id;
+          }
+          clsPills.innerHTML = classes.map(function (c) {
+            return '<button type="button" class="sy-pill' + (c.id === scClassId ? ' active' : '') + '" data-sc-cls="' + SY.esc(c.id) + '">' + SY.esc(pick(c.name)) + '</button>';
+          }).join('');
+
+          var subs = CP.data.getSubjects(scClassId);
+          if (!scSubId || !subs.some(function (s) { return s.id === scSubId; })) {
+            scSubId = subs.length ? subs[0].id : '';
+          }
+          subPills.innerHTML = subs.map(function (s) {
+            return '<button type="button" class="sy-pill' + (s.id === scSubId ? ' active' : '') + '" data-sc-sub="' + SY.esc(s.id) + '">' + SY.esc(pick(s.name)) + '</button>';
+          }).join('');
+
+          var chaps = scSubId ? CP.data.getChapters({ classId: scClassId, subjectId: scSubId, publishedOnly: true }) : [];
+          var topics = scSubId ? CP.data.getTopics({ classId: scClassId, subjectId: scSubId }) : [];
+          var allQs = CP.data.getQuestions({ publishedOnly: true });
+          var doneIds = (CP.storage.getActivity().completedTopics || []);
+
+          unitsGrid.innerHTML = topics.length
+            ? topics.map(function (tp) {
+                var ch = chaps.find(function (c) { return c.id === tp.chapterId; });
+                var isDone = doneIds.indexOf(tp.id) !== -1;
+                var qCount = allQs.filter(function (q) { return q.topicId === tp.id; }).length;
+                var secSummary = '';
+                if (ch && Array.isArray(ch.sections) && ch.sections.length) {
+                  secSummary = '<ul style="margin:6px 0 8px;padding-left:18px;font-size:0.82rem;color:var(--cp-text-600);">' +
+                    ch.sections.map(function (sec) {
+                      return '<li><strong>' + SY.esc(pick(sec.title)) + '</strong></li>';
+                    }).join('') +
+                    '</ul>';
+                }
+                return (
+                  '<article class="nc-topic-box" style="display:flex;flex-direction:column;justify-content:space-between;gap:8px;">' +
+                  '  <div>' +
+                  '    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
+                  '      <span class="badge badge-purple">' + SY.esc(ch ? ('Unit ' + ch.chapterNumber + ': ' + pick(ch.title)) : 'Core Syllabus Unit') + '</span>' +
+                  '      <span class="badge ' + (isDone ? 'badge-success' : 'badge-info') + '">' + (isDone ? '✓ Completed' : qCount + ' MCQs Ready') + '</span>' +
+                  '    </div>' +
+                  '    <h3 class="card-title" style="margin:8px 0 4px;font-size:1rem;">' + SY.esc(pick(tp.title)) + '</h3>' +
+                  '    <p class="card-muted" style="margin:0;font-size:0.83rem;">' + SY.esc(pick(tp.concepts)) + '</p>' +
+                  secSummary +
+                  '  </div>' +
+                  '  <div style="display:flex;gap:6px;flex-wrap:wrap;">' +
+                  '    <a class="btn btn-sm btn-primary" href="../pages/practice.html?topicId=' + encodeURIComponent(tp.id) + '">Practice (' + qCount + ' MCQs) →</a>' +
+                  '    <a class="btn btn-sm btn-outline" href="../pages/question-bank.html?topicId=' + encodeURIComponent(tp.id) + '">Question Bank</a>' +
+                  '    <button type="button" class="btn btn-sm ' + (isDone ? 'btn-outline' : 'btn-secondary') + '" data-sc-done="' + SY.esc(tp.id) + '">' + (isDone ? '✓ Done' : 'Mark Complete') + '</button>' +
+                  '  </div>' +
+                  '</article>'
+                );
+              }).join('')
+            : '<div class="empty-state" style="grid-column:1/-1;"><h3>Select a Class &amp; Subject above</h3><p>Verified bilingual chapters and practice MCQs will load here.</p></div>';
+
+          clsPills.querySelectorAll('[data-sc-cls]').forEach(function (b) {
+            b.addEventListener('click', function () { scClassId = b.getAttribute('data-sc-cls'); scSubId = ''; renderSchoolSyllabus(); });
+          });
+          subPills.querySelectorAll('[data-sc-sub]').forEach(function (b) {
+            b.addEventListener('click', function () { scSubId = b.getAttribute('data-sc-sub'); renderSchoolSyllabus(); });
+          });
+          unitsGrid.querySelectorAll('[data-sc-done]').forEach(function (b) {
+            b.addEventListener('click', function () {
+              if (CP.storage && CP.storage.toggleTopicCompleted) CP.storage.toggleTopicCompleted(b.getAttribute('data-sc-done'));
+              updateHubHeader();
+              renderSchoolSyllabus();
+            });
+          });
+        }
+
+        updateHubHeader();
+        renderSchoolSyllabus();
+        global.addEventListener('cp:language-changed', renderSchoolSyllabus);
+        fetch('../data/syllabus/books-1-12.json')
+          .then(function (r) { return r.ok ? r.json() : []; })
+          .then(function (list) {
+            books1To12 = Array.isArray(list) ? list : [];
+            updateHubHeader();
+            renderBooks1To12();
+          })
+          .catch(function () {
+            renderBooks1To12();
+          });
+      });
+    });
+  </script>
+</body>
+</html>

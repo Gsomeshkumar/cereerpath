@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Admin Syllabus Manager (Frontend Demo)</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/syllabus.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/syllabus/syllabusManager.js"></script>
+  <script defer src="../js/syllabus/boardManager.js"></script>
+  <script defer src="../js/syllabus/courseManager.js"></script>
+  <script defer src="../js/syllabus/subjectManager.js"></script>
+  <script defer src="../js/syllabus/chapterManager.js"></script>
+  <script defer src="../js/syllabus/topicManager.js"></script>
+  <script defer src="../js/syllabus/syllabusAdmin.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Admin Syllabus Manager &amp; Verification Registry</h1>
+              <p class="page-subtitle">Add boards, universities, classes, courses, semesters, subjects, units &amp; topics, verify content, and import/export structured JSON.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" id="sy-adm-export" class="btn btn-secondary">Export Syllabus JSON</button>
+              <button type="button" id="sy-adm-reset" class="btn btn-outline">Reset Custom Overlay</button>
+            </div>
+          </div>
+
+          <section class="grid-2">
+            <div class="card">
+              <h2 class="card-title">+ Add Board / University &amp; Course / Class</h2>
+              <form id="sy-brd-form" style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+                <input id="sy-b-name" type="text" class="form-control" placeholder="Board or University Name (e.g., JNTUH / OU)" required>
+                <div style="display:flex;gap:8px;">
+                  <select id="sy-b-scope" class="form-control"><option value="school">School Board</option><option value="intermediate">Intermediate</option><option value="diploma">Diploma / ITI</option><option value="higher">University / Higher Ed</option></select>
+                  <input id="sy-b-yr" type="text" class="form-control" value="2025-26" placeholder="Version Year">
+                </div>
+                <button type="submit" class="btn btn-primary">Add Board / University</button>
+              </form>
+              <hr style="border:none;border-top:1px solid var(--cp-border);margin:14px 0;">
+              <form id="sy-crs-form" style="display:flex;flex-direction:column;gap:8px;">
+                <select id="sy-c-lvl" class="form-control"><option value="intermediate">Intermediate</option><option value="diploma">Diploma / ITI</option><option value="degree">Degree (UG)</option><option value="professional">Professional &amp; Engg</option><option value="postgraduate">Postgraduate</option><option value="research">PhD &amp; Research</option></select>
+                <input id="sy-c-name" type="text" class="form-control" placeholder="Course / Programme Title" required>
+                <button type="submit" class="btn btn-outline">Add Course Programme</button>
+              </form>
+            </div>
+
+            <div class="card">
+              <h2 class="card-title">+ Add Subject, Chapter Unit &amp; Topic</h2>
+              <form id="sy-sub-form" style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+                <select id="sy-s-crs" class="form-control"></select>
+                <input id="sy-s-name" type="text" class="form-control" placeholder="Subject Name" required>
+                <button type="submit" class="btn btn-primary">Add Subject</button>
+              </form>
+              <hr style="border:none;border-top:1px solid var(--cp-border);margin:14px 0;">
+              <form id="sy-ch-form" style="display:flex;flex-direction:column;gap:8px;">
+                <select id="sy-ch-sub" class="form-control"></select>
+                <input id="sy-ch-title" type="text" class="form-control" placeholder="Unit / Chapter Title" required>
+                <input id="sy-ch-tp" type="text" class="form-control" placeholder="Topic & Subtopics Summary" required>
+                <button type="submit" class="btn btn-outline">Add Unit &amp; Topic</button>
+              </form>
+            </div>
+          </section>
+
+          <section class="grid-2">
+            <div class="card">
+              <h2 class="card-title">Import Structured JSON Dataset</h2>
+              <textarea id="sy-imp-txt" rows="4" class="form-control" placeholder='{"boards": [], "subjects": []}'></textarea>
+              <button type="button" id="sy-imp-btn" class="btn btn-secondary" style="margin-top:8px;">Import JSON</button>
+            </div>
+            <div class="card">
+              <h2 class="card-title">Verify &amp; Publish Subjects</h2>
+              <div id="sy-ver-table" style="max-height:240px;overflow-y:auto;margin-top:8px;"></div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.syllabus.ready(function () {
+        var SY = CP.syllabus;
+
+        function refresh() {
+          document.getElementById('sy-s-crs').innerHTML = SY.courses.getAll().map(function (c) {
+            return '<option value="' + SY.esc(c.id) + '">' + SY.esc(c.name) + '</option>';
+          }).join('');
+          document.getElementById('sy-ch-sub').innerHTML = SY.subjects.getAll().map(function (s) {
+            return '<option value="' + SY.esc(s.id) + '">' + SY.esc(s.name) + '</option>';
+          }).join('');
+
+          document.getElementById('sy-ver-table').innerHTML =
+            '<table class="data-table"><thead><tr><th>Subject</th><th>Status</th><th>Action</th></tr></thead><tbody>' +
+            SY.subjects.getAll().slice(0, 20).map(function (s) {
+              var nxt = s.verificationStatus === 'verified' ? 'pending' : 'verified';
+              return '<tr><td>' + SY.esc(s.name) + '</td><td><span class="badge ' + (s.verificationStatus === 'verified' ? 'nc-badge-official' : 'nc-badge-pending') + '">' + SY.esc(s.verificationStatus) + '</span></td><td><button type="button" class="btn btn-sm btn-outline sy-ver" data-id="' + SY.esc(s.id) + '" data-nxt="' + nxt + '">Set ' + nxt + '</button></td></tr>';
+            }).join('') +
+            '</tbody></table>';
+
+          document.querySelectorAll('.sy-ver').forEach(function (b) {
+            b.addEventListener('click', function () {
+              SY.admin.setVerifiedStatus(b.getAttribute('data-id'), b.getAttribute('data-nxt'));
+              refresh();
+            });
+          });
+        }
+
+        document.getElementById('sy-brd-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          SY.boards.add({
+            id: 'brd-custom-' + Date.now(),
+            name: document.getElementById('sy-b-name').value.trim(),
+            short: document.getElementById('sy-b-name').value.trim().slice(0, 10),
+            scope: document.getElementById('sy-b-scope').value,
+            year: document.getElementById('sy-b-yr').value.trim(),
+            verificationStatus: 'verified'
+          });
+          e.target.reset(); refresh(); CP.ui.toast('Board / University added!', 'success');
+        });
+
+        document.getElementById('sy-crs-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          SY.courses.addCourse({
+            id: 'crs-custom-' + Date.now(),
+            level: document.getElementById('sy-c-lvl').value,
+            name: document.getElementById('sy-c-name').value.trim(),
+            boardId: 'brd-ugc', duration: 'Configured Programme', practicals: 'Configured Labs', verificationStatus: 'pending'
+          });
+          e.target.reset(); refresh(); CP.ui.toast('Course added (Pending verification)!', 'success');
+        });
+
+        document.getElementById('sy-sub-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          var crs = SY.courses.getById(document.getElementById('sy-s-crs').value);
+          SY.subjects.add({
+            id: 'ssub-custom-' + Date.now(),
+            level: crs ? crs.level : 'degree',
+            courseId: crs ? crs.id : '',
+            boardId: crs ? crs.boardId : 'brd-ugc',
+            name: document.getElementById('sy-s-name').value.trim(),
+            semesterId: 'sem-1', verificationStatus: 'verified'
+          });
+          e.target.reset(); refresh(); CP.ui.toast('Subject added!', 'success');
+        });
+
+        document.getElementById('sy-ch-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          var sid = document.getElementById('sy-ch-sub').value;
+          var chId = 'sch-custom-' + Date.now();
+          SY.chapters.add({
+            id: chId, subjectId: sid, unitNumber: 1,
+            title: document.getElementById('sy-ch-title').value.trim(),
+            objectives: 'Configured learning outcome', verificationStatus: 'verified'
+          });
+          SY.topics.add({
+            id: 'stop-custom-' + Date.now(), chapterId: chId, subjectId: sid,
+            title: document.getElementById('sy-ch-tp').value.trim(),
+            subtopics: ['Core Concepts'], concepts: document.getElementById('sy-ch-tp').value.trim(), verificationStatus: 'verified'
+          });
+          e.target.reset(); refresh(); CP.ui.toast('Unit & Topic added!', 'success');
+        });
+
+        document.getElementById('sy-imp-btn').addEventListener('click', function () {
+          try {
+            var res = SY.admin.importJson(JSON.parse(document.getElementById('sy-imp-txt').value));
+            CP.ui.toast(res.message, res.ok ? 'success' : 'error');
+            refresh();
+          } catch (err) { CP.ui.toast('Invalid JSON: ' + err.message, 'error'); }
+        });
+
+        document.getElementById('sy-adm-export').addEventListener('click', function () {
+          var blob = new Blob([JSON.stringify(SY.admin.exportBundle(), null, 2)], { type: 'application/json' });
+          var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'careernest-all-india-syllabus.json'; a.click();
+        });
+
+        document.getElementById('sy-adm-reset').addEventListener('click', function () {
+          SY.admin.resetOverlay(); refresh(); CP.ui.toast('Custom syllabus overlay reset.', 'info');
+        });
+
+        refresh();
+      });
+    });
+  </script>
+</body>
+</html>

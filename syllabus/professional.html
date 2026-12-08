@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Professional &amp; Engineering Syllabus</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/syllabus.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/syllabus/syllabusManager.js"></script>
+  <script defer src="../js/syllabus/boardManager.js"></script>
+  <script defer src="../js/syllabus/courseManager.js"></script>
+  <script defer src="../js/syllabus/subjectManager.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Professional &amp; Engineering Syllabus</h1>
+              <p class="page-subtitle">B.Tech / BE, MBBS, BDS, B.Pharm, Pharm.D, B.Ed, LLB, B.Sc Nursing, Agriculture, Veterinary Science &amp; B.Arch.</p>
+            </div>
+          </div>
+          <div id="sy-pro-grid" class="grid-3"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.syllabus.ready(function () {
+        var SY = CP.syllabus;
+        document.getElementById('sy-pro-grid').innerHTML = SY.courses.getByLevel('professional', 'all').map(function (c) {
+          var subs = SY.subjects.filter({ courseId: c.id });
+          return (
+            '<article class="card">' +
+            '  <div class="card-header"><span class="badge badge-purple">' + SY.esc(c.duration) + '</span><span class="badge ' + (c.verificationStatus === 'verified' ? 'nc-badge-official' : 'nc-badge-pending') + '">' + SY.esc(c.verificationStatus) + '</span></div>' +
+            '  <h2 class="card-title">' + SY.esc(c.name) + '</h2>' +
+            '  <p class="card-muted" style="font-size:0.82rem;margin:6px 0;"><strong>Practicals / Clinicals:</strong> ' + SY.esc(c.practicals) + '</p>' +
+            '  <div style="margin:6px 0 10px;">' + (subs.length ? subs.map(function (s) { return '<a class="nc-pill" style="margin:2px;" href="syllabus-details.html?subjectId=' + SY.esc(s.id) + '">' + SY.esc(s.name) + '</a>'; }).join('') : '<span class="badge nc-badge-pending">Regulatory body electives pending</span>') + '</div>' +
+            '  <a class="btn btn-sm btn-secondary" href="syllabus-details.html?courseId=' + SY.esc(c.id) + '">View Branch Syllabus →</a>' +
+            '</article>'
+          );
+        }).join('');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+/* CareerPath AI - Dashboard & Analytics Styles */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 16px;
+}
+
+.kpi-card {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--cp-shadow-xs);
+}
+
+.kpi-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--cp-text-500);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kpi-value {
+  font-family: var(--cp-font-display);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--cp-navy-800);
+}
+
+.kpi-sub {
+  font-size: 0.78rem;
+  color: var(--cp-text-500);
+}
+
+/* CSS Bar Chart */
+.css-bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 150px 1fr 56px;
+  gap: 12px;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.bar-row-label {
+  font-weight: 600;
+  color: var(--cp-navy-800);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bar-row-val {
+  text-align: right;
+  font-weight: 700;
+  color: var(--cp-purple-700);
+}
+
+/* CSS Ring / Donut Meter */
+.ring-wrap {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.css-ring {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(var(--cp-purple-600) calc(var(--pct, 0) * 1%), var(--cp-surface-alt) 0);
+  flex-shrink: 0;
+}
+
+.css-ring-inner {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--cp-white);
+  display: grid;
+  place-items: center;
+  font-family: var(--cp-font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--cp-navy-800);
+}
+
+/* Activity Timeline */
+.activity-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--cp-border);
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.activity-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 6px;
+  background: var(--cp-purple-600);
+  flex-shrink: 0;
+}
+
+/* Streak Days */
+.streak-strip {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.streak-day {
+  padding: 8px 4px;
+  text-align: center;
+  border-radius: var(--cp-radius-sm);
+  border: 1px solid var(--cp-border);
+  background: var(--cp-bg);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--cp-text-500);
+}
+
+.streak-day.active {
+  background: var(--cp-gold-100);
+  border-color: var(--cp-gold-500);
+  color: #92400E;
+}
+
+/* Planner Calendar */
+.planner-week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(120px, 1fr));
+  gap: 10px;
+  overflow-x: auto;
+}
+
+.planner-day-col {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 10px;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.planner-day-col.today {
+  border-color: var(--cp-purple-600);
+  box-shadow: 0 0 0 2px rgba(91, 60, 230, 0.12);
+}
+
+.planner-chip {
+  font-size: 0.76rem;
+  padding: 6px 8px;
+  border-radius: var(--cp-radius-xs);
+  background: var(--cp-purple-50);
+  border-left: 3px solid var(--cp-purple-600);
+}
+
+.planner-chip.done {
+  background: var(--cp-success-bg);
+  border-left-color: var(--cp-success);
+  text-decoration: line-through;
+  opacity: 0.8;
+}

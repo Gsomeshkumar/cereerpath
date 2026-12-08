@@ -1,0 +1,758 @@
+[
+  {
+    "id": "sub-1-math",
+    "classId": "class-1",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Joyful Mathematics Class 1",
+      "te": "గణితం - 1వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-1-evs",
+    "classId": "class-1",
+    "code": "EVS",
+    "name": {
+      "en": "EVS (Around Us)",
+      "te": "పరిసరాల విజ్ఞానం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Our World Around Us Class 1",
+      "te": "పరిసరాల విజ్ఞానం - 1వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-1-eng",
+    "classId": "class-1",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Mridang / Marigold Class 1",
+      "te": "ఆంగ్లం - 1వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-1-tel",
+    "classId": "class-1",
+    "code": "TEL",
+    "name": {
+      "en": "Telugu (Language)",
+      "te": "తెలుగు (భాష)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Telugu Vachakam Class 1",
+      "te": "తెలుగు వాచకం - 1వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-2-math",
+    "classId": "class-2",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Joyful Mathematics Class 2",
+      "te": "గణితం - 2వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-2-evs",
+    "classId": "class-2",
+    "code": "EVS",
+    "name": {
+      "en": "EVS (Around Us)",
+      "te": "పరిసరాల విజ్ఞానం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Living World Class 2",
+      "te": "పరిసరాల విజ్ఞానం - 2వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-2-eng",
+    "classId": "class-2",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Mridang / Marigold Class 2",
+      "te": "ఆంగ్లం - 2వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-2-tel",
+    "classId": "class-2",
+    "code": "TEL",
+    "name": {
+      "en": "Telugu (Language)",
+      "te": "తెలుగు (భాష)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Telugu Vachakam Class 2",
+      "te": "తెలుగు వాచకం - 2వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-3-math",
+    "classId": "class-3",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Math Mela Class 3",
+      "te": "గణితం - 3వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-3-evs",
+    "classId": "class-3",
+    "code": "EVS",
+    "name": {
+      "en": "EVS (Our Environment)",
+      "te": "పరిసరాల విజ్ఞానం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Our Wondrous World Class 3",
+      "te": "పరిసరాల విజ్ఞానం - 3వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-3-eng",
+    "classId": "class-3",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Santoor Class 3",
+      "te": "ఆంగ్లం - 3వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-3-tel",
+    "classId": "class-3",
+    "code": "TEL",
+    "name": {
+      "en": "Telugu (Language)",
+      "te": "తెలుగు (భాష)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Telugu Vachakam Class 3",
+      "te": "తెలుగు వాచకం - 3వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-4-math",
+    "classId": "class-4",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Math Magic Class 4",
+      "te": "గణితం - 4వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-4-evs",
+    "classId": "class-4",
+    "code": "EVS",
+    "name": {
+      "en": "EVS (Looking Around)",
+      "te": "పరిసరాల విజ్ఞానం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Looking Around Class 4",
+      "te": "పరిసరాల విజ్ఞానం - 4వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-4-eng",
+    "classId": "class-4",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Marigold Class 4",
+      "te": "ఆంగ్లం - 4వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-4-tel",
+    "classId": "class-4",
+    "code": "TEL",
+    "name": {
+      "en": "Telugu (Language)",
+      "te": "తెలుగు (భాష)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Telugu Vachakam Class 4",
+      "te": "తెలుగు వాచకం - 4వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-5-math",
+    "classId": "class-5",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Math Magic Class 5",
+      "te": "గణితం - 5వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-5-evs",
+    "classId": "class-5",
+    "code": "EVS",
+    "name": {
+      "en": "EVS (Science & World)",
+      "te": "పరిసరాల విజ్ఞానం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Looking Around Class 5",
+      "te": "పరిసరాల విజ్ఞానం - 5వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-5-eng",
+    "classId": "class-5",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Marigold Class 5",
+      "te": "ఆంగ్లం - 5వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-5-tel",
+    "classId": "class-5",
+    "code": "TEL",
+    "name": {
+      "en": "Telugu (Language)",
+      "te": "తెలుగు (భాష)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Telugu Vachakam Class 5",
+      "te": "తెలుగు వాచకం - 5వ తరగతి"
+    }
+  },
+  {
+    "id": "sub-6-math",
+    "classId": "class-6",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Ganita Prakash / Mathematics (Sample)",
+      "te": "గణితం - 6వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-6-sci",
+    "classId": "class-6",
+    "code": "SCI",
+    "name": {
+      "en": "Science",
+      "te": "విజ్ఞాన శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Curiosity / Science (Sample)",
+      "te": "విజ్ఞాన శాస్త్రం - 6వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-6-soc",
+    "classId": "class-6",
+    "code": "SOC",
+    "name": {
+      "en": "Social Science",
+      "te": "సాంఘిక శాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "Exploring Society / Social Science (Sample)",
+      "te": "సాంఘిక శాస్త్రం - 6వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-6-eng",
+    "classId": "class-6",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Poorvi / Honeysuckle (Sample)",
+      "te": "ఆంగ్లం - 6వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-6-tel",
+    "classId": "class-6",
+    "code": "TEL",
+    "name": {
+      "en": "Telugu (Language)",
+      "te": "తెలుగు (ప్రథమ/ద్వితీయ భాష)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "State / Bilingual Language Module (Sample)",
+      "te": "తెలుగు భాషా మాడ్యూల్ (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-7-math",
+    "classId": "class-7",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Mathematics Class VII (Sample)",
+      "te": "గణితం - 7వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-7-sci",
+    "classId": "class-7",
+    "code": "SCI",
+    "name": {
+      "en": "Science",
+      "te": "విజ్ఞాన శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Science Class VII (Sample)",
+      "te": "విజ్ఞాన శాస్త్రం - 7వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-7-soc",
+    "classId": "class-7",
+    "code": "SOC",
+    "name": {
+      "en": "Social Science",
+      "te": "సాంఘిక శాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "Our Pasts II / Environment / Social & Political Life II (Sample)",
+      "te": "సాంఘిక శాస్త్రం - 7వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-7-eng",
+    "classId": "class-7",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Honeycomb (Sample)",
+      "te": "ఆంగ్లం - 7వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-8-math",
+    "classId": "class-8",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Mathematics Class VIII (Sample)",
+      "te": "గణితం - 8వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-8-sci",
+    "classId": "class-8",
+    "code": "SCI",
+    "name": {
+      "en": "Science",
+      "te": "విజ్ఞాన శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Science Class VIII (Sample)",
+      "te": "విజ్ఞాన శాస్త్రం - 8వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-8-soc",
+    "classId": "class-8",
+    "code": "SOC",
+    "name": {
+      "en": "Social Science",
+      "te": "సాంఘిక శాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "Our Pasts III / Resources / Civics (Sample)",
+      "te": "సాంఘిక శాస్త్రం - 8వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-8-eng",
+    "classId": "class-8",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Honeydew (Sample)",
+      "te": "ఆంగ్లం - 8వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-9-math",
+    "classId": "class-9",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Mathematics Class IX (Sample)",
+      "te": "గణితం - 9వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-9-sci",
+    "classId": "class-9",
+    "code": "SCI",
+    "name": {
+      "en": "Science",
+      "te": "విజ్ఞాన శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Science Class IX (Sample)",
+      "te": "విజ్ఞాన శాస్త్రం - 9వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-9-soc",
+    "classId": "class-9",
+    "code": "SOC",
+    "name": {
+      "en": "Social Science",
+      "te": "సాంఘిక శాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "India & Contemporary World I / Contemporary India I / Democratic Politics I / Economics (Sample)",
+      "te": "సాంఘిక శాస్త్రం - 9వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-9-eng",
+    "classId": "class-9",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "Beehive (Sample)",
+      "te": "ఆంగ్లం - 9వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-10-math",
+    "classId": "class-10",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Mathematics Class X (Sample)",
+      "te": "గణితం - 10వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-10-sci",
+    "classId": "class-10",
+    "code": "SCI",
+    "name": {
+      "en": "Science",
+      "te": "విజ్ఞాన శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Science Class X (Sample)",
+      "te": "విజ్ఞాన శాస్త్రం - 10వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-10-soc",
+    "classId": "class-10",
+    "code": "SOC",
+    "name": {
+      "en": "Social Science",
+      "te": "సాంఘిక శాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "History / Geography / Democratic Politics II / Economics (Sample)",
+      "te": "సాంఘిక శాస్త్రం - 10వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-10-eng",
+    "classId": "class-10",
+    "code": "ENG",
+    "name": {
+      "en": "English",
+      "te": "ఆంగ్లం (English)"
+    },
+    "category": "language",
+    "textbook": {
+      "en": "First Flight (Sample)",
+      "te": "ఆంగ్లం - 10వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-11-phy",
+    "classId": "class-11",
+    "code": "PHY",
+    "name": {
+      "en": "Physics",
+      "te": "భౌతిక శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Physics Part I & II Class XI (Sample)",
+      "te": "భౌతిక శాస్త్రం - 11వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-11-chem",
+    "classId": "class-11",
+    "code": "CHEM",
+    "name": {
+      "en": "Chemistry",
+      "te": "రసాయన శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Chemistry Part I & II Class XI (Sample)",
+      "te": "రసాయన శాస్త్రం - 11వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-11-bio",
+    "classId": "class-11",
+    "code": "BIO",
+    "name": {
+      "en": "Biology",
+      "te": "జీవ శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Biology Class XI (Sample)",
+      "te": "జీవ శాస్త్రం - 11వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-11-math",
+    "classId": "class-11",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Mathematics Class XI (Sample)",
+      "te": "గణితం - 11వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-11-pol",
+    "classId": "class-11",
+    "code": "POL",
+    "name": {
+      "en": "Political Science",
+      "te": "రాజనీతి శాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "Indian Constitution at Work / Political Theory (Sample)",
+      "te": "భారత రాజ్యాంగం - 11వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-11-geo",
+    "classId": "class-11",
+    "code": "GEO",
+    "name": {
+      "en": "Geography",
+      "te": "భూగోళ శాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "Fundamentals of Physical Geography / India Physical Environment (Sample)",
+      "te": "భూగోళ శాస్త్రం - 11వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-11-eco",
+    "classId": "class-11",
+    "code": "ECO",
+    "name": {
+      "en": "Economics",
+      "te": "అర్థశాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "Indian Economic Development / Statistics (Sample)",
+      "te": "అర్థశాస్త్రం - 11వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-12-phy",
+    "classId": "class-12",
+    "code": "PHY",
+    "name": {
+      "en": "Physics",
+      "te": "భౌతిక శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Physics Part I & II Class XII (Sample)",
+      "te": "భౌతిక శాస్త్రం - 12వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-12-chem",
+    "classId": "class-12",
+    "code": "CHEM",
+    "name": {
+      "en": "Chemistry",
+      "te": "రసాయన శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Chemistry Part I & II Class XII (Sample)",
+      "te": "రసాయన శాస్త్రం - 12వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-12-bio",
+    "classId": "class-12",
+    "code": "BIO",
+    "name": {
+      "en": "Biology",
+      "te": "జీవ శాస్త్రం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Biology Class XII (Sample)",
+      "te": "జీవ శాస్త్రం - 12వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-12-math",
+    "classId": "class-12",
+    "code": "MATH",
+    "name": {
+      "en": "Mathematics",
+      "te": "గణితం"
+    },
+    "category": "stem",
+    "textbook": {
+      "en": "Mathematics Part I & II Class XII (Sample)",
+      "te": "గణితం - 12వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-12-his",
+    "classId": "class-12",
+    "code": "HIS",
+    "name": {
+      "en": "History",
+      "te": "చరిత్ర"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "Themes in Indian History I, II, III (Sample)",
+      "te": "భారత చరిత్ర - 12వ తరగతి (నమూనా)"
+    }
+  },
+  {
+    "id": "sub-12-eco",
+    "classId": "class-12",
+    "code": "ECO",
+    "name": {
+      "en": "Economics",
+      "te": "అర్థశాస్త్రం"
+    },
+    "category": "humanities",
+    "textbook": {
+      "en": "Introductory Macroeconomics & Microeconomics (Sample)",
+      "te": "స్థూల & సూక్ష్మ అర్థశాస్త్రం - 12వ తరగతి (నమూనా)"
+    }
+  }
+]

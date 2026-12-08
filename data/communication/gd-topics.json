@@ -1,0 +1,185 @@
+{
+  "skills": [
+    {
+      "id": "gds-1",
+      "title": {
+        "en": "Introduction to Group Discussions",
+        "te": "గ్రూప్ డిస్కషన్ పరిచయం"
+      },
+      "guide": "A GD evaluates clarity, teamwork, listening, logical reasoning, and respectful leadership—not shouting."
+    },
+    {
+      "id": "gds-2",
+      "title": {
+        "en": "How to Start a Discussion",
+        "te": "చర్చను ఎలా ప్రారంభించాలి"
+      },
+      "guide": "Only initiate if you have a clear framework. Define the topic and invite teammates politely: 'Good morning friends, let us examine this topic across economic and social angles.'"
+    },
+    {
+      "id": "gds-3",
+      "title": {
+        "en": "How to Express Opinions",
+        "te": "అభిప్రాయాలను ఎలా వ్యక్తం చేయాలి"
+      },
+      "guide": "Keep turns to 30–40 seconds: 'In my view...', 'Looking at recent education trends...'."
+    },
+    {
+      "id": "gds-4",
+      "title": {
+        "en": "How to Agree & Disagree Politely",
+        "te": "మర్యాదగా అంగీకరించడం & విభేదించడం"
+      },
+      "guide": "Acknowledge first: 'I see your point regarding cost; however, in the long run quality matters more.'"
+    },
+    {
+      "id": "gds-5",
+      "title": {
+        "en": "How to Give Examples",
+        "te": "ఉదాహరణలు ఎలా ఇవ్వాలి"
+      },
+      "guide": "Anchor arguments with concrete facts or everyday cases: 'For instance, digital UPI payments transformed small retail...'."
+    },
+    {
+      "id": "gds-6",
+      "title": {
+        "en": "How to Handle Questions & Interruptions",
+        "te": "ప్రశ్నలు & అడ్డంకులను ఎలా ఎదుర్కోవాలి"
+      },
+      "guide": "Stay composed: 'Thank you for asking — let me clarify that point briefly...'."
+    },
+    {
+      "id": "gds-7",
+      "title": {
+        "en": "How to Conclude a Discussion",
+        "te": "చర్చను ఎలా ముగించాలి"
+      },
+      "guide": "Synthesise both sides fairly without introducing brand new claims: 'To summarise our group consensus...'."
+    }
+  ],
+  "topics": [
+    {
+      "id": "gdt-edu",
+      "title": {
+        "en": "Education: Skill-Based Learning vs Rote Memorisation",
+        "te": "విద్య: నైపుణ్య అభ్యాసం vs కంఠస్థ పద్ధతి"
+      },
+      "forPoints": [
+        "Project-based learning builds workplace readiness",
+        "Aligns with NEP practical problem-solving"
+      ],
+      "againstPoints": [
+        "Core foundational facts still need structured recall",
+        "Needs teacher training & lab resources"
+      ],
+      "starter": "Friends, modern education shines brightest when conceptual memory supports real problem-solving skills."
+    },
+    {
+      "id": "gdt-tech",
+      "title": {
+        "en": "Technology in Classrooms: Boon or Distraction?",
+        "te": "తరగతి గదుల్లో సాంకేతికత"
+      },
+      "forPoints": [
+        "Visual simulations simplify tough STEM concepts",
+        "Enables bilingual access for rural learners"
+      ],
+      "againstPoints": [
+        "Excessive screen time reduces attention span",
+        "Digital divide requires offline alternatives"
+      ],
+      "starter": "Technology becomes a boon only when paired with clear pedagogical goals and active practice."
+    },
+    {
+      "id": "gdt-ai",
+      "title": {
+        "en": "Artificial Intelligence: Opportunity or Job Threat?",
+        "te": "కృత్రిమ మేధస్సు: అవకాశమా లేదా ముప్పా?"
+      },
+      "forPoints": [
+        "Automates repetitive tasks & creates new AI/data careers",
+        "Boosts healthcare & education diagnostics"
+      ],
+      "againstPoints": [
+        "Routine roles require rapid reskilling",
+        "Ethical bias and accuracy need human oversight"
+      ],
+      "starter": "AI rarely replaces continuous learners; it amplifies people who combine domain depth with adaptability."
+    },
+    {
+      "id": "gdt-env",
+      "title": {
+        "en": "Environment & Economic Growth: Balancing Sustainability",
+        "te": "పర్యావరణ పరిరక్షణ & ఆర్థిక వృద్ధి"
+      },
+      "forPoints": [
+        "Solar and green tech create long-term sustainable jobs",
+        "Prevents climate damage costs"
+      ],
+      "againstPoints": [
+        "High initial transition costs for small industries",
+        "Requires gradual policy incentives"
+      ],
+      "starter": "Green growth is not an obstacle to development — it secures livable cities and energy independence."
+    },
+    {
+      "id": "gdt-soc",
+      "title": {
+        "en": "Social Issues: Digital Literacy & Youth Empowerment",
+        "te": "సామాజిక అంశాలు: డిజిటల్ అక్షరాస్యత & యువత"
+      },
+      "forPoints": [
+        "Bridges urban-rural career & financial inclusion gaps",
+        "Protects citizens from cyber fraud"
+      ],
+      "againstPoints": [
+        "Access alone without critical media literacy spreads misinformation"
+      ],
+      "starter": "True digital empowerment combines affordable connectivity with cyber-safety education."
+    },
+    {
+      "id": "gdt-eco",
+      "title": {
+        "en": "Economy: Startup Ecosystem & Tier-2/3 Cities",
+        "te": "ఆర్థిక వ్యవస్థ: స్టార్టప్స్ & చిన్న పట్టణాలు"
+      },
+      "forPoints": [
+        "Lower operating costs and strong local engineering talent",
+        "Solves regional agriculture/edtech problems"
+      ],
+      "againstPoints": [
+        "Mentorship and venture capital remain concentrated in metros"
+      ],
+      "starter": "Emerging Tier-2 hubs prove innovation is no longer confined to metropolitan borders."
+    },
+    {
+      "id": "gdt-ca",
+      "title": {
+        "en": "Current Affairs: Role of Youth in Civic Governance",
+        "te": "వర్తమాన అంశాలు: పాలనలో యువత పాత్ర"
+      },
+      "forPoints": [
+        "Youth bring fresh energy to civic transparency and cleanliness drives"
+      ],
+      "againstPoints": [
+        "Requires constructive participation beyond social media commentary"
+      ],
+      "starter": "Active citizenship begins when awareness turns into consistent community action."
+    },
+    {
+      "id": "gdt-car",
+      "title": {
+        "en": "Career & Employment: Campus Degrees vs Practical Portfolios",
+        "te": "కెరీర్ & ఉపాధి: డిగ్రీలు vs ప్రాక్టికల్ నైపుణ్యాలు"
+      },
+      "forPoints": [
+        "Verified projects & internships demonstrate real execution skill",
+        "Employers value communication & problem-solving"
+      ],
+      "againstPoints": [
+        "Degrees provide vital theoretical discipline & eligibility screening"
+      ],
+      "starter": "A strong degree opens the door, while practical projects and clear communication win the offer."
+    }
+  ]
+}

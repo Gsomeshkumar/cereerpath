@@ -1,0 +1,156 @@
+/* CareerPath AI - All India Complete Syllabus System Styles (Navy + Purple + Gold, Dark/Light Ready) */
+
+.sy-subnav {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 10px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  box-shadow: var(--cp-shadow-xs);
+}
+
+.sy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: var(--cp-radius-full);
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  color: var(--cp-text-700);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all var(--cp-transition);
+}
+
+.sy-pill:hover {
+  border-color: var(--cp-purple-600);
+  color: var(--cp-purple-600);
+  background: var(--cp-purple-50);
+}
+
+.sy-pill.active {
+  background: var(--cp-purple-600);
+  border-color: var(--cp-purple-600);
+  color: #FFFFFF;
+}
+
+.sy-tree-item {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-left: 4px solid var(--cp-purple-600);
+  border-radius: var(--cp-radius-md);
+  padding: 14px 16px;
+  box-shadow: var(--cp-shadow-xs);
+}
+
+.sy-tree-item.is-pending {
+  border-left-color: var(--cp-gold-500);
+}
+
+.sy-alpha-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.sy-alpha-btn {
+  min-width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-surface-alt);
+  color: var(--cp-text-900);
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sy-alpha-btn.active {
+  background: var(--cp-purple-600);
+  border-color: var(--cp-purple-600);
+  color: #FFFFFF;
+}
+
+/* Integrated Classes 1-12 White + Light-Purple Textbook Showcase & Book Viewer */
+.sy-library-surface {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F7F5FF 100%);
+  border: 1px solid #E4DCFF;
+  border-radius: 20px;
+  padding: 22px;
+}
+
+[data-theme="dark"] .sy-library-surface {
+  background: var(--cp-white);
+  border-color: var(--cp-border);
+}
+
+.sy-filter-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  margin-bottom: 12px;
+}
+
+[data-theme="dark"] .sy-filter-panel {
+  background: var(--cp-surface-alt);
+  border-color: var(--cp-border);
+}
+
+.sy-viewer-shell {
+  display: grid;
+  grid-template-columns: minmax(250px, 310px) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.sy-ch-item {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  color: var(--cp-text-900);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  transition: all 0.16s ease;
+}
+
+.sy-ch-item:hover,
+.sy-ch-item.active {
+  background: var(--cp-purple-600);
+  border-color: var(--cp-purple-600);
+  color: #FFFFFF;
+}
+
+@media (max-width: 900px) {
+  .sy-viewer-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .app-topbar,
+  .app-sidebar,
+  .app-footer,
+  .sy-subnav,
+  .no-print {
+    display: none !important;
+  }
+  .app-main {
+    padding: 0 !important;
+  }
+}

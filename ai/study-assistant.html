@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | AI Personal Study &amp; Syllabus Assistant</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/ai-suite.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/ai-core.js"></script>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <aside id="cp-sidebar"></aside>
+    <header id="cp-topbar"></header>
+    <main id="main-content" class="app-main">
+      <div class="page-container fade-up" style="display:flex;flex-direction:column;gap:16px;">
+
+        <section class="ai-hero-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
+            <div>
+              <span class="ai-status-pill" id="sa-mode-pill">Demo Mode</span>
+              <h1 style="margin:8px 0 4px;color:#fff;">🤖 AI Personal Study &amp; Syllabus Assistant</h1>
+              <p style="margin:0;opacity:0.9;">Ask educational questions, get simple English or తెలుగు explanations, generate chapter summaries, review syllabus units, copy, bookmark &amp; continue with follow-ups.</p>
+            </div>
+            <a class="btn btn-gold" href="ai-hub.html">AI Backend Settings</a>
+          </div>
+        </section>
+
+        <div class="ai-chat-shell">
+          <!-- Left Controls, Syllabus Picker & Bookmarks -->
+          <aside style="display:flex;flex-direction:column;gap:12px;">
+            <section class="card">
+              <h2 class="card-title" style="font-size:0.96rem;">Explanation Options</h2>
+              <div class="form-group" style="margin-top:8px;">
+                <label class="form-label" for="sa-style">Response Mode</label>
+                <select id="sa-style" class="form-control">
+                  <option value="explain">Full Guide (Concept + Points + Practice)</option>
+                  <option value="simple">Simple ELI5 Explanation</option>
+                  <option value="summary">Chapter / Topic Summary</option>
+                </select>
+              </div>
+              <div class="form-group" style="margin-top:8px;">
+                <label class="form-label" for="sa-lang">Response Language</label>
+                <select id="sa-lang" class="form-control">
+                  <option value="en">English</option>
+                  <option value="te">తెలుగు (Telugu)</option>
+                </select>
+              </div>
+              <div class="form-group" style="margin-top:8px;">
+                <label class="form-label" for="sa-syl-pick">Quick Syllabus Unit</label>
+                <select id="sa-syl-pick" class="form-control">
+                  <option value="">Select syllabus topic...</option>
+                </select>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="section-head" style="margin-bottom:8px;">
+                <h3 class="card-title" style="font-size:0.94rem;">🔖 Bookmarked Answers</h3>
+                <span class="badge badge-purple" id="sa-bm-count">0</span>
+              </div>
+              <div id="sa-bm-list" style="display:flex;flex-direction:column;gap:8px;max-height:220px;overflow-y:auto;"></div>
+            </section>
+          </aside>
+
+          <!-- Right Modern Chat Interface -->
+          <section class="ai-chat-window">
+            <div style="padding:12px 16px;border-bottom:1px solid #E2E8F0;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <strong>Interactive Study Conversation</strong>
+              <div style="display:flex;gap:8px;">
+                <button type="button" id="sa-clear-btn" class="btn btn-sm btn-outline">Clear History</button>
+                <a class="btn btn-sm btn-outline" href="question-generator.html">Practice Generator →</a>
+              </div>
+            </div>
+
+            <div id="sa-messages" class="ai-chat-messages"></div>
+
+            <form id="sa-form" class="ai-chat-composer">
+              <input id="sa-input" type="text" class="form-control" style="flex:1;min-width:200px;" required placeholder="Ask about Ohm's Law, Quadratics, Article 32, DNA, SQL, Grammar...">
+              <button type="submit" class="btn btn-secondary">Ask CareerPath AI →</button>
+            </form>
+          </section>
+        </div>
+
+      </div>
+    </main>
+    <footer id="cp-footer"></footer>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.ui.ready(function () {
+        var esc = CP.storage.escapeHtml;
+        var msgsEl = document.getElementById('sa-messages');
+        var inp = document.getElementById('sa-input');
+        var styleSel = document.getElementById('sa-style');
+        var langSel = document.getElementById('sa-lang');
+        var sylSel = document.getElementById('sa-syl-pick');
+        var bmListEl = document.getElementById('sa-bm-list');
+        var bmCountEl = document.getElementById('sa-bm-count');
+        var pillEl = document.getElementById('sa-mode-pill');
+
+        langSel.value = CP.lang.getLanguage();
+        var cfg = CP.ai.getConfig();
+        pillEl.innerHTML = cfg.mode === 'backend' && cfg.backendEndpoint
+          ? '<span class="ai-status-dot live"></span>Live Backend AI'
+          : '<span class="ai-status-dot"></span>Demo Mode (Knowledge Engine)';
+
+        // Populate verified syllabus units without inventing textbook wording
+        fetch('../data/syllabus/topics.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (tps) {
+          (tps || []).forEach(function (t) {
+            var opt = document.createElement('option');
+            opt.value = t.title;
+            opt.textContent = t.title + ' [' + (t.verificationStatus || 'verified') + ']';
+            sylSel.appendChild(opt);
+          });
+        });
+
+        sylSel.addEventListener('change', function () {
+          if (sylSel.value) {
+            inp.value = 'Summarize syllabus unit: ' + sylSel.value;
+            inp.focus();
+          }
+        });
+
+        function renderBookmarks() {
+          var bms = CP.ai.getBookmarkedAnswers();
+          bmCountEl.textContent = String(bms.length);
+          bmListEl.innerHTML = bms.length
+            ? bms.slice(0, 8).map(function (b) {
+                return '<div class="mini-stat-box" style="flex-direction:column;align-items:flex-start;gap:4px;"><strong>' + esc(b.question.slice(0, 48)) + '</strong><span class="card-muted" style="font-size:0.74rem;">' + esc(b.answer.slice(0, 75)) + '...</span></div>';
+              }).join('')
+            : '<p class="card-muted" style="font-size:0.8rem;margin:0;">Bookmark helpful AI answers to revise anytime.</p>';
+        }
+
+        function renderHistory() {
+          var hist = CP.ai.getChatHistory().slice().reverse();
+          var bms = CP.ai.getBookmarkedAnswers();
+          if (!hist.length) {
+            msgsEl.innerHTML =
+              '<div class="ai-msg assistant">' +
+              '  <div class="ai-msg-meta"><span>CareerPath AI</span><span class="badge badge-gold">Ready</span></div>' +
+              '  <div>Hello! Ask any study question, request a Telugu/English summary, or pick a quick syllabus topic from the left panel. Note: When backend AI is not connected, responses use clearly labeled structured demo knowledge without inventing textbook wording.</div>' +
+              '  <div class="ai-followup-row">' +
+              '    <button type="button" class="ai-followup-chip sa-chip" data-q="Explain Ohm\'s Law simply">Ohm\'s Law</button>' +
+              '    <button type="button" class="ai-followup-chip sa-chip" data-q="Summarize Quadratic Equations">Quadratics</button>' +
+              '    <button type="button" class="ai-followup-chip sa-chip" data-q="Explain Article 32 Fundamental Rights">Article 32 Polity</button>' +
+              '    <button type="button" class="ai-followup-chip sa-chip" data-q="SQL normalization and Big-O basics">SQL &amp; Algorithms</button>' +
+              '  </div>' +
+              '</div>';
+            bindChips();
+            return;
+          }
+
+          msgsEl.innerHTML = hist.map(function (item) {
+            var isBm = bms.some(function (b) { return b.id === item.id; });
+            var followHtml = (item.followUps || []).map(function (fu) {
+              return '<button type="button" class="ai-followup-chip sa-chip" data-q="' + esc(fu) + '">' + esc(fu) + '</button>';
+            }).join('');
+            return (
+              '<div class="ai-msg user">' + esc(item.question) + '</div>' +
+              '<div class="ai-msg assistant">' +
+              '  <div class="ai-msg-meta"><span>CareerPath AI</span><span class="badge badge-gold">' + esc(item.sourceLabel || 'Demo Mode') + '</span></div>' +
+              '  <div style="white-space:pre-line;">' + esc(item.answer) + '</div>' +
+              (followHtml ? '<div class="ai-followup-row">' + followHtml + '</div>' : '') +
+              '  <div class="ai-msg-actions">' +
+              '    <button type="button" class="btn btn-sm btn-outline sa-copy" data-id="' + esc(item.id) + '">📋 Copy</button>' +
+              '    <button type="button" class="btn btn-sm btn-outline sa-bm" data-id="' + esc(item.id) + '">' + (isBm ? '★ Bookmarked' : '☆ Bookmark') + '</button>' +
+              '  </div>' +
+              '</div>'
+            );
+          }).join('');
+          msgsEl.scrollTop = msgsEl.scrollHeight;
+          bindChips();
+          bindMsgActions();
+        }
+
+        function bindChips() {
+          msgsEl.querySelectorAll('.sa-chip').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              submitQuestion(btn.getAttribute('data-q'));
+            });
+          });
+        }
+
+        function bindMsgActions() {
+          var hist = CP.ai.getChatHistory();
+          msgsEl.querySelectorAll('.sa-copy').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var found = hist.find(function (x) { return x.id === btn.getAttribute('data-id'); });
+              if (!found || !navigator.clipboard) return;
+              navigator.clipboard.writeText(found.answer);
+              CP.ui.toast('Copied answer to clipboard.', 'success');
+            });
+          });
+          msgsEl.querySelectorAll('.sa-bm').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var found = hist.find(function (x) { return x.id === btn.getAttribute('data-id'); });
+              if (!found) return;
+              var added = CP.ai.toggleBookmarkAnswer(found);
+              CP.ui.toast(added ? 'Answer bookmarked!' : 'Removed from bookmarks.', 'info');
+              renderBookmarks();
+              renderHistory();
+            });
+          });
+        }
+
+        function submitQuestion(q) {
+          if (!q) return;
+          msgsEl.insertAdjacentHTML('beforeend', '<div class="ai-msg user">' + esc(q) + '</div><div id="sa-loading" class="ai-msg assistant"><div class="ai-typing-dots"><span></span><span></span><span></span></div></div>');
+          msgsEl.scrollTop = msgsEl.scrollHeight;
+
+          CP.ai.ask(q, { task: 'study-assistant', style: styleSel.value, lang: langSel.value }).then(function (res) {
+            var hist = CP.ai.getChatHistory();
+            hist.unshift({
+              id: 'ai-' + Date.now(),
+              question: q,
+              answer: res.text,
+              followUps: res.followUps || [],
+              sourceLabel: res.sourceLabel,
+              at: new Date().toISOString()
+            });
+            CP.ai.saveChatHistory(hist);
+            CP.storage.logActivity('ai-study', 'Asked CareerPath AI: ' + q.slice(0, 40));
+            renderHistory();
+          });
+        }
+
+        document.getElementById('sa-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          var q = inp.value.trim();
+          if (!q) return;
+          inp.value = '';
+          submitQuestion(q);
+        });
+
+        document.getElementById('sa-clear-btn').addEventListener('click', function () {
+          CP.ai.saveChatHistory([]);
+          renderHistory();
+        });
+
+        renderBookmarks();
+        renderHistory();
+      });
+    });
+  </script>
+</body>
+</html>

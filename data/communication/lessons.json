@@ -1,0 +1,595 @@
+{
+  "englishTopics": [
+    {
+      "id": "eng-alpha",
+      "title": {
+        "en": "English Alphabet & Pronunciation",
+        "te": "ఆంగ్ల అక్షరమాల మరియు ఉచ్చారణ"
+      },
+      "level": "Beginner",
+      "summary": {
+        "en": "Master the 26 letters, 5 vowels (A, E, I, O, U), 21 consonants, and clear syllable stress.",
+        "te": "26 అక్షరాలు, 5 అచ్చులు (A, E, I, O, U), 21 హల్లులు మరియు సరైన ఉచ్చారణ శైలిని నేర్చుకోండి."
+      },
+      "examples": [
+        {
+          "en": "Schedule (SHED-yool / SKED-jool) — practice crisp consonant endings.",
+          "te": "పదాల చివరి శబ్దాలను స్పష్టంగా పలకడం సాధన చేయండి."
+        }
+      ]
+    },
+    {
+      "id": "eng-basic",
+      "title": {
+        "en": "Basic English",
+        "te": "ప్రాథమిక ఆంగ్లం"
+      },
+      "level": "Beginner",
+      "summary": {
+        "en": "Core greetings, pronouns (I, You, We, They, He, She), and 'to be' verbs (am, is, are).",
+        "te": "పలకరింపులు, సర్వనామాలు మరియు am, is, are వాడకం."
+      },
+      "examples": [
+        {
+          "en": "I am a student. We are ready to learn.",
+          "te": "నేను విద్యార్థిని. మేము నేర్చుకోవడానికి సిద్ధంగా ఉన్నాము."
+        }
+      ]
+    },
+    {
+      "id": "eng-daily",
+      "title": {
+        "en": "Daily-use English",
+        "te": "రోజువారీ ఆంగ్లం"
+      },
+      "level": "Beginner",
+      "summary": {
+        "en": "Polite expressions for morning routines, requests, shopping, and travel.",
+        "te": "రోజువారీ పనులు, అభ్యర్థనలు మరియు ప్రయాణాలలో ఉపయోగించే వాక్యాలు."
+      },
+      "examples": [
+        {
+          "en": "Could you please repeat that slowly?",
+          "te": "దయచేసి దానిని మరోసారి నెమ్మదిగా చెప్పగలరా?"
+        }
+      ]
+    },
+    {
+      "id": "eng-common",
+      "title": {
+        "en": "Common English Sentences",
+        "te": "సాధారణ ఆంగ్ల వాక్యాలు"
+      },
+      "level": "Beginner",
+      "summary": {
+        "en": "Ready-to-use polite questions, gratitude phrases, and quick clarifications.",
+        "te": "ధన్యవాదాలు, క్షమాపణ మరియు సహాయం అడిగే సాధారణ వాక్యాలు."
+      },
+      "examples": [
+        {
+          "en": "Thank you for explaining this concept clearly.",
+          "te": "ఈ అంశాన్ని స్పష్టంగా వివరించినందుకు ధన్యవాదాలు."
+        }
+      ]
+    },
+    {
+      "id": "eng-vocab",
+      "title": {
+        "en": "Vocabulary Building",
+        "te": "పదజాల అభివృద్ధి"
+      },
+      "level": "Beginner",
+      "summary": {
+        "en": "Learn words in context using roots, prefixes, synonyms, and daily usage.",
+        "te": "మూల పదాలు, పర్యాయపదాలు మరియు వాక్య ప్రయోగం ద్వారా కొత్త పదాలు నేర్చుకోవడం."
+      },
+      "examples": [
+        {
+          "en": "Articulate (adj): Clear and fluent while expressing thoughts.",
+          "te": "Articulate: ఆలోచనలను స్పష్టంగా వ్యక్తపరచడం."
+        }
+      ]
+    },
+    {
+      "id": "eng-grammar",
+      "title": {
+        "en": "English Grammar Overview",
+        "te": "ఆంగ్ల వ్యాకరణ సమీక్ష"
+      },
+      "level": "Intermediate",
+      "summary": {
+        "en": "Understand Subject-Verb-Object (SVO) word order unlike Telugu SOV order.",
+        "te": "తెలుగు వాక్య క్రమం (SOV) కంటే భిన్నమైన ఆంగ్ల క్రమం (SVO) ను అర్థం చేసుకోండి."
+      },
+      "examples": [
+        {
+          "en": "Telugu: నేను పుస్తకం చదువుతున్నాను (S-O-V) → English: I am reading a book (S-V-O).",
+          "te": "ఆంగ్లంలో కర్త తర్వాత క్రియ, ఆ తర్వాత కర్మ వస్తాయి."
+        }
+      ]
+    },
+    {
+      "id": "eng-tenses",
+      "title": {
+        "en": "Tenses Mastery",
+        "te": "కాలాలు (Tenses)"
+      },
+      "level": "Intermediate",
+      "summary": {
+        "en": "Present, Past, and Future forms across Simple, Continuous, Perfect, and Perfect Continuous.",
+        "te": "వర్తమాన, భూత మరియు భవిష్యత్ కాలాల 12 రూపాలను స్పష్టంగా నేర్చుకోండి."
+      },
+      "examples": [
+        {
+          "en": "She has been preparing for mock tests since Monday.",
+          "te": "ఆమె సోమవారం నుండి మాక్ టెస్ట్‌లకు సిద్ధమవుతోంది."
+        }
+      ]
+    },
+    {
+      "id": "eng-pos",
+      "title": {
+        "en": "Parts of Speech",
+        "te": "భాషా భాగాలు"
+      },
+      "level": "Intermediate",
+      "summary": {
+        "en": "Role of Nouns, Pronouns, Verbs, Adjectives, Adverbs, Prepositions, Conjunctions & Interjections.",
+        "te": "నామవాచకం నుండి ఆశ్చర్యార్థకం వరకు 8 భాషా భాగాల పనితీరు."
+      },
+      "examples": [
+        {
+          "en": "She speaks (verb) confidently (adverb) in the seminar.",
+          "te": "ఆమె సెమినార్‌లో ఆత్మవిశ్వాసంతో (adverb) మాట్లాడుతుంది."
+        }
+      ]
+    },
+    {
+      "id": "eng-artprep",
+      "title": {
+        "en": "Articles & Prepositions",
+        "te": "ఆర్టికల్స్ & విభక్తి ప్రత్యయాలు"
+      },
+      "level": "Intermediate",
+      "summary": {
+        "en": "Master a/an/the rules and time/place prepositions (at, on, in, since, for).",
+        "te": "a, an, the మరియు at, on, in, since, for యొక్క ఖచ్చితమైన వినియోగం."
+      },
+      "examples": [
+        {
+          "en": "An honest student meets at 9 AM on Monday in the library.",
+          "te": "సమయం వద్ద at, రోజుకు on, ప్రదేశానికి in వాడాలి."
+        }
+      ]
+    },
+    {
+      "id": "eng-sentence",
+      "title": {
+        "en": "Sentence Formation",
+        "te": "వాక్య నిర్మాణం"
+      },
+      "level": "Intermediate",
+      "summary": {
+        "en": "Build simple, compound, and complex sentences with smooth connectors.",
+        "te": "although, because, however వంటి పదాలతో సంక్లిష్ట వాక్యాలను నిర్మించండి."
+      },
+      "examples": [
+        {
+          "en": "Although the chapter was challenging, steady practice helped me master it.",
+          "te": "అధ్యాయం కష్టంగా ఉన్నా, నిరంతర సాధనతో నేర్చుకున్నాను."
+        }
+      ]
+    },
+    {
+      "id": "eng-question",
+      "title": {
+        "en": "Question Formation",
+        "te": "ప్రశ్నల నిర్మాణం"
+      },
+      "level": "Intermediate",
+      "summary": {
+        "en": "Form WH-questions (What, Why, How, Which) and auxiliary inversion questions accurately.",
+        "te": "WH-పదాలు మరియు సహాయక క్రియలతో సరైన ప్రశ్నలు అడగడం."
+      },
+      "examples": [
+        {
+          "en": "Where did you learn that technique? (Avoid: Where you learned?)",
+          "te": "did + verb base form ఉపయోగించి ప్రశ్న అడగాలి."
+        }
+      ]
+    },
+    {
+      "id": "eng-conv",
+      "title": {
+        "en": "Conversational English",
+        "te": "సంభాషణ ఆంగ్లం"
+      },
+      "level": "Intermediate",
+      "summary": {
+        "en": "Natural turn-taking, active listening cues, clarifying politely, and smooth transitions.",
+        "te": "మధ్యలో ఆపకుండా మర్యాదగా సంభాషణలో పాల్గొనే విధానం."
+      },
+      "examples": [
+        {
+          "en": "That is a helpful perspective. May I add one example?",
+          "te": "మీ ఆలోచన బాగుంది. నేను ఒక ఉదాహరణ జోడించవచ్చా?"
+        }
+      ]
+    },
+    {
+      "id": "eng-prof",
+      "title": {
+        "en": "Professional English",
+        "te": "వృత్తిపరమైన ఆంగ్లం"
+      },
+      "level": "Advanced",
+      "summary": {
+        "en": "Formal workplace tone, crisp reporting, diplomatic disagreement, and meeting etiquette.",
+        "te": "కార్యాలయ సమావేశాలు, ఈమెయిల్స్ మరియు ప్రొఫెషనల్ చర్చల శైలి."
+      },
+      "examples": [
+        {
+          "en": "I recommend prioritising accessibility improvements before the release.",
+          "te": "విడుదలకు ముందు యాక్సెసిబిలిటీ మెరుగుదలలకు ప్రాధాన్యత ఇవ్వాలని సిఫార్సు చేస్తున్నాను."
+        }
+      ]
+    },
+    {
+      "id": "eng-adv",
+      "title": {
+        "en": "Advanced English Communication",
+        "te": "ఉన్నత స్థాయి ఆంగ్ల కమ్యూనికేషన్"
+      },
+      "level": "Advanced",
+      "summary": {
+        "en": "Persuasive rhetoric, concise executive summaries, nuanced vocabulary, and strategic framing.",
+        "te": "ప్రభావవంతమైన వాదన, సంక్షిప్త సారాంశం మరియు ఉన్నత పదజాల ప్రయోగం."
+      },
+      "examples": [
+        {
+          "en": "In essence, data-driven revision reduces preparation time while improving accuracy.",
+          "te": "సారాంశంలో, డేటా ఆధారిత పునశ్చరణ సమయాన్ని ఆదా చేస్తూ ఖచ్చితత్వాన్ని పెంచుతుంది."
+        }
+      ]
+    }
+  ],
+  "readingPassages": [
+    {
+      "id": "rd-beg-1",
+      "category": "Beginner Reading",
+      "level": "Beginner",
+      "title": {
+        "en": "Morning Routine of a Focused Learner",
+        "te": "దృష్టి కేంద్రీకరించిన విద్యార్థి ఉదయపు దినచర్య"
+      },
+      "wordCount": 68,
+      "passage": "Aarav wakes up at six every morning and drinks a glass of water. Before checking his phone, he spends twenty minutes reading ten new English words and speaking five sentences aloud. After breakfast, he reviews one syllabus unit and lists key formulas in his notebook. Consistent small habits build lasting confidence over months rather than overnight shortcuts.",
+      "vocab": [
+        "Consistent — steady over time (స్థిరమైన)",
+        "Lasting — enduring (దీర్ఘకాలిక)"
+      ],
+      "qa": [
+        {
+          "q": "How long does Aarav spend on new words and sentences every morning?",
+          "options": [
+            "10 minutes",
+            "20 minutes",
+            "45 minutes"
+          ],
+          "ans": "20 minutes",
+          "exp": "The passage states he spends twenty minutes reading ten new words and speaking five sentences."
+        }
+      ]
+    },
+    {
+      "id": "rd-story-1",
+      "category": "Short Stories",
+      "level": "Beginner",
+      "title": {
+        "en": "The Echo in the Courtyard",
+        "te": "ప్రాంగణంలోని ప్రతిధ్వని"
+      },
+      "wordCount": 82,
+      "passage": "Meera felt nervous whenever she had to speak before her classmates. One afternoon, her teacher asked her to read a short poem in an empty school hall first. Hearing her own voice echo clearly, Meera realised her voice was strong when she breathed steadily and slowed down. By Friday, when the assembly gathered, she stood tall and spoke with calm clarity, discovering that courage grows from preparation.",
+      "vocab": [
+        "Echo — reflected sound (ప్రతిధ్వని)",
+        "Clarity — clearness (స్పష్టత)"
+      ],
+      "qa": [
+        {
+          "q": "What helped Meera discover her voice was strong?",
+          "options": [
+            "Speaking faster",
+            "Breathing steadily and slowing down",
+            "Memorising 10 pages"
+          ],
+          "ans": "Breathing steadily and slowing down",
+          "exp": "Slowing down and steady breathing allowed her voice to resonate clearly."
+        }
+      ]
+    },
+    {
+      "id": "rd-news-1",
+      "category": "News Reading",
+      "level": "Intermediate",
+      "title": {
+        "en": "Digital Libraries Expand Rural Skill Access",
+        "te": "గ్రామీణ నైపుణ్యాలకు డిజిటల్ లైబ్రరీల తోడ్పాటు"
+      },
+      "wordCount": 78,
+      "passage": "Across district education hubs, bilingual digital reading corners are helping students bridge school textbooks with competitive and career readiness. Educators report that combining offline printed study guides with short daily listening and speaking drills improves both comprehension speed and interview readiness. Officials emphasised structured guidance rather than passive screen browsing to keep young learners engaged.",
+      "vocab": [
+        "Comprehension — understanding deeply (అవగాహన)",
+        "Passive — inactive (నిష్క్రియమైన)"
+      ],
+      "qa": [
+        {
+          "q": "What do educators recommend alongside digital resources?",
+          "options": [
+            "Only gaming apps",
+            "Short daily listening & speaking drills with offline study guides",
+            "Skipping textbooks"
+          ],
+          "ans": "Short daily listening & speaking drills with offline study guides",
+          "exp": "Combining print guides with active drills boosts comprehension and interview readiness."
+        }
+      ]
+    },
+    {
+      "id": "rd-art-1",
+      "category": "Articles",
+      "level": "Intermediate",
+      "title": {
+        "en": "Why Active Recall Outperforms Passive Re-reading",
+        "te": "నిరంతర పునశ్చరణ కంటే యాక్టివ్ రీకాల్ ఎందుకు మెరుగైనది?"
+      },
+      "wordCount": 86,
+      "passage": "Simply highlighting sentences in a book creates an illusion of mastery because the material looks familiar on the page. Cognitive researchers demonstrate that closing the book and summarising concepts in your own words forces the brain to reconstruct neural pathways. Speaking an explanation aloud in simple English turns passive memory into durable fluency, helping students recall facts quickly during timed examinations and panel interviews.",
+      "vocab": [
+        "Illusion — false impression (భ్రమ)",
+        "Durable — long-lasting (దృఢమైన)"
+      ],
+      "qa": [
+        {
+          "q": "Why does mere highlighting mislead students?",
+          "options": [
+            "Highlighters run out of ink",
+            "It creates familiarity instead of genuine recall",
+            "It slows eye speed"
+          ],
+          "ans": "It creates familiarity instead of genuine recall",
+          "exp": "Active reconstruction (summarising without looking) builds true recall."
+        }
+      ]
+    },
+    {
+      "id": "rd-comp-1",
+      "category": "Comprehension Passages",
+      "level": "Advanced",
+      "title": {
+        "en": "Communication as a Bridge Across Disciplines",
+        "te": "విభాగాల మధ్య వారధిగా కమ్యూనికేషన్"
+      },
+      "wordCount": 90,
+      "passage": "Technical expertise rarely operates in isolation in modern workplaces. An engineer designing clean water systems must translate complex data into clear recommendations for community leaders, budget planners, and field technicians. Consequently, clarity of expression — knowing what detail to include, which jargon to simplify, and how to listen attentively to concerns — distinguishes capable specialists from impactful leaders who drive real-world adoption.",
+      "vocab": [
+        "Jargon — specialised terminology (సాంకేతిక పదాలు)",
+        "Consequently — as a result (ఫలితంగా)"
+      ],
+      "qa": [
+        {
+          "q": "What distinguishes impactful leaders from purely technical specialists according to the passage?",
+          "options": [
+            "Speaking complex jargon",
+            "Clarity of expression and attentive listening across audiences",
+            "Working alone"
+          ],
+          "ans": "Clarity of expression and attentive listening across audiences",
+          "exp": "Translating expertise clearly and listening actively transforms technical work into impact."
+        }
+      ]
+    }
+  ],
+  "writingModules": [
+    {
+      "id": "wr-sentence",
+      "title": {
+        "en": "Sentence Writing",
+        "te": "వాక్య రచన"
+      },
+      "tips": "Keep one clear idea per sentence; match singular/plural subjects with verbs.",
+      "template": "Subject + Action Verb + Object + Reason/Time.\nExample: I practise spoken English for fifteen minutes every morning to improve my fluency."
+    },
+    {
+      "id": "wr-para",
+      "title": {
+        "en": "Paragraph Writing",
+        "te": "పేరాగ్రాఫ్ రచన"
+      },
+      "tips": "Use Topic Sentence → 2–3 Supporting Details/Examples → Concluding Sentence.",
+      "template": "[Topic Sentence]: Daily reading transforms student communication.\n[Support 1]: Reading 15 minutes daily builds natural sentence intuition.\n[Support 2]: It exposes learners to accurate grammar and idioms.\n[Concluding]: Therefore, consistent reading is the simplest path to fluent writing."
+    },
+    {
+      "id": "wr-essay",
+      "title": {
+        "en": "Essay Writing",
+        "te": "వ్యాస రచన"
+      },
+      "tips": "Organise into Introduction (hook + thesis), 2 Body Paragraphs, and Balanced Conclusion.",
+      "template": "Title: Role of Technology in Modern Education\n1. Introduction: Define theme & state thesis.\n2. Body Paragraph 1: Benefits (interactive simulations, wider access).\n3. Body Paragraph 2: Challenges & balance (screen fatigue, critical thinking).\n4. Conclusion: Restate balanced vision."
+    },
+    {
+      "id": "wr-letter",
+      "title": {
+        "en": "Formal Letter Writing",
+        "te": "అధికారిక లేఖ రచన"
+      },
+      "tips": "Include Sender Address, Date, Receiver, Subject, Salutation, Body, and Sign-off.",
+      "template": "From:\n[Your Name & Address]\n\nDate: 06 December 2026\n\nTo:\nThe Librarian / Principal,\n[Institution Name]\n\nSubject: Request for Extended Reading Hall Hours\n\nRespected Sir/Madam,\nI am writing to kindly request extending library access until 7:00 PM for board exam preparation...\n\nYours sincerely,\n[Your Name]"
+    },
+    {
+      "id": "wr-email",
+      "title": {
+        "en": "Email Writing",
+        "te": "ఈమెయిల్ రచన"
+      },
+      "tips": "Write a crisp Subject line, polite greeting, clear purpose in first two lines, and call to action.",
+      "template": "Subject: Application for Junior Web Developer Internship — [Your Name]\n\nDear Hiring Team,\n\nI am a final-year B.Tech student skilled in HTML5, CSS3, and JavaScript. Please find my attached resume for the internship opening...\n\nBest regards,\n[Your Name] | [Phone]"
+    },
+    {
+      "id": "wr-resume",
+      "title": {
+        "en": "Resume Writing",
+        "te": "రెజ్యూమ్ రచన"
+      },
+      "tips": "Use action verbs (Built, Designed, Analysed) and quantify outcomes concisely on 1 page.",
+      "template": "NAME | Email | City\nOBJECTIVE: Seeking an entry-level software / analyst role...\nEDUCATION: Degree, College, Year, CGPA/%\nSKILLS: HTML, CSS, JavaScript, Communication, Teamwork\nPROJECTS: 1. CareerPath AI Modules — Built responsive web tools...\nACHIEVEMENTS: Winner, District Debate Competition."
+    },
+    {
+      "id": "wr-cover",
+      "title": {
+        "en": "Cover Letter Writing",
+        "te": "కవర్ లెటర్ రచన"
+      },
+      "tips": "Connect why this organisation excites you and how 2 of your strengths solve their needs.",
+      "template": "Dear [Manager Name],\n\nWith strong foundations in full-stack fundamentals and structured problem solving, I am excited to apply for [Role] at [Company]...\n\nThank you for your time and consideration.\nSincerely,\n[Your Name]"
+    },
+    {
+      "id": "wr-msg",
+      "title": {
+        "en": "Professional Messages",
+        "te": "వృత్తిపరమైన సందేశాలు"
+      },
+      "tips": "State context, question/update, and timeline politely in 2–4 crisp lines.",
+      "template": "Hello [Name], hope you are well. I have completed the draft summary for Module 2 and shared it in the folder. Could you please review it by 4:00 PM today? Thank you!"
+    },
+    {
+      "id": "wr-report",
+      "title": {
+        "en": "Report Writing",
+        "te": "నివేదిక రచన"
+      },
+      "tips": "Maintain objective third-person tone with Heading, Summary, Key Findings, and Recommendations.",
+      "template": "REPORT TITLE: Annual Science & Career Fair Summary\nPrepared By: [Name] | Date: [Date]\n1. Objective: ...\n2. Key Observations: Over 300 students attended workshops...\n3. Recommendations: Schedule monthly career clinics."
+    },
+    {
+      "id": "wr-creative",
+      "title": {
+        "en": "Creative Writing",
+        "te": "సృజనాత్మక రచన"
+      },
+      "tips": "Show rather than tell using sensory details (sight, sound, emotion) and vivid verbs.",
+      "template": "Story Starter: The train whistle faded into the morning mist as Ananya opened the yellowed envelope inside her backpack..."
+    }
+  ],
+  "softSkills": [
+    {
+      "id": "ss-conf",
+      "title": {
+        "en": "Confidence Building",
+        "te": "ఆత్మవిశ్వాస నిర్మాణం"
+      },
+      "tip": "Prepare aloud, keep upright posture, and replace 'What if I fail?' with 'What can I learn?'",
+      "action": "Deliver a 60-second mirror introduction today."
+    },
+    {
+      "id": "ss-lead",
+      "title": {
+        "en": "Leadership",
+        "te": "నాయకత్వం"
+      },
+      "tip": "Empower teammates, share credit generously, and take responsibility when challenges arise.",
+      "action": "Coordinate a small study-group revision session."
+    },
+    {
+      "id": "ss-team",
+      "title": {
+        "en": "Teamwork",
+        "te": "బృంద సహకారం"
+      },
+      "tip": "Listen without interrupting, respect diverse views, and commit clearly to deadlines.",
+      "action": "Give constructive feedback using Praise-Suggest-Support."
+    },
+    {
+      "id": "ss-crit",
+      "title": {
+        "en": "Critical Thinking",
+        "te": "విమర్శనాత్మక ఆలోచన"
+      },
+      "tip": "Question assumptions, check evidence sources, and evaluate pros/cons before concluding.",
+      "action": "Compare two solutions to one exam/career problem."
+    },
+    {
+      "id": "ss-prob",
+      "title": {
+        "en": "Problem Solving",
+        "te": "సమస్య పరిష్కారం"
+      },
+      "tip": "Break large problems into root cause, options, trade-offs, and one testable next step.",
+      "action": "Write 3 practical fixes for your toughest subject weak area."
+    },
+    {
+      "id": "ss-time",
+      "title": {
+        "en": "Time Management",
+        "te": "సమయ నిర్వహణ"
+      },
+      "tip": "Use 25-minute deep-focus Pomodoro blocks and prioritize important over merely urgent tasks.",
+      "action": "Add 2 focused study blocks in CareerPath AI Study Planner."
+    },
+    {
+      "id": "ss-dec",
+      "title": {
+        "en": "Decision Making",
+        "te": "నిర్ణయం తీసుకోవడం"
+      },
+      "tip": "List criteria, weigh short-term vs long-term impact, and decide calmly without panic.",
+      "action": "Use What Next? Comparison Matrix for two career tracks."
+    },
+    {
+      "id": "ss-eq",
+      "title": {
+        "en": "Emotional Intelligence",
+        "te": "భావోద్వేగ మేధస్సు"
+      },
+      "tip": "Recognise stress triggers early, pause before reacting, and empathise with others' perspectives.",
+      "action": "Practise 3 slow deep breaths before any stressful test."
+    },
+    {
+      "id": "ss-adap",
+      "title": {
+        "en": "Adaptability",
+        "te": "అనుకూలత"
+      },
+      "tip": "Stay calm when plans change; focus energy on controllable actions rather than complaints.",
+      "action": "Attempt a mixed difficulty practice set without notes."
+    },
+    {
+      "id": "ss-etq",
+      "title": {
+        "en": "Workplace Etiquette",
+        "te": "కార్యాలయ మర్యాద"
+      },
+      "tip": "Arrive 5 minutes early, mute notifications in meetings, and write polite follow-ups.",
+      "action": "Draft a crisp thank-you email template."
+    },
+    {
+      "id": "ss-beh",
+      "title": {
+        "en": "Professional Behavior",
+        "te": "వృత్తిపరమైన ప్రవర్తన"
+      },
+      "tip": "Honour commitments, protect confidentiality, and greet colleagues warmly.",
+      "action": "Review your online profile bio for professional clarity."
+    },
+    {
+      "id": "ss-net",
+      "title": {
+        "en": "Networking Skills",
+        "te": "నెట్‌వర్కింగ్ నైపుణ్యాలు"
+      },
+      "tip": "Build genuine relationships by asking thoughtful questions and offering help first.",
+      "action": "Prepare a 30-second networking introduction."
+    }
+  ]
+}

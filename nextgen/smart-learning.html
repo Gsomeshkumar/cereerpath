@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Smart Learning Centre</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/nextgen.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/nextgen/nextgen-core.js"></script>
+  <script defer src="../js/nextgen/universal-search.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div id="ng-smart-root" style="display:flex;flex-direction:column;gap:18px;"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.nextgen.ready(function () {
+        var NG = CP.nextgen;
+        var CHECK_KEY = 'cp_ng_checklist_v1';
+        var NOTE_KEY = 'cp_ng_quicknote_v1';
+        var FOCUS_KEY = 'cp_ng_focus_logs_v1';
+
+        var WORDS_OF_DAY = [
+          { word: 'Articulate', meaning: 'Able to express ideas clearly and fluently (స్పష్టంగా వ్యక్తపరచడం).' },
+          { word: 'Perseverance', meaning: 'Steady effort despite difficulties or delays (పట్టుదల / అవిశ్రాంత కృషి).' },
+          { word: 'Empirical', meaning: 'Verified by observation or experiment rather than pure theory (ప్రయోగాత్మక).' },
+          { word: 'Resilience', meaning: 'Capacity to recover quickly from setbacks and keep progressing (స్థితిస్థాపకత).' },
+          { word: 'Synthesis', meaning: 'Combining separate ideas into a coherent whole (సమన్వయం / సంశ్లేషణ).' },
+          { word: 'Sovereignty', meaning: 'Supreme independent authority of a self-governing state (సార్వభౌమాధికారం).' }
+        ];
+
+        var formulaOffset = 0;
+        var wordOffset = 0;
+        var timerModeMins = 25;
+        var timerSecsLeft = 25 * 60;
+        var timerRunning = false;
+        var timerHandle = null;
+
+        function fmtTime(sec) {
+          var m = Math.floor(sec / 60);
+          var s = sec % 60;
+          return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+        }
+
+        function logFocusMinutes(mins) {
+          var logs = CP.storage.getItem(FOCUS_KEY, { byDate: {} });
+          var today = CP.storage.todayStr();
+          if (!logs.byDate) logs.byDate = {};
+          logs.byDate[today] = (logs.byDate[today] || 0) + mins;
+          CP.storage.setItem(FOCUS_KEY, logs);
+        }
+
+        function stopTimer() {
+          timerRunning = false;
+          if (timerHandle) {
+            clearInterval(timerHandle);
+            timerHandle = null;
+          }
+        }
+
+        function render() {
+          var d = NG.getData();
+          var ngAct = NG.getActivity();
+          var weak = NG.analyzeRealWeakTopics();
+          var countdowns = NG.getCountdowns();
+          var checklist = CP.storage.getItem(CHECK_KEY, []);
+          var quickNote = CP.storage.getItem(NOTE_KEY, '');
+          var focusLogs = CP.storage.getItem(FOCUS_KEY, { byDate: {} });
+          var todayFocusMins = (focusLogs.byDate && focusLogs.byDate[CP.storage.todayStr()]) || 0;
+          var esc = NG.esc;
+          var pg = d.playground;
+          var dayIdx = new Date().getDate();
+          var mot = pg.dailyMotivations[dayIdx % pg.dailyMotivations.length];
+          var frmList = pg.formulasOfTheDay || [];
+          var frm = frmList[(dayIdx + formulaOffset) % Math.max(1, frmList.length)] || { subject: 'STEM', name: 'Formula', formula: 'E = mc²', note: '' };
+          var wod = WORDS_OF_DAY[(dayIdx + wordOffset) % WORDS_OF_DAY.length];
+
+          var daysHtml = '';
+          for (var i = 13; i >= 0; i--) {
+            var dt = new Date();
+            dt.setDate(dt.getDate() - i);
+            var iso = dt.toISOString().slice(0, 10);
+            var active = ngAct.streakDates.indexOf(iso) !== -1;
+            daysHtml += '<div class="ng-cal-cell' + (active ? ' active' : '') + (i === 0 ? ' today' : '') + '">' + iso.slice(5) + '</div>';
+          }
+
+          var prevView = ngAct.recentViews && ngAct.recentViews[1] ? ngAct.recentViews[1] : (ngAct.recentViews[0] || null);
+          var doneChecklist = checklist.filter(function (item) { return item.done; }).length;
+          var goalPct = Math.min(100, Math.round((todayFocusMins / Math.max(1, ngAct.goals.dailyMins || 45)) * 100));
+
+          document.getElementById('ng-smart-root').innerHTML =
+            '<section class="ng-glass-hero">' +
+            '  <div style="flex:1;min-width:260px;">' +
+            '    <span class="hero-eyebrow">🧠 Smart Learning Centre • Focus, Goals &amp; Analytics</span>' +
+            '    <h1>Personalized Learning &amp; Daily Hub</h1>' +
+            '    <p class="card-muted" style="margin:4px 0 8px;">Daily motivation: <strong>"' + esc(mot) + '"</strong></p>' +
+            (prevView ? '<a class="btn btn-sm btn-secondary" href="' + esc(prevView.href) + '">▶ Continue Last Activity: ' + esc(prevView.title) + ' →</a>' : '') +
+            '  </div>' +
+            '</section>' +
+
+            '<section class="grid-3">' +
+            '  <div class="card">' +
+            '    <div style="display:flex;justify-content:space-between;align-items:center;"><span class="badge badge-gold">📐 Formula (' + esc(frm.subject || 'Core') + ')</span><button type="button" id="sl-next-frm" class="btn btn-sm btn-ghost">Next →</button></div>' +
+            '    <h3 class="card-title" style="margin-top:8px;">' + esc(frm.name) + '</h3>' +
+            '    <div class="nc-formula-pill">' + esc(frm.formula) + '</div>' +
+            '    <p class="card-muted" style="font-size:0.82rem;margin:6px 0 0;">' + esc(frm.note) + '</p>' +
+            '  </div>' +
+            '  <div class="card">' +
+            '    <div style="display:flex;justify-content:space-between;align-items:center;"><span class="badge badge-purple">💡 Word of the Day</span><button type="button" id="sl-next-word" class="btn btn-sm btn-ghost">Next →</button></div>' +
+            '    <h3 class="card-title" style="margin-top:8px;">' + esc(wod.word) + '</h3>' +
+            '    <p class="card-muted" style="font-size:0.84rem;margin:4px 0 8px;">' + esc(wod.meaning) + '</p>' +
+            '    <a class="btn btn-sm btn-outline" href="../communication/vocabulary.html">Open Vocabulary Lab →</a>' +
+            '  </div>' +
+            '  <div class="card">' +
+            '    <span class="badge badge-info">⏱️ Focus Sprint Timer</span>' +
+            '    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">' +
+            '      <button type="button" class="btn btn-sm ' + (timerModeMins === 25 ? 'btn-primary' : 'btn-outline') + ' sl-tm-mode" data-mins="25">25m Focus</button>' +
+            '      <button type="button" class="btn btn-sm ' + (timerModeMins === 15 ? 'btn-primary' : 'btn-outline') + ' sl-tm-mode" data-mins="15">15m Sprint</button>' +
+            '      <button type="button" class="btn btn-sm ' + (timerModeMins === 5 ? 'btn-primary' : 'btn-outline') + ' sl-tm-mode" data-mins="5">5m Break</button>' +
+            '    </div>' +
+            '    <div id="sl-timer-display" style="font-size:2rem;font-weight:800;margin:8px 0;font-variant-numeric:tabular-nums;">' + fmtTime(timerSecsLeft) + '</div>' +
+            '    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">' +
+            '      <button type="button" id="sl-tm-toggle" class="btn btn-sm btn-secondary">' + (timerRunning ? '⏸ Pause' : '▶ Start') + '</button>' +
+            '      <button type="button" id="sl-tm-reset" class="btn btn-sm btn-outline">Reset</button>' +
+            '      <button type="button" id="sl-tm-log" class="btn btn-sm btn-outline">+ Log 15m</button>' +
+            '    </div>' +
+            '    <div class="card-muted" style="font-size:0.78rem;margin-top:8px;">Today: <strong>' + todayFocusMins + 'm</strong> / ' + ngAct.goals.dailyMins + 'm goal (' + goalPct + '%)</div>' +
+            '  </div>' +
+            '</section>' +
+
+            '<section class="grid-2">' +
+            '  <div class="card">' +
+            '    <div class="section-head"><h2 class="card-title">Today\'s Study Checklist (' + doneChecklist + '/' + checklist.length + ')</h2><button type="button" id="sl-chk-clear" class="btn btn-sm btn-ghost">Clear Done</button></div>' +
+            '    <form id="sl-chk-form" style="display:flex;gap:8px;margin-bottom:10px;">' +
+            '      <input id="sl-chk-inp" type="text" class="form-control" placeholder="Add study task (e.g., Practice 15 Telugu/English MCQs)" required>' +
+            '      <button type="submit" class="btn btn-sm btn-secondary">Add</button>' +
+            '    </form>' +
+            (checklist.length
+              ? '<div style="display:flex;flex-direction:column;gap:6px;max-height:210px;overflow-y:auto;">' +
+                checklist.map(function (item) {
+                  return '<div class="mini-stat-box" style="justify-content:space-between;"><label style="display:flex;align-items:center;gap:8px;cursor:pointer;margin:0;"><input type="checkbox" class="sl-chk-toggle" data-id="' + esc(item.id) + '"' + (item.done ? ' checked' : '') + '><span style="' + (item.done ? 'text-decoration:line-through;opacity:0.65;' : '') + '">' + esc(item.text) + '</span></label><button type="button" class="btn btn-sm btn-ghost sl-chk-del" data-id="' + esc(item.id) + '">✕</button></div>';
+                }).join('') +
+                '</div>'
+              : '<p class="card-muted" style="font-size:0.84rem;">No study checklist tasks yet — add your top 3 goals for today.</p>') +
+            '  </div>' +
+            '  <div class="card">' +
+            '    <div class="section-head"><h2 class="card-title">Quick Revision Scratchpad</h2><button type="button" id="sl-note-save" class="btn btn-sm btn-secondary">Save Note</button></div>' +
+            '    <textarea id="sl-quick-note" rows="5" class="form-control" placeholder="Write key formulas, weak points, or vocabulary notes here (saved locally in this session)...">' + esc(quickNote) + '</textarea>' +
+            '    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">' +
+            '      <a class="btn btn-sm btn-outline" href="../pages/question-bank.html">❓ Question Bank</a>' +
+            '      <a class="btn btn-sm btn-outline" href="../pages/mock-test.html">⏱️ Mock Test</a>' +
+            '      <a class="btn btn-sm btn-outline" href="../pages/coding-skills.html">💻 Coding Skills</a>' +
+            '      <a class="btn btn-sm btn-outline" href="../pages/daily-newspaper.html">🗞️ Daily Newspaper</a>' +
+            '    </div>' +
+            '  </div>' +
+            '</section>' +
+
+            '<section class="grid-2">' +
+            '  <div class="card">' +
+            '    <h2 class="card-title">Weak-Topic Identification (Real Quiz Data Only)</h2>' +
+            '    <p class="card-muted" style="font-size:0.82rem;">Computed exclusively from your recorded quiz attempts — never fabricated.</p>' +
+            (weak.length
+              ? '<div style="display:flex;flex-direction:column;gap:8px;">' + weak.slice(0, 6).map(function (w) {
+                  var cls = w.acc < 60 ? 'badge-danger' : (w.acc < 80 ? 'badge-warning' : 'badge-success');
+                  return '<div class="mini-stat-box" style="justify-content:space-between;"><span><strong>' + esc(w.key) + '</strong> (' + w.correct + '/' + w.total + ')</span><span class="badge ' + cls + '">' + w.acc + '% Accuracy</span></div>';
+                }).join('') + '</div>'
+              : '<div class="empty-state"><h3>No quiz attempts recorded yet</h3><p>Attempt questions in Topic Practice or Testing Centre to reveal real weak topics.</p><a class="btn btn-sm btn-secondary" href="testing-centre.html">Take Quick Test →</a></div>') +
+            '  </div>' +
+
+            '  <div class="card">' +
+            '    <h2 class="card-title">14-Day Learning Streak Calendar (' + ngAct.streakDates.length + ' Active Days)</h2>' +
+            '    <div class="ng-cal-grid" style="margin:12px 0;">' + daysHtml + '</div>' +
+            '    <form id="sl-goal-form" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:0.82rem;">' +
+            '      <label>Daily (m): <input id="sl-g-mins" type="number" min="10" max="600" class="form-control" style="width:72px;display:inline-block;" value="' + esc(ngAct.goals.dailyMins) + '"></label>' +
+            '      <label>Weekly Tests: <input id="sl-g-tests" type="number" min="1" max="50" class="form-control" style="width:66px;display:inline-block;" value="' + esc(ngAct.goals.weeklyTests) + '"></label>' +
+            '      <button type="submit" class="btn btn-sm btn-outline">Update Goals</button>' +
+            '      <a class="btn btn-sm btn-ghost" href="../pages/study-planner.html">Timetable →</a>' +
+            '    </form>' +
+            '  </div>' +
+            '</section>' +
+
+            '<section class="card">' +
+            '  <div class="section-head"><h2 class="card-title">Exam Preparation Countdowns (Your Target Dates)</h2><span class="card-muted" style="font-size:0.8rem;">Add your own verified exam dates — never pre-filled with invented schedules.</span></div>' +
+            '  <form id="sl-cd-form" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">' +
+            '    <input id="sl-cd-title" type="text" class="form-control" style="flex:1;min-width:200px;" placeholder="Target Exam (e.g., CBSE Class 10 Maths / AP EAPCET)" required>' +
+            '    <input id="sl-cd-date" type="date" class="form-control" style="max-width:170px;" required>' +
+            '    <button type="submit" class="btn btn-secondary">Add Countdown</button>' +
+            '  </form>' +
+            (countdowns.length
+              ? '<div class="grid-3">' + countdowns.map(function (c) {
+                  var diff = Math.ceil((new Date(c.targetDate) - new Date(CP.storage.todayStr())) / 86400000);
+                  var lbl = diff >= 0 ? diff + ' day(s) left' : 'Date passed';
+                  return '<div class="nc-topic-box" style="display:flex;justify-content:space-between;align-items:center;"><div><strong>' + esc(c.title) + '</strong><div class="card-muted" style="font-size:0.78rem;">' + esc(c.targetDate) + ' • <strong>' + lbl + '</strong></div></div><button type="button" class="btn btn-sm btn-outline sl-cd-del" data-id="' + esc(c.id) + '">✕</button></div>';
+                }).join('') + '</div>'
+              : '<p class="card-muted">No target exam countdowns added yet.</p>') +
+            '</section>';
+
+          var nextFrm = document.getElementById('sl-next-frm');
+          if (nextFrm) nextFrm.addEventListener('click', function () { formulaOffset += 1; render(); });
+          var nextWod = document.getElementById('sl-next-word');
+          if (nextWod) nextWod.addEventListener('click', function () { wordOffset += 1; render(); });
+
+          document.querySelectorAll('.sl-tm-mode').forEach(function (b) {
+            b.addEventListener('click', function () {
+              stopTimer();
+              timerModeMins = Number(b.getAttribute('data-mins') || 25);
+              timerSecsLeft = timerModeMins * 60;
+              render();
+            });
+          });
+          var tmToggle = document.getElementById('sl-tm-toggle');
+          if (tmToggle) tmToggle.addEventListener('click', function () {
+            if (timerRunning) {
+              stopTimer();
+              render();
+            } else {
+              timerRunning = true;
+              timerHandle = setInterval(function () {
+                if (timerSecsLeft > 0) {
+                  timerSecsLeft -= 1;
+                  var disp = document.getElementById('sl-timer-display');
+                  if (disp) disp.textContent = fmtTime(timerSecsLeft);
+                } else {
+                  stopTimer();
+                  if (timerModeMins > 5) logFocusMinutes(timerModeMins);
+                  if (CP.ui && CP.ui.toast) CP.ui.toast('Focus sprint completed!', 'success');
+                  timerSecsLeft = timerModeMins * 60;
+                  render();
+                }
+              }, 1000);
+              render();
+            }
+          });
+          var tmReset = document.getElementById('sl-tm-reset');
+          if (tmReset) tmReset.addEventListener('click', function () { stopTimer(); timerSecsLeft = timerModeMins * 60; render(); });
+          var tmLog = document.getElementById('sl-tm-log');
+          if (tmLog) tmLog.addEventListener('click', function () {
+            logFocusMinutes(15);
+            if (CP.ui && CP.ui.toast) CP.ui.toast('Logged 15 focus minutes to today.', 'success');
+            render();
+          });
+
+          var chkForm = document.getElementById('sl-chk-form');
+          if (chkForm) chkForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var val = document.getElementById('sl-chk-inp').value.trim();
+            if (!val) return;
+            var cur = CP.storage.getItem(CHECK_KEY, []);
+            cur.unshift({ id: 'chk-' + Date.now(), text: val, done: false });
+            CP.storage.setItem(CHECK_KEY, cur);
+            render();
+          });
+          document.querySelectorAll('.sl-chk-toggle').forEach(function (cb) {
+            cb.addEventListener('change', function () {
+              var id = cb.getAttribute('data-id');
+              var cur = CP.storage.getItem(CHECK_KEY, []).map(function (it) {
+                return it.id === id ? Object.assign({}, it, { done: cb.checked }) : it;
+              });
+              CP.storage.setItem(CHECK_KEY, cur);
+              render();
+            });
+          });
+          document.querySelectorAll('.sl-chk-del').forEach(function (b) {
+            b.addEventListener('click', function () {
+              var id = b.getAttribute('data-id');
+              CP.storage.setItem(CHECK_KEY, CP.storage.getItem(CHECK_KEY, []).filter(function (it) { return it.id !== id; }));
+              render();
+            });
+          });
+          var chkClear = document.getElementById('sl-chk-clear');
+          if (chkClear) chkClear.addEventListener('click', function () {
+            CP.storage.setItem(CHECK_KEY, CP.storage.getItem(CHECK_KEY, []).filter(function (it) { return !it.done; }));
+            render();
+          });
+
+          var noteSave = document.getElementById('sl-note-save');
+          if (noteSave) noteSave.addEventListener('click', function () {
+            CP.storage.setItem(NOTE_KEY, document.getElementById('sl-quick-note').value);
+            if (CP.ui && CP.ui.toast) CP.ui.toast('Quick revision note saved.', 'success');
+          });
+
+          var goalForm = document.getElementById('sl-goal-form');
+          if (goalForm) goalForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var st = NG.getActivity();
+            st.goals.dailyMins = Math.max(10, Number(document.getElementById('sl-g-mins').value || 45));
+            st.goals.weeklyTests = Math.max(1, Number(document.getElementById('sl-g-tests').value || 4));
+            NG.saveActivity(st);
+            if (CP.ui && CP.ui.toast) CP.ui.toast('Study goals updated.', 'success');
+            render();
+          });
+
+          document.getElementById('sl-cd-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            NG.addCountdown(document.getElementById('sl-cd-title').value.trim(), document.getElementById('sl-cd-date').value);
+            render();
+          });
+          document.querySelectorAll('.sl-cd-del').forEach(function (b) {
+            b.addEventListener('click', function () { NG.removeCountdown(b.getAttribute('data-id')); render(); });
+          });
+        }
+        render();
+      });
+    });
+  </script>
+</body>
+</html>

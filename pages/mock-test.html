@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Build Your Dream Career</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/exam.css">
+  <link rel="stylesheet" href="../css/practice.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/question-bank.js"></script>
+  <script defer src="../js/scoring.js"></script>
+  <script defer src="../js/mock-test.js"></script>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title" data-i18n="nav.mockTest">Timed Mock Test Engine</h1>
+              <p class="page-subtitle">Configure your mock test with live timer, question palette, mark for review, and bilingual switching.</p>
+            </div>
+          </div>
+
+          <section id="mock-setup-card" class="card">
+            <h2 class="card-title" style="margin-bottom:14px;">Configure Your Mock Test</h2>
+            <div class="form-grid">
+              <div class="form-group"><label class="form-label" for="mt-class">Class</label><select id="mt-class" class="form-control"></select></div>
+              <div class="form-group"><label class="form-label" for="mt-subject">Subject</label><select id="mt-subject" class="form-control"></select></div>
+              <div class="form-group"><label class="form-label" for="mt-chapter">Chapter</label><select id="mt-chapter" class="form-control"></select></div>
+              <div class="form-group"><label class="form-label" for="mt-topic">Topic</label><select id="mt-topic" class="form-control"></select></div>
+              <div class="form-group"><label class="form-label" for="mt-exam">Target Competitive Exam</label><select id="mt-exam" class="form-control"></select></div>
+              <div class="form-group"><label class="form-label" for="mt-difficulty">Difficulty</label>
+                <select id="mt-difficulty" class="form-control">
+                  <option value="">Mixed Difficulty</option>
+                  <option value="easy">Easy</option>
+                  <option value="medium">Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label" for="mt-count">Number of Questions</label>
+                <select id="mt-count" class="form-control">
+                  <option value="5">5 Questions (Quick)</option>
+                  <option value="10" selected>10 Questions (Standard)</option>
+                  <option value="15">15 Questions (Focused)</option>
+                  <option value="25">25 Questions (Subject Practice)</option>
+                  <option value="40">40 Questions (Extended Full Mock)</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label" for="mt-duration">Duration (Minutes)</label>
+                <select id="mt-duration" class="form-control">
+                  <option value="5">5 Minutes</option>
+                  <option value="10" selected>10 Minutes</option>
+                  <option value="20">20 Minutes</option>
+                  <option value="30">30 Minutes</option>
+                  <option value="45">45 Minutes</option>
+                  <option value="60">60 Minutes</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <div id="mt-pool-hint" class="card-muted" style="font-size:0.86rem;margin-bottom:8px;"></div>
+                <button type="button" class="btn btn-primary btn-lg" id="mt-start-btn" data-i18n="btn.startMock">Start Mock Test</button>
+              </div>
+            </div>
+          </section>
+
+          <section id="mock-runner-wrap" style="display:none;"></section>
+          <section id="mt-ai-analyzer" class="card"></section>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.ui.ready(function () {
+        CP.mockTest.initMockTestPage();
+      });
+    });
+  </script>
+</body>
+</html>

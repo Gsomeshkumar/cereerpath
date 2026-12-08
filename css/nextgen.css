@@ -1,0 +1,159 @@
+/* CareerPath AI Next-Gen Modules - Glassmorphism Cards, Universal Search Dropdown, Heatmap & Lab Canvas */
+
+.ng-subnav {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 10px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  box-shadow: var(--cp-shadow-xs);
+}
+
+[data-theme="dark"] .ng-subnav {
+  background: rgba(30, 41, 59, 0.88);
+}
+
+.ng-glass-hero {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--cp-border);
+  border-top: 4px solid var(--cp-purple-600);
+  border-radius: var(--cp-radius-xl);
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  box-shadow: var(--cp-shadow-md);
+}
+
+[data-theme="dark"] .ng-glass-hero {
+  background: rgba(30, 41, 59, 0.9);
+}
+
+/* Universal Topbar Autocomplete Dropdown */
+.topbar-search-form {
+  position: relative;
+}
+
+.ng-search-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  min-width: 340px;
+  max-height: 440px;
+  overflow-y: auto;
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  box-shadow: var(--cp-shadow-lg);
+  z-index: 150;
+  padding: 10px;
+  display: none;
+}
+
+.ng-search-dropdown.open {
+  display: block;
+}
+
+.ng-sd-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: var(--cp-text-900);
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.ng-sd-row:hover,
+.ng-sd-row.active-kb {
+  background: var(--cp-purple-50);
+  color: var(--cp-purple-700);
+}
+
+.ng-sd-row mark {
+  background: rgba(214, 173, 85, 0.35);
+  color: inherit;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+/* Learning Streak Calendar Grid */
+.ng-cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.ng-cal-cell {
+  border-radius: 8px;
+  padding: 8px 4px;
+  text-align: center;
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  color: var(--cp-text-500);
+}
+
+.ng-cal-cell.active {
+  background: var(--cp-purple-100);
+  border-color: var(--cp-purple-600);
+  color: var(--cp-purple-700);
+}
+
+.ng-cal-cell.today {
+  box-shadow: 0 0 0 2px var(--cp-gold-500);
+}
+
+/* Playground Simulations */
+.ng-lab-canvas {
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 16px;
+}
+
+.ng-ph-bar {
+  height: 16px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #EF4444 0%, #F59E0B 25%, #10B981 50%, #3B82F6 75%, #6D3DF5 100%);
+  margin: 8px 0;
+}
+
+.ng-bio-node {
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.ng-bio-node:hover {
+  opacity: 0.85;
+}
+
+/* PDF / Document Viewer Panel */
+.ng-reader-frame {
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-md);
+  padding: 18px;
+  max-height: 460px;
+  overflow-y: auto;
+  line-height: 1.75;
+}
+
+.ng-highlight {
+  background: rgba(214, 173, 85, 0.28);
+  padding: 2px 4px;
+  border-radius: 4px;
+}

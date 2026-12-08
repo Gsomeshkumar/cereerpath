@@ -1,0 +1,102 @@
+[
+  {
+    "id": "brd-cbse",
+    "name": "CBSE (Central Board of Secondary Education)",
+    "short": "CBSE",
+    "scope": "school",
+    "url": "https://cbseacademic.nic.in/",
+    "year": "2024-25 / 2025-26",
+    "version": "CBSE Senior/Secondary",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "brd-apscert",
+    "name": "Andhra Pradesh State Board (AP SCERT)",
+    "short": "AP SCERT",
+    "scope": "school",
+    "url": "https://scert.ap.gov.in/",
+    "year": "2024-25",
+    "version": "AP Bilingual Textbooks",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "brd-tsscert",
+    "name": "Telangana State Board (TS SCERT)",
+    "short": "TS SCERT",
+    "scope": "school",
+    "url": "https://scert.telangana.gov.in/",
+    "year": "2024-25",
+    "version": "Telangana State Curriculum",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "brd-icse",
+    "name": "ICSE / ISC (CISCE Council)",
+    "short": "ICSE/ISC",
+    "scope": "school",
+    "url": "https://cisce.org/",
+    "year": "2025-26",
+    "version": "CISCE Prescribed",
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "brd-bieap",
+    "name": "Board of Intermediate Education (AP / TS BIE)",
+    "short": "BIE Inter",
+    "scope": "intermediate",
+    "url": "https://bieap.apcfss.in/",
+    "year": "2024-25",
+    "version": "Inter 1st & 2nd Year",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "brd-sbtet",
+    "name": "SBTET / AICTE Polytechnic & NCVT ITI",
+    "short": "SBTET/NCVT",
+    "scope": "diploma",
+    "url": "https://www.aicte-india.org/",
+    "year": "2024-25",
+    "version": "C-23 / NCVT NSQF",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "brd-ugc",
+    "name": "UGC / AICTE / NMC / BCI Higher Education",
+    "short": "UGC/University",
+    "scope": "higher",
+    "url": "https://www.ugc.gov.in/",
+    "year": "2024-25",
+    "version": "NEP FYUP / CBCS Framework",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "brd-tsbie",
+    "name": "TGBIE (Telangana Board of Intermediate Education)",
+    "short": "TGBIE Inter",
+    "scope": "intermediate",
+    "url": "https://tsbie.cgg.gov.in/",
+    "year": "2025-26",
+    "version": "TS Inter MPC/BiPC/CEC",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "brd-aicte",
+    "name": "AICTE (All India Council for Technical Education)",
+    "short": "AICTE / BTech",
+    "scope": "professional",
+    "url": "https://www.aicte-india.org/",
+    "year": "2025-26",
+    "version": "AICTE Model UG/PG",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "brd-nmc-bci",
+    "name": "NMC & Bar Council of India (Medical & Law Councils)",
+    "short": "NMC / BCI",
+    "scope": "professional",
+    "url": "https://www.nmc.org.in/",
+    "year": "2025-26",
+    "version": "CBME / BCI LLB",
+    "verificationStatus": "verified"
+  }
+]

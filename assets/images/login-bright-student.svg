@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" fill="none">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EEF2FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="laptopShell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="bagGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#1E293B" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Soft backdrop & floor shadow -->
+  <circle cx="215" cy="185" r="140" fill="url(#halo)"/>
+  <ellipse cx="210" cy="306" rx="158" ry="16" fill="#CBD5E1" fill-opacity="0.55"/>
+
+  <!-- Floating Graduation Cap (Top Center-Right) -->
+  <g transform="translate(226, 20) rotate(-8)" filter="url(#drop)">
+    <polygon points="48,14 94,32 48,50 2,32" fill="#1E3A8A"/>
+    <path d="M22 39 V55 C22 61 74 61 74 55 V39" fill="#172554"/>
+    <line x1="84" y1="36" x2="86" y2="62" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="86" cy="64" r="4" fill="#FBBF24"/>
+  </g>
+
+  <!-- Floating Glowing Lightbulb (Right) -->
+  <g transform="translate(306, 94) rotate(8)" filter="url(#drop)">
+    <circle cx="26" cy="26" r="28" fill="#FEF9C3" fill-opacity="0.75"/>
+    <path d="M26 10 C17.5 10 11 16.5 11 24.5 C11 29.8 14 34 18 37 V42 H34 V37 C38 34 41 29.8 41 24.5 C41 16.5 34.5 10 26 10Z" fill="#FDE047" stroke="#EAB308" stroke-width="1.5"/>
+    <rect x="19" y="42" width="14" height="7" rx="3" fill="#64748B"/>
+    <path d="M22 25 L26 20 L30 25" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="26" y1="0" x2="26" y2="6" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="48" y1="14" x2="43" y2="18" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="4" y1="14" x2="9" y2="18" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Navy Backpack Behind Books (Left) -->
+  <g transform="translate(52, 168)" filter="url(#drop)">
+    <path d="M24 22 C24 8 64 8 64 22 L72 96 C72 106 16 106 16 96 Z" fill="url(#bagGrad)"/>
+    <path d="M28 16 C28 4 60 4 60 16" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <rect x="24" y="56" width="40" height="32" rx="8" fill="#1E40AF" stroke="#60A5FA" stroke-width="1.2"/>
+    <line x1="28" y1="64" x2="60" y2="64" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Stack of 3 Books (Bottom Left) -->
+  <g transform="translate(26, 250)" filter="url(#drop)">
+    <rect x="0" y="34" width="102" height="16" rx="4" fill="#1E3A8A"/>
+    <rect x="4" y="37" width="90" height="10" rx="2" fill="#E2E8F0"/>
+    <rect x="6" y="18" width="94" height="16" rx="4" fill="#6366F1"/>
+    <rect x="10" y="21" width="82" height="10" rx="2" fill="#F8FAFC"/>
+    <rect x="12" y="2" width="84" height="16" rx="4" fill="#F59E0B"/>
+    <rect x="16" y="5" width="72" height="10" rx="2" fill="#FEF3C7"/>
+  </g>
+
+  <!-- Smiling Student Sitting Cross-Legged -->
+  <g transform="translate(110, 74)">
+    <!-- Dark Jeans Cross-Legged -->
+    <path d="M36 184 C16 196 18 220 56 220 L122 216 L120 182 Z" fill="#1E3A8A"/>
+    <path d="M158 184 C180 196 178 220 138 220 L74 216 L76 182 Z" fill="#172554"/>
+
+    <!-- Two Crisp White Sneakers -->
+    <g filter="url(#drop)">
+      <ellipse cx="48" cy="212" rx="24" ry="11" fill="#FFFFFF"/>
+      <path d="M26 213 H70 C70 220 26 220 26 213Z" fill="#CBD5E1"/>
+      <ellipse cx="148" cy="212" rx="24" ry="11" fill="#FFFFFF"/>
+      <path d="M126 213 H170 C170 220 126 220 126 213Z" fill="#CBD5E1"/>
+    </g>
+
+    <!-- Violet Hoodie Torso & Sleeves -->
+    <path d="M54 106 C54 84 142 84 142 106 L156 184 C128 192 68 192 40 184 Z" fill="url(#hoodie)" filter="url(#drop)"/>
+    <!-- Hoodie hood rim & drawstrings -->
+    <path d="M70 96 Q98 112 126 96" stroke="#DDD6FE" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <line x1="84" y1="104" x2="84" y2="128" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="112" y1="104" x2="112" y2="128" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Arms resting toward laptop -->
+    <path d="M56 112 C28 134 28 166 56 174 L70 162 C52 156 52 138 66 124 Z" fill="#7C3AED"/>
+    <path d="M140 112 C168 134 168 166 140 174 L126 162 C144 156 144 138 130 124 Z" fill="#6D28D9"/>
+
+    <!-- Neck & Head Looking Slightly Up/Right -->
+    <rect x="86" y="72" width="24" height="22" rx="9" fill="#FDBA74"/>
+    <circle cx="98" cy="52" r="28" fill="#FED7AA"/>
+    <!-- Smile & rosy cheeks -->
+    <circle cx="83" cy="58" r="3.5" fill="#FB7185" fill-opacity="0.4"/>
+    <circle cx="114" cy="58" r="3.5" fill="#FB7185" fill-opacity="0.4"/>
+    <circle cx="89" cy="49" r="2.6" fill="#1E293B"/>
+    <circle cx="109" cy="49" r="2.6" fill="#1E293B"/>
+    <path d="M90 61 Q100 68 109 60" fill="#FFFFFF" stroke="#9A3412" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Wavy Dark Hair -->
+    <path d="M70 48 C65 24 84 10 105 14 C124 14 132 30 126 48 C118 36 108 32 98 35 C86 33 76 38 70 48Z" fill="#1E1B4B"/>
+    <circle cx="84" cy="24" r="10" fill="#1E1B4B"/>
+    <circle cx="106" cy="21" r="11" fill="#1E1B4B"/>
+    <circle cx="120" cy="30" r="8" fill="#1E1B4B"/>
+
+    <!-- Silver Laptop with Graduation Cap Emblem -->
+    <g transform="translate(48, 134)" filter="url(#drop)">
+      <path d="M4 0 H96 C99 0 101 2 100 5 L92 58 C91.5 60.5 89 62 86 62 H14 C11 62 8.5 60.5 8 58 L0 5 C-1 2 1 0 4 0Z" fill="url(#laptopShell)" stroke="#FFFFFF" stroke-width="1.5"/>
+      <!-- White Graduation Cap Emblem on Laptop Lid -->
+      <polygon points="50,22 64,28 50,34 36,28" fill="#FFFFFF"/>
+      <path d="M42 31 V37 C42 39.5 58 39.5 58 37 V31" fill="#E2E8F0"/>
+      <rect x="-8" y="60" width="116" height="6" rx="3" fill="#CBD5E1"/>
+    </g>
+  </g>
+
+  <!-- Crisp Sparkles -->
+  <path d="M326 178 L329 185 L336 188 L329 191 L326 198 L323 191 L316 188 L323 185 Z" fill="#6366F1" fill-opacity="0.75"/>
+  <circle cx="144" cy="70" r="3.5" fill="#FBBF24"/>
+</svg>

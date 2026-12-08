@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path | Undergraduate Degree Syllabus (Science, Commerce, Arts &amp; Tech)</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shared-modules.css">
+  <link rel="stylesheet" href="../css/syllabus.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/language.js"></script>
+  <script defer src="../js/router.js"></script>
+  <script defer src="../js/app-data.js"></script>
+  <script defer src="../js/content-manager.js"></script>
+  <script defer src="../js/auth.js"></script>
+  <script defer src="../js/session.js"></script>
+  <script defer src="../js/app.js"></script>
+  <script defer src="../js/syllabus/syllabusManager.js"></script>
+  <script defer src="../js/syllabus/boardManager.js"></script>
+  <script defer src="../js/syllabus/courseManager.js"></script>
+  <script defer src="../js/syllabus/subjectManager.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <header id="cp-topbar"></header>
+    <div class="app-body">
+      <aside id="cp-sidebar"></aside>
+      <main id="main-content" class="app-main">
+        <div class="page-container fade-up">
+          <div class="page-header">
+            <div>
+              <h1 class="page-title">Degree (UG) Syllabus Explorer</h1>
+              <p class="page-subtitle">B.Sc (Maths, Physics, Chemistry, Biology, CS, Stats, Biotech), B.Com, BA (History, Polity, Geo, Sociology, Psy, Eco, English) &amp; BCA.</p>
+            </div>
+          </div>
+          <div id="deg-streams" class="nc-subject-chips"></div>
+          <div id="sy-deg-grid" class="grid-3"></div>
+        </div>
+      </main>
+    </div>
+    <footer id="cp-footer"></footer>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      CP.syllabus.ready(function () {
+        var SY = CP.syllabus;
+        var activeStream = 'all';
+        var STREAMS = ['all', 'Science', 'Commerce', 'Arts & Humanities', 'Technology'];
+
+        function render() {
+          document.getElementById('deg-streams').innerHTML = STREAMS.map(function (st) {
+            return '<button type="button" class="sy-pill' + (activeStream === st ? ' active' : '') + ' dg-st" data-st="' + SY.esc(st) + '">' + (st === 'all' ? 'All Degree Streams' : SY.esc(st)) + '</button>';
+          }).join('');
+
+          document.getElementById('sy-deg-grid').innerHTML = SY.courses.getByLevel('degree', activeStream).map(function (c) {
+            var subs = SY.subjects.filter({ courseId: c.id });
+            return (
+              '<article class="card">' +
+              '  <div class="card-header"><span class="badge badge-purple">' + SY.esc(c.stream || 'UG') + '</span><span class="badge ' + (c.verificationStatus === 'verified' ? 'nc-badge-official' : 'nc-badge-pending') + '">' + SY.esc(c.verificationStatus) + '</span></div>' +
+              '  <h2 class="card-title">' + SY.esc(c.name) + '</h2>' +
+              '  <p class="card-muted" style="font-size:0.82rem;margin:6px 0;"><strong>Practicals:</strong> ' + SY.esc(c.practicals) + '</p>' +
+              '  <div style="margin:6px 0 10px;">' + (subs.length ? subs.map(function (s) { return '<a class="nc-pill" style="margin:2px;" href="syllabus-details.html?subjectId=' + SY.esc(s.id) + '">' + SY.esc(s.name) + '</a>'; }).join('') : '<span class="badge nc-badge-pending">University-specific semesters pending</span>') + '</div>' +
+              '  <a class="btn btn-sm btn-secondary" href="syllabus-details.html?courseId=' + SY.esc(c.id) + '">Syllabus Details →</a>' +
+              '</article>'
+            );
+          }).join('');
+
+          document.querySelectorAll('.dg-st').forEach(function (b) {
+            b.addEventListener('click', function () { activeStream = b.getAttribute('data-st'); render(); });
+          });
+        }
+        render();
+      });
+    });
+  </script>
+</body>
+</html>

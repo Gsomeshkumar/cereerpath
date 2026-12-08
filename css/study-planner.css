@@ -1,0 +1,344 @@
+/* CareerPath AI - Redesigned Study Planner Stylesheet */
+
+.sp-hero {
+  background: var(--cp-white);
+  color: var(--cp-text-900);
+  border: 1px solid var(--cp-border);
+  border-top: 4px solid var(--cp-purple-600);
+  border-radius: var(--cp-radius-xl);
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  box-shadow: var(--cp-shadow-md);
+}
+
+.sp-hero h1 {
+  color: var(--cp-text-900);
+  margin-bottom: 4px;
+  font-size: clamp(1.4rem, 2.3vw, 1.9rem);
+}
+
+.sp-hero-sub {
+  margin: 0;
+  color: var(--cp-text-500);
+  font-size: 0.92rem;
+}
+
+.sp-hero .hero-eyebrow {
+  background: var(--cp-purple-100);
+  color: var(--cp-purple-600);
+  border-color: rgba(109, 61, 245, 0.25);
+}
+
+.sp-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sp-hero-stat {
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  border-radius: 14px;
+  padding: 10px 16px;
+  text-align: center;
+  min-width: 112px;
+}
+
+.sp-hero-stat strong {
+  display: block;
+  font-family: var(--cp-font-display);
+  font-size: 1.35rem;
+  color: var(--cp-purple-600);
+}
+
+.sp-hero-stat span {
+  font-size: 0.76rem;
+  color: var(--cp-text-500);
+}
+
+/* Main 2-column Dashboard Grid */
+.sp-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.95fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.sp-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Goals & Progress Card */
+.sp-goal-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.sp-goal-box {
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+/* Pomodoro Card */
+.sp-pomodoro-card {
+  background: var(--cp-white);
+  color: var(--cp-text-900);
+  border: 1px solid var(--cp-border);
+  border-radius: var(--cp-radius-lg);
+  padding: 22px;
+  box-shadow: var(--cp-shadow-md);
+  text-align: center;
+}
+
+.sp-pomodoro-card h3 {
+  color: var(--cp-text-900);
+  margin-bottom: 4px;
+}
+
+.sp-pomodoro-card .muted {
+  color: var(--cp-text-500) !important;
+}
+
+.sp-pomodoro-card .btn-outline {
+  color: var(--cp-text-900) !important;
+  background: var(--cp-surface-alt) !important;
+  border-color: var(--cp-border) !important;
+}
+
+.sp-pomo-ring {
+  width: 156px;
+  height: 156px;
+  margin: 14px auto;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(var(--cp-purple-600) calc(var(--pomo-pct, 100) * 1%), var(--cp-border) 0);
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.sp-pomo-inner {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background: var(--cp-surface-alt);
+  border: 1px solid var(--cp-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.sp-pomo-clock {
+  font-family: var(--cp-font-mono);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--cp-text-900);
+  line-height: 1.1;
+}
+
+.sp-pomo-mode {
+  font-size: 0.74rem;
+  color: var(--cp-gold-500);
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.sp-pomo-controls {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Task List Cards */
+.sp-task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sp-task-item {
+  background: var(--cp-white);
+  border: 1px solid var(--cp-border);
+  border-left: 4px solid var(--cp-purple-600);
+  border-radius: 14px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  transition: transform var(--cp-transition), box-shadow var(--cp-transition);
+}
+
+.sp-task-item:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--cp-shadow-sm);
+}
+
+.sp-task-item.completed {
+  border-left-color: var(--cp-success);
+  opacity: 0.82;
+}
+
+.sp-task-item.priority-high {
+  border-left-color: var(--cp-danger);
+}
+
+.sp-task-item.priority-medium {
+  border-left-color: var(--cp-warning);
+}
+
+.sp-task-item.priority-low {
+  border-left-color: var(--cp-info);
+}
+
+.sp-task-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+
+.sp-task-check {
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  accent-color: var(--cp-purple-600);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.sp-task-title {
+  font-weight: 700;
+  color: var(--cp-navy-800);
+  font-size: 0.96rem;
+}
+
+.sp-task-item.completed .sp-task-title {
+  text-decoration: line-through;
+}
+
+.sp-task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 5px;
+  font-size: 0.78rem;
+  color: var(--cp-text-500);
+}
+
+.sp-task-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+/* Weekly Bar Chart */
+.sp-week-bars {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  align-items: end;
+  min-height: 135px;
+  padding-top: 12px;
+}
+
+.sp-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.sp-bar-track {
+  width: 100%;
+  max-width: 34px;
+  height: 92px;
+  background: var(--cp-surface-alt);
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  border: 1px solid var(--cp-border);
+}
+
+.sp-bar-fill {
+  width: 100%;
+  background: linear-gradient(180deg, #7C3AED, #312E81);
+  border-radius: 8px 8px 0 0;
+  transition: height 0.35s ease;
+}
+
+.sp-bar-day {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--cp-text-700);
+}
+
+.sp-bar-count {
+  font-size: 0.7rem;
+  color: var(--cp-text-500);
+}
+
+/* Reminders & Revision Lists */
+.sp-mini-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sp-mini-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--cp-surface-alt);
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+[data-theme="dark"] .sp-task-item,
+[data-theme="dark"] .sp-goal-box,
+[data-theme="dark"] .sp-mini-row,
+[data-theme="dark"] .sp-bar-track {
+  background-color: var(--cp-surface-alt);
+  border-color: var(--cp-border);
+}
+
+[data-theme="dark"] .sp-task-title {
+  color: var(--cp-text-900);
+}
+
+@media (max-width: 1080px) {
+  .sp-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .sp-hero {
+    padding: 18px 16px;
+  }
+  .sp-goal-row {
+    grid-template-columns: 1fr;
+  }
+  .sp-task-item {
+    flex-direction: column;
+  }
+  .sp-task-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
